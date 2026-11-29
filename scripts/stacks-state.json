@@ -1,5 +1,5 @@
 {
- "turn": 50,
+ "turn": 39,
  "pages": {
   "latin american fiction": "done",
   "korean fiction": "done",
@@ -46,7 +46,9 @@
   "italian fiction": "done",
   "french fiction": "done",
   "spanish fiction": "done",
-  "poetry": 2
+  "poetry": 2,
+  "essays": "done",
+  "dystopias": "done"
  },
  "refused": [
   "/works/OL6658317W",
@@ -274,6 +276,15 @@
   "/works/OL2661659W",
   "/works/OL22367098W",
   "/works/OL18159946W",
-  "/works/OL1847168W"
+  "/works/OL1847168W",
+  "/works/OL81614W",
+  "/works/OL28351716W",
+  "/works/OL482313W",
+  "/works/OL37572814W",
+  "/works/OL17718538W",
+  "/works/OL7973699W",
+  "/works/OL1970688W",
+  "/works/OL16802331W",
+  "/works/OL42542598W"
  ]
 }

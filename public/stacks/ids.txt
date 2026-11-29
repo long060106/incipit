@@ -26,9 +26,11 @@ a-heart-so-white
 a-history-of-western-philosophy
 a-little-life
 a-little-princess
+a-long-way-gone
 a-man-of-the-people
 a-mans-head
 a-mans-place
+a-new-earth
 a-pale-view-of-hills
 a-passage-to-india
 a-pattern-language
@@ -53,6 +55,7 @@ a-wrinkle-in-time
 abraham-lincoln-the-prairie-years
 ada-or-ardor-a-family-chronicle
 african-short-stories
+after-the-fact
 after-the-funeral
 against-interpretation
 against-nature
@@ -64,6 +67,7 @@ all-fires-the-fire
 all-men-are-mortal
 all-the-bright-places
 all-the-light-we-cannot-see
+alls-well-that-ends-well
 almond
 along-came-a-spider
 altered-carbon
@@ -74,6 +78,7 @@ american-psycho
 amerika
 amusing-ourselves-to-death
 an-autobiography-the-story-of-my-experiments-with-truth
+an-offer-from-a-gentleman
 anabasis
 anathem
 and-quiet-flows-the-don
@@ -118,6 +123,7 @@ basic-economics
 batman-year-one
 baudolino
 beach-read
+becoming
 behave
 behold-a-pale-horse
 being-and-nothingness
@@ -165,6 +171,7 @@ charlottes-web
 chicka-chicka-boom-boom
 children-of-dune
 children-of-time
+chinese-cinderella
 christiane-f-wir-kinder-vom-bahnhof-zoo
 christine
 chronicle-of-a-death-foretold
@@ -172,6 +179,7 @@ cinder
 cirque-du-freak
 citadel
 cities-of-the-plain
+citizen
 city-of-bones
 city-of-the-beasts
 clear-and-present-danger
@@ -182,6 +190,7 @@ confessions
 confessions-minato
 confessions-of-a-mask
 confessions-of-zeno
+confessions-rousseau
 contact
 contagious
 coraline
@@ -244,11 +253,13 @@ double-down
 down-and-out-in-paris-and-london
 dragon-rider
 dragonflight
+dress-your-family-in-corduroy-and-denim
 drive-the-surprising-truth-about-what-motivates-us
 dune-messiah
 east-of-eden
 eat-that-frog
 eaters-of-the-dead
+echo-burning
 el-deafo
 el-filibusterismo
 eleanor-oliphant-is-completely-fine
@@ -284,6 +295,8 @@ fight-club
 finding-me
 fire-blood
 firestarter
+five-feet-apart
+five-little-pigs
 flow
 flowers-for-algernon
 flowers-in-the-attic
@@ -307,6 +320,7 @@ georges-marvelous-medicine
 gideon-the-ninth
 giovannis-room
 go-tell-it-on-the-mountain
+god-emperor-of-dune
 godel-escher-bach-an-eternal-golden-braid
 gods-bits-of-wood
 going-postal
@@ -315,6 +329,7 @@ golden-son
 gone-girl
 gone-with-the-wind
 good-girl-bad-blood
+gravitys-rainbow
 green-eggs-and-ham
 greenlights
 grit
@@ -332,7 +347,9 @@ harry-potter-and-the-order-of-the-phoenix
 heart-of-a-dog
 hearts-in-atlantis
 heated-rivalry
+hells-angels-a-strange-and-terrible-saga
 her-body-and-other-parties
+hex
 hillbilly-elegy
 his-dark-materials
 his-last-bow
@@ -375,6 +392,8 @@ im-glad-my-mom-died
 in-cold-blood
 in-defense-of-food
 in-evil-hour
+in-five-years
+in-order-to-live
 in-search-of-lost-time
 in-the-dream-house
 in-the-miso-soup
@@ -399,6 +418,7 @@ ishmael
 it
 it-cant-happen-here
 it-starts-with-us
+its-in-his-kiss
 james
 james-and-the-giant-peach
 jaws
@@ -419,6 +439,7 @@ kim-jiyoung-born-1982
 kindred
 king-lear
 king-solomons-mines
+know-my-name
 kokoro
 labyrinths
 leaf-storm
@@ -470,6 +491,7 @@ memoirs-of-sherlock-holmes
 memories-dreams-reflections
 memories-of-my-melancholy-whores
 men-are-from-mars-women-are-from-venus
+mercury-and-me
 mere-christianity
 metamorphoses
 mexican-gothic
@@ -503,6 +525,7 @@ murphy
 musicophilia
 my-family-and-other-animals
 my-lesbian-experience-with-loneliness
+my-policeman
 my-sister-the-serial-killer
 mythologies
 nada
@@ -516,9 +539,11 @@ needful-things
 nervous-conditions
 neuromancer
 never-cry-wolf
+never-go-back
 never-split-the-difference
 neverwhere
 new-moon
+nick-and-charlie
 nicomachean-ethics
 night
 night-at-the-crossroads
@@ -574,6 +599,7 @@ outwitting-the-devil
 p-s-i-still-love-you
 pale-fire
 palomar
+paper-towns
 parable-of-the-sower
 parable-of-the-talents
 paradise
@@ -622,6 +648,7 @@ pygmalion
 qed
 querelle-of-brest
 quiet
+r-u-r-and-the-insect-play
 ramayana
 rapture-in-death
 ready-player-one
@@ -654,6 +681,7 @@ sarahs-key
 scary-stories-to-tell-in-the-dark
 scythe
 second-foundation
+secrets-of-the-millionaire-mind
 severance
 shadow-and-bone
 shall-we-tell-the-president
@@ -667,11 +695,14 @@ skeleton-crew
 skinny-legs-and-all
 slammed
 slaughterhouse-five
+sleeping-murder
 small-country
+small-gods
 smile
 smillas-sense-of-snow
 snow
 snow-crash
+snow-falling-on-cedars
 so-long-a-letter
 sodom-and-gomorrah
 sold
@@ -691,6 +722,7 @@ steve-jobs
 stone-butch-blues
 stories-of-your-life-and-others
 storm-of-the-century
+strange-pilgrims
 suicide-med
 suite-francaise
 sula
@@ -724,6 +756,7 @@ the-art-of-thinking-clearly
 the-artists-way
 the-audacity-of-hope
 the-austere-academy
+the-authoritative-calvin-and-hobbes
 the-autobiography-of-malcolm-x
 the-autumn-of-the-patriarch
 the-awakening-smith
@@ -735,6 +768,7 @@ the-bfg
 the-big-four
 the-black-dahlia
 the-blank-slate
+the-blind-owl
 the-blind-watchmaker
 the-blue-castle
 the-bluest-eye
@@ -743,6 +777,7 @@ the-body-keeps-the-score
 the-bonesetters-daughter
 the-book-of-disquiet
 the-book-of-five-rings
+the-book-of-laughter-and-forgetting
 the-botany-of-desire
 the-boxcar-children
 the-boy-in-the-striped-pyjamas
@@ -772,6 +807,7 @@ the-conformist
 the-cossacks
 the-courage-to-be-disliked
 the-cruel-prince
+the-crush
 the-crying-of-lot-49
 the-cuckoos-calling
 the-curious-incident-of-the-dog-in-the-night-time
@@ -796,6 +832,7 @@ the-drawing-of-the-three
 the-dream-of-the-red-chamber
 the-duke-and-i
 the-elementary-particles
+the-elite
 the-enemy
 the-essays
 the-essential-rumi
@@ -803,10 +840,12 @@ the-exorcist
 the-eye
 the-eye-of-the-world
 the-eyes-of-darkness
+the-eyes-of-the-dragon
 the-faerie-queene
 the-fall
 the-fault-in-our-stars
 the-feast-of-the-goat
+the-federalist
 the-fifth-woman
 the-fine-print
 the-fire-next-time
@@ -865,6 +904,7 @@ the-inheritance-games
 the-innovators-dilemma
 the-interpreters
 the-invisible-life-of-addie-larue
+the-iron-heel
 the-island-of-the-day-before
 the-japanese-lover
 the-jewel-of-seven-stars
@@ -879,6 +919,7 @@ the-last-battle
 the-last-days-of-hitler
 the-last-days-of-socrates
 the-last-lecture
+the-last-man
 the-last-olympian
 the-last-precinct
 the-last-straw
@@ -922,6 +963,7 @@ the-midnight-library
 the-millionaire-master-plan
 the-monk-who-sold-his-ferrari
 the-moon-is-a-harsh-mistress
+the-moon-is-down
 the-moors-last-sigh
 the-mountain-is-you
 the-murders-in-the-rue-morgue
@@ -940,6 +982,7 @@ the-number-devil
 the-obstacle-is-the-way
 the-ocean-at-the-end-of-the-lane
 the-omnivores-dilemma
+the-once-and-future-king
 the-origins-of-totalitarianism
 the-outsiders
 the-overstory
@@ -968,6 +1011,8 @@ the-price-of-salt
 the-princess-and-the-goblin
 the-princess-of-cleves
 the-priory-of-the-orange-tree
+the-psychiatrist
+the-purpose-driven-life
 the-queen-of-the-south
 the-railway-children
 the-rape-of-the-lock
@@ -999,6 +1044,7 @@ the-selection
 the-sellout
 the-seven-deaths-of-evelyn-hardcastle
 the-seven-husbands-of-evelyn-hugo
+the-shadow-rising
 the-shining
 the-sign-of-four
 the-silence-of-the-lambs
@@ -1024,6 +1070,7 @@ the-suitcase
 the-summer-book
 the-sun-also-rises
 the-sun-and-her-flowers
+the-sun-is-also-a-star
 the-sword-of-summer
 the-talented-mr-ripley
 the-tempest
@@ -1060,6 +1107,7 @@ the-way-of-zen
 the-white-book
 the-white-castle
 the-white-lioness
+the-white-mountains
 the-wicked-king
 the-wild-robot
 the-wind-up-bird-chronicle
@@ -1091,6 +1139,7 @@ thunderhead
 to-all-the-boys-ive-loved-before
 to-selena-with-love
 to-the-lighthouse
+tokyo-ghoul-vol-1
 tools-of-titans
 trading-in-the-zone
 train-to-pakistan
@@ -1104,6 +1153,7 @@ twilight
 two-little-girls-in-blue
 uglies
 ugly-love
+ultralearning
 unbroken
 uncle-vanya
 under-the-dome
