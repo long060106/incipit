@@ -1,5 +1,5 @@
 {
- "turn": 39,
+ "turn": 50,
  "pages": {
   "latin american fiction": "done",
   "korean fiction": "done",
@@ -28,14 +28,14 @@
   "classic literature": 2,
   "magical realism": "done",
   "history": 2,
-  "science": 2,
+  "science": 3,
   "science fiction": 2,
   "drama": 2,
   "english literature": 2,
   "translations into english": 2,
   "french literature": "done",
   "philosophy": 2,
-  "psychology": 2,
+  "psychology": 3,
   "american literature": 2,
   "nonfiction": 2,
   "romance": 2,
@@ -48,7 +48,8 @@
   "spanish fiction": "done",
   "poetry": 2,
   "essays": "done",
-  "dystopias": "done"
+  "dystopias": "done",
+  "fantasy": 2
  },
  "refused": [
   "/works/OL6658317W",
@@ -285,6 +286,17 @@
   "/works/OL7973699W",
   "/works/OL1970688W",
   "/works/OL16802331W",
-  "/works/OL42542598W"
+  "/works/OL42542598W",
+  "/works/OL81600W",
+  "/works/OL16002869W",
+  "/works/OL17886378W",
+  "/works/OL25742643W",
+  "/works/OL3266788W",
+  "/works/OL2018966W",
+  "/works/OL1881226W",
+  "/works/OL24165W",
+  "/works/OL20207690W",
+  "/works/OL18011053W",
+  "/works/OL15332376W"
  ]
 }

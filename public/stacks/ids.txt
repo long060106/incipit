@@ -30,6 +30,7 @@ a-long-way-gone
 a-man-of-the-people
 a-mans-head
 a-mans-place
+a-mind-for-numbers
 a-new-earth
 a-pale-view-of-hills
 a-passage-to-india
@@ -98,6 +99,7 @@ anxious-people
 apology
 archers-voice
 arrow-of-god
+artemis
 artificial-intelligence-a-modern-approach
 arturos-island
 as-a-man-thinketh
@@ -108,12 +110,14 @@ astrophysics-for-people-in-a-hurry
 atomic-habits
 atonement
 attached
+attitude-is-everything
 aunt-julia-and-the-scriptwriter
 aura
 autobiography-of-a-yogi
 babbitt
 babel
 back-to-eden
+bad-blood
 bad-feminist
 bad-luck-and-trouble
 bag-of-bones
@@ -128,11 +132,13 @@ behave
 behold-a-pale-horse
 being-and-nothingness
 being-and-time
+being-mortal
 bel-ami
 better-than-the-movies
 between-the-world-and-me
 beware-of-pity
 beyond-the-wand
+biomimicry
 black-notice
 bleak-house
 blink
@@ -149,6 +155,7 @@ bridget-joness-diary
 brief-answers-to-the-big-questions
 bring-up-the-bodies
 brown-girl-dreaming
+bullshit-jobs
 calculus
 call-me-by-your-name
 cant-hurt-me
@@ -185,6 +192,7 @@ city-of-the-beasts
 clear-and-present-danger
 collapse
 colorless-tsukuru-tazaki-and-his-years-of-pilgrimage
+comet-in-moominland
 common-sense
 confessions
 confessions-minato
@@ -202,6 +210,7 @@ crooked-house
 crooked-kingdom
 crooked-plow
 crossed
+crown-of-midnight
 crucial-conversations-tools-for-talking-when-stakes-are-high
 cry-the-beloved-country
 crying-in-h-mart
@@ -230,6 +239,7 @@ democracy-in-america
 demon-copperhead
 demon-slayer-kimetsu-no-yaiba-vol-1
 demons
+design-with-nature
 despair
 destroy-me
 diary-of-a-country-priest
@@ -281,6 +291,7 @@ eva-luna
 every-heart-a-doorway
 every-last-word
 everything-is-f-cked
+evicted
 exemplary-novels
 exile-and-the-kingdom
 fables
@@ -291,6 +302,7 @@ faust
 fear-and-trembling
 fear-and-trembling-kierkegaard
 fear-no-evil
+feminism-is-for-everybody
 fight-club
 finding-me
 fire-blood
@@ -332,6 +344,7 @@ good-girl-bad-blood
 gravitys-rainbow
 green-eggs-and-ham
 greenlights
+grendel
 grit
 guards-guards
 guts
@@ -347,6 +360,7 @@ harry-potter-and-the-order-of-the-phoenix
 heart-of-a-dog
 hearts-in-atlantis
 heated-rivalry
+heir-of-fire
 hells-angels-a-strange-and-terrible-saga
 her-body-and-other-parties
 hex
@@ -363,6 +377,7 @@ hopeless
 hopscotch
 horton-hears-a-who
 house-of-leaves
+how-the-mind-works
 how-to
 how-to-be-an-antiracist
 how-to-do-nothing
@@ -407,6 +422,7 @@ innocent-erendira-and-her-heartless-grandmother
 inside-out-back-again
 insomnia
 insurgent
+interesting-times
 interview-with-the-vampire
 into-the-wild
 into-the-wild-krakauer
@@ -422,6 +438,7 @@ its-in-his-kiss
 james
 james-and-the-giant-peach
 jaws
+john-donne-poetry
 johnny-tremain
 jonathan-livingston-seagull
 jos-boys
@@ -433,12 +450,14 @@ just-after-sunset
 just-kids
 justice
 kafka-on-the-shore
+keeper-of-the-lost-cities
 kensukes-kingdom
 killing-floor
 kim-jiyoung-born-1982
 kindred
 king-lear
 king-solomons-mines
+klara-and-the-sun
 know-my-name
 kokoro
 labyrinths
@@ -472,6 +491,7 @@ love-is-a-dog-from-hell
 love-on-the-brain
 macbeth
 maigret-and-the-tramp
+make-your-bed
 malgudi-days
 manon-lescaut
 mans-fate
@@ -527,11 +547,13 @@ my-family-and-other-animals
 my-lesbian-experience-with-loneliness
 my-policeman
 my-sister-the-serial-killer
+my-year-of-rest-and-relaxation
 mythologies
 nada
 naked-lunch
 nana
 narcissus-and-goldmund
+naruto-vol-1-uzumaki-naruto
 native-son
 natural-history
 nausea
@@ -566,6 +588,7 @@ of-love-and-other-demons
 of-love-and-shadows
 of-mice-and-men
 oh-the-places-youll-go
+oh-the-thinks-you-can-think
 old-school
 on-food-and-cooking
 on-heroes-and-tombs
@@ -628,7 +651,9 @@ player-piano
 please-look-after-mom
 poems
 poems-kabbani
+poems-wilde
 poetics
+poirot-investigates
 politics
 pollyanna
 post-office
@@ -642,6 +667,7 @@ project-hail-mary
 prometheus-bound
 prozac-nation
 psycho-cybernetics
+psychology-themes-and-variations
 punk-57
 purple-hibiscus
 pygmalion
@@ -669,6 +695,7 @@ revolution-2020
 rework
 rich-dad-poor-dad-for-teens
 ring
+ringworld
 roadside-picnic
 rock-paper-scissors
 room
@@ -722,6 +749,7 @@ steve-jobs
 stone-butch-blues
 stories-of-your-life-and-others
 storm-of-the-century
+storytelling-with-data
 strange-pilgrims
 suicide-med
 suite-francaise
@@ -731,6 +759,7 @@ surrounded-by-idiots
 symposium
 talk-like-ted
 talking-with-psychopaths-and-savages
+technical-analysis-of-stock-trends
 tender-is-the-flesh
 tender-is-the-night
 tenth-of-december
@@ -753,6 +782,7 @@ the-art-of-loving
 the-art-of-money-getting
 the-art-of-seduction
 the-art-of-thinking-clearly
+the-art-of-war-machiavelli
 the-artists-way
 the-audacity-of-hope
 the-austere-academy
@@ -770,6 +800,7 @@ the-black-dahlia
 the-blank-slate
 the-blind-owl
 the-blind-watchmaker
+the-blood-of-olympus
 the-blue-castle
 the-bluest-eye
 the-body-in-the-library
@@ -781,6 +812,7 @@ the-book-of-laughter-and-forgetting
 the-botany-of-desire
 the-boxcar-children
 the-boy-in-the-striped-pyjamas
+the-boy-the-mole-the-fox-and-the-horse
 the-boy-who-harnessed-the-wind
 the-buddha-in-the-attic
 the-burning-plain
@@ -823,14 +855,17 @@ the-death-cure
 the-death-of-ivan-ilyich
 the-design-of-everyday-things
 the-devil-in-the-white-city
+the-diary-of-a-ceo
 the-diary-of-anne-frank
 the-discovery-of-heaven
 the-dispossessed
 the-dogs-of-riga
+the-door-in-the-wall
 the-dragons-of-eden
 the-drawing-of-the-three
 the-dream-of-the-red-chamber
 the-duke-and-i
+the-edge-of-the-sea
 the-elementary-particles
 the-elite
 the-enemy
@@ -858,6 +893,7 @@ the-gambler
 the-game-of-life-and-how-to-play-it
 the-ghost-bride
 the-girl-on-the-train
+the-girl-who-drank-the-moon
 the-girl-who-kicked-the-hornets-nest
 the-girl-who-played-with-fire
 the-girl-with-all-the-gifts
@@ -878,6 +914,7 @@ the-green-witch
 the-guest-list
 the-gulag-archipelago
 the-gunslinger
+the-halloween-tree
 the-hard-way
 the-hating-game
 the-haunting-of-hill-house
@@ -937,6 +974,7 @@ the-little-mermaid
 the-long-haul
 the-long-ships
 the-long-walk
+the-long-way-to-a-small-angry-planet
 the-lorax
 the-lord-of-the-rings
 the-lost-boy
@@ -947,6 +985,7 @@ the-lost-world-crichton
 the-love-hypothesis
 the-lover
 the-magic-mountain
+the-magic-of-reality
 the-magic-of-the-lost-temple
 the-magic-of-thinking-big
 the-magicians-nephew
@@ -955,6 +994,8 @@ the-man-in-the-high-castle
 the-man-who-mistook-his-wife-for-a-hat
 the-man-who-smiled
 the-man-without-qualities
+the-mark-of-athena
+the-marriage-of-anansewa
 the-martian-chronicles
 the-maze-runner
 the-mephisto-club
@@ -995,6 +1036,7 @@ the-people-in-the-trees
 the-perfect-storm
 the-perks-of-being-a-wallflower
 the-phantom-tollbooth
+the-phoenix-project
 the-pilgrims-progress
 the-pillars-of-the-earth
 the-plague
@@ -1023,6 +1065,7 @@ the-restaurant-at-the-end-of-the-universe
 the-return-of-sherlock-holmes
 the-return-of-the-king
 the-return-of-the-native
+the-righteous-mind
 the-rise-and-fall-of-the-third-reich
 the-road-less-traveled
 the-road-to-serfdom
@@ -1044,6 +1087,7 @@ the-selection
 the-sellout
 the-seven-deaths-of-evelyn-hardcastle
 the-seven-husbands-of-evelyn-hugo
+the-seven-principles-for-making-marriage-work
 the-shadow-rising
 the-shining
 the-sign-of-four
@@ -1052,6 +1096,7 @@ the-silent-patient
 the-silmarillion
 the-silver-chair
 the-sirens-of-titan
+the-six-pillars-of-self-esteem
 the-sixth-extinction
 the-slave-girl
 the-slippery-slope
@@ -1116,6 +1161,7 @@ the-witches-of-eastwick
 the-witching-hour
 the-woman-in-me
 the-words
+the-world-as-i-see-it
 the-worldly-philosophers
 the-wretched-of-the-earth
 the-year-of-the-flood
@@ -1157,8 +1203,11 @@ ultralearning
 unbroken
 uncle-vanya
 under-the-dome
+understanding-public-policy
+unmasking-autism
 unravel-me
 untamed
+unwind
 utilitarianism
 v-for-vendetta
 violet-bent-backwards-over-the-grass
@@ -1211,6 +1260,7 @@ yellowface
 yes-please
 yotsuba-vol-1
 you-are-a-badass
+your-inner-fish
 youve-reached-sam
 zen-and-the-art-of-motorcycle-maintenance
 zero-to-one
