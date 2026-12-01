@@ -48,6 +48,7 @@ a-thousand-boy-kisses
 a-thousand-splendid-suns
 a-time-to-kill
 a-tree-grows-in-brooklyn
+a-vindication-of-the-rights-of-woman
 a-walk-in-the-woods
 a-wild-sheep-chase
 a-wizard-of-earthsea
@@ -106,6 +107,7 @@ as-a-man-thinketh
 as-good-as-dead
 as-long-as-the-lemon-trees-grow
 as-you-like-it
+asterix-the-gaul
 astrophysics-for-people-in-a-hurry
 atomic-habits
 atonement
@@ -128,6 +130,7 @@ batman-year-one
 baudolino
 beach-read
 becoming
+before-december
 behave
 behold-a-pale-horse
 being-and-nothingness
@@ -140,6 +143,7 @@ beware-of-pity
 beyond-the-wand
 biomimicry
 black-notice
+blankets
 bleak-house
 blink
 bonjour-tristesse
@@ -156,6 +160,7 @@ brief-answers-to-the-big-questions
 bring-up-the-bodies
 brown-girl-dreaming
 bullshit-jobs
+bunny
 calculus
 call-me-by-your-name
 cant-hurt-me
@@ -176,6 +181,7 @@ champion
 charlie-and-the-chocolate-factory
 charlottes-web
 chicka-chicka-boom-boom
+childhoods-end
 children-of-dune
 children-of-time
 chinese-cinderella
@@ -199,10 +205,12 @@ confessions-minato
 confessions-of-a-mask
 confessions-of-zeno
 confessions-rousseau
+consider-phlebas
 contact
 contagious
 coraline
 cousin-bette
+cranford
 crazy-rich-asians
 credence
 cronopios-and-famas
@@ -259,8 +267,11 @@ doctor-zhivago
 dom-casmurro
 dona-flor-and-her-two-husbands
 dork-diaries
+dork-diaries-7-tales-from-a-not-so-glam-tv-star
+dorothy-and-the-wizard-in-oz
 double-down
 down-and-out-in-paris-and-london
+dragon-ball
 dragon-rider
 dragonflight
 dress-your-family-in-corduroy-and-denim
@@ -270,6 +281,8 @@ east-of-eden
 eat-that-frog
 eaters-of-the-dead
 echo-burning
+economic-development
+egalias-daughters
 el-deafo
 el-filibusterismo
 eleanor-oliphant-is-completely-fine
@@ -298,10 +311,12 @@ fables
 faceless-killers
 fairy-tales-and-stories
 family-sayings
+fast-food-nation
 faust
 fear-and-trembling
 fear-and-trembling-kierkegaard
 fear-no-evil
+feel-the-fear-and-do-it-anyway
 feminism-is-for-everybody
 fight-club
 finding-me
@@ -318,6 +333,7 @@ forever
 foucaults-pendulum
 foundation
 foundation-and-empire
+foundations-edge
 four-thousand-weeks
 fox-in-socks
 freedom-from-the-known
@@ -326,9 +342,11 @@ from-the-earth-to-the-moon
 fun-home
 galapagos
 games-people-play
+gardens-of-the-moon
 gathering-blue
 gender-queer
 georges-marvelous-medicine
+getting-to-yes
 gideon-the-ninth
 giovannis-room
 go-tell-it-on-the-mountain
@@ -363,6 +381,7 @@ heated-rivalry
 heir-of-fire
 hells-angels-a-strange-and-terrible-saga
 her-body-and-other-parties
+hercule-poirots-christmas
 hex
 hillbilly-elegy
 his-dark-materials
@@ -384,6 +403,7 @@ how-to-do-nothing
 how-to-make-money-in-stocks
 how-to-read-a-book
 how-to-win-friends-and-influence-people
+how-we-think
 howls-moving-castle
 human-acts
 humankind-a-hopeful-history
@@ -395,6 +415,7 @@ i-fell-in-love-with-hope
 i-have-to-tell-you-something
 i-know-why-the-caged-bird-sings
 i-robot
+i-too-had-a-love-story
 i-want-to-die-but-i-want-to-eat-tteokbokki
 icebreaker
 if-cats-disappeared-from-the-world
@@ -431,10 +452,12 @@ invisible
 invisible-planets
 invitation-to-the-game
 ishmael
+island-of-the-blue-dolphins
 it
 it-cant-happen-here
 it-starts-with-us
 its-in-his-kiss
+its-trevor-noah-born-a-crime-stories-from-a-south-african-childhood-ad
 james
 james-and-the-giant-peach
 jaws
@@ -469,6 +492,7 @@ less
 lessons-in-chemistry
 let-the-right-one-in
 letter-to-his-father
+letters-from-a-stoic
 letters-of-a-portuguese-nun
 letters-to-a-young-poet
 letters-to-milena
@@ -479,6 +503,7 @@ life-a-users-manual
 life-as-we-knew-it
 life-on-the-mississippi
 life-the-universe-and-everything
+liseys-story
 little-big
 little-men
 long-walk-to-freedom
@@ -496,12 +521,14 @@ malgudi-days
 manon-lescaut
 mans-fate
 manufacturing-consent
+march-book-one
 market-wizards
 martin-eden
 mastery
 matilda
 maurice
 maus
+maybe-someday
 maybe-you-should-talk-to-someone
 me-before-you
 me-talk-pretty-one-day
@@ -511,6 +538,7 @@ memoirs-of-sherlock-holmes
 memories-dreams-reflections
 memories-of-my-melancholy-whores
 men-are-from-mars-women-are-from-venus
+men-without-women
 mercury-and-me
 mere-christianity
 metamorphoses
@@ -558,6 +586,7 @@ native-son
 natural-history
 nausea
 needful-things
+neither-trumpets-nor-drums
 nervous-conditions
 neuromancer
 never-cry-wolf
@@ -602,6 +631,7 @@ once-upon-a-broken-heart
 one-day-in-the-life-of-ivan-denisovich
 one-fish-two-fish-red-fish-blue-fish
 one-flew-over-the-cuckoos-nest
+one-last-stop
 one-no-one-and-one-hundred-thousand
 one-of-us-is-lying
 one-of-us-is-next
@@ -656,6 +686,7 @@ poetics
 poirot-investigates
 politics
 pollyanna
+poor-folk
 post-office
 predictably-irrational
 pretties
@@ -684,6 +715,7 @@ red-rising
 red-sorghum
 red-storm-rising
 red-white-royal-blue
+redeeming-love
 redshirts
 redwall
 reminders-of-him
@@ -725,6 +757,7 @@ slaughterhouse-five
 sleeping-murder
 small-country
 small-gods
+small-is-beautiful
 smile
 smillas-sense-of-snow
 snow
@@ -748,6 +781,7 @@ steelheart
 steve-jobs
 stone-butch-blues
 stories-of-your-life-and-others
+storm-front
 storm-of-the-century
 storytelling-with-data
 strange-pilgrims
@@ -818,6 +852,7 @@ the-buddha-in-the-attic
 the-burning-plain
 the-butterfly-garden
 the-butterflys-burden
+the-care-keeping-of-you
 the-case-book-of-sherlock-holmes
 the-castle
 the-castle-of-otranto
@@ -846,6 +881,7 @@ the-curious-incident-of-the-dog-in-the-night-time
 the-cyberiad
 the-da-vinci-code
 the-daily-laws
+the-dawn-of-everything
 the-day-of-the-triffids
 the-days-of-abandonment
 the-de-santis-marriage
@@ -889,6 +925,7 @@ the-flanders-panel
 the-flowers-of-evil
 the-four-agreements
 the-freedom-writers-diary
+the-gallic-war-and-the-civil-war
 the-gambler
 the-game-of-life-and-how-to-play-it
 the-ghost-bride
@@ -904,6 +941,7 @@ the-glass-castle
 the-glass-menagerie
 the-god-delusion
 the-golden-ass
+the-golden-bough
 the-goldfinch
 the-grapes-of-wrath
 the-graveyard-book
@@ -915,11 +953,13 @@ the-guest-list
 the-gulag-archipelago
 the-gunslinger
 the-halloween-tree
+the-happy-prince-and-other-tales
 the-hard-way
 the-hating-game
 the-haunting-of-hill-house
 the-help
 the-hidden-life-of-trees
+the-hidden-oracle
 the-hired-girl
 the-histories
 the-history-of-alexander-the-great
@@ -1007,6 +1047,7 @@ the-moon-is-a-harsh-mistress
 the-moon-is-down
 the-moors-last-sigh
 the-mountain-is-you
+the-murder-at-the-vicarage
 the-murders-in-the-rue-morgue
 the-mysterious-affair-at-styles
 the-mysterious-island
@@ -1024,6 +1065,7 @@ the-obstacle-is-the-way
 the-ocean-at-the-end-of-the-lane
 the-omnivores-dilemma
 the-once-and-future-king
+the-ones-who-walk-away-from-omelas
 the-origins-of-totalitarianism
 the-outsiders
 the-overstory
@@ -1061,6 +1103,7 @@ the-rape-of-the-lock
 the-raven
 the-reader
 the-rebel
+the-red-pyramid
 the-restaurant-at-the-end-of-the-universe
 the-return-of-sherlock-holmes
 the-return-of-the-king
@@ -1116,9 +1159,13 @@ the-summer-book
 the-sun-also-rises
 the-sun-and-her-flowers
 the-sun-is-also-a-star
+the-sword-in-the-stone
 the-sword-of-summer
 the-talented-mr-ripley
+the-tao-of-physics
 the-tempest
+the-testaments
+the-theory-of-everything
 the-things-we-leave-unfinished
 the-things-you-can-see-only-when-you-slow-down
 the-throne-of-fire
@@ -1186,6 +1233,7 @@ to-all-the-boys-ive-loved-before
 to-selena-with-love
 to-the-lighthouse
 tokyo-ghoul-vol-1
+tomie
 tools-of-titans
 trading-in-the-zone
 train-to-pakistan
@@ -1247,9 +1295,11 @@ wicked
 wintersmith
 wishtree
 without-fail
+wizard-and-glass
 wolves-of-the-calla
 woman-at-point-zero
 women-in-love
+women-race-and-class
 women-who-love-too-much
 women-who-run-with-the-wolves
 wonder
