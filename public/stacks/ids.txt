@@ -1,3 +1,4 @@
+1-is-one
 101-essays-that-will-change-the-way-you-think
 1491-new-revelations-of-the-americas-before-columbus
 1q84
@@ -5,6 +6,7 @@
 21-lessons-for-the-21st-century
 22-cells-in-nuremberg
 2666
+4-50-from-paddington
 400-days
 61-hours
 a-canticle-for-leibowitz
@@ -79,7 +81,9 @@ american-prometheus
 american-psycho
 amerika
 amusing-ourselves-to-death
+an-abundance-of-katherines
 an-autobiography-the-story-of-my-experiments-with-truth
+an-inspector-calls
 an-offer-from-a-gentleman
 anabasis
 anathem
@@ -107,8 +111,10 @@ as-a-man-thinketh
 as-good-as-dead
 as-long-as-the-lemon-trees-grow
 as-you-like-it
+assata-an-autobiography
 asterix-the-gaul
 astrophysics-for-people-in-a-hurry
+at-the-mountains-of-madness
 atomic-habits
 atonement
 attached
@@ -137,6 +143,7 @@ being-and-nothingness
 being-and-time
 being-mortal
 bel-ami
+believe-it-to-achieve-it
 better-than-the-movies
 between-the-world-and-me
 beware-of-pity
@@ -196,6 +203,7 @@ citizen
 city-of-bones
 city-of-the-beasts
 clear-and-present-danger
+closer
 collapse
 colorless-tsukuru-tazaki-and-his-years-of-pilgrimage
 comet-in-moominland
@@ -266,6 +274,7 @@ doctor-faustus-marlowe
 doctor-zhivago
 dom-casmurro
 dona-flor-and-her-two-husbands
+dopamine-nation
 dork-diaries
 dork-diaries-7-tales-from-a-not-so-glam-tv-star
 dorothy-and-the-wizard-in-oz
@@ -274,6 +283,7 @@ down-and-out-in-paris-and-london
 dragon-ball
 dragon-rider
 dragonflight
+dream-psychology
 dress-your-family-in-corduroy-and-denim
 drive-the-surprising-truth-about-what-motivates-us
 dune-messiah
@@ -317,13 +327,16 @@ fear-and-trembling
 fear-and-trembling-kierkegaard
 fear-no-evil
 feel-the-fear-and-do-it-anyway
+feet-of-clay
 feminism-is-for-everybody
 fight-club
 finding-me
 fire-blood
 firestarter
+first-term-at-malory-towers
 five-feet-apart
 five-little-pigs
+five-survive
 flow
 flowers-for-algernon
 flowers-in-the-attic
@@ -336,8 +349,10 @@ foundation-and-empire
 foundations-edge
 four-thousand-weeks
 fox-in-socks
+freedom-at-midnight
 freedom-from-the-known
 friends-lovers-and-the-big-terrible-thing
+frightfuls-mountain
 from-the-earth-to-the-moon
 fun-home
 galapagos
@@ -380,9 +395,11 @@ hearts-in-atlantis
 heated-rivalry
 heir-of-fire
 hells-angels-a-strange-and-terrible-saga
+henry-v
 her-body-and-other-parties
 hercule-poirots-christmas
 hex
+hidden-figures
 hillbilly-elegy
 his-dark-materials
 his-last-bow
@@ -400,10 +417,12 @@ how-the-mind-works
 how-to
 how-to-be-an-antiracist
 how-to-do-nothing
+how-to-lie-with-statistics
 how-to-make-money-in-stocks
 how-to-read-a-book
 how-to-win-friends-and-influence-people
 how-we-think
+howl-and-other-poems
 howls-moving-castle
 human-acts
 humankind-a-hopeful-history
@@ -436,6 +455,7 @@ in-the-miso-soup
 in-the-skin-of-a-lion
 in-the-woods
 incidents-in-the-life-of-a-slave-girl
+india-after-gandhi
 india-from-curzon-to-nehru-and-after
 inferno
 inferno-brown
@@ -508,12 +528,14 @@ little-big
 little-men
 long-walk-to-freedom
 looking-for-alaska
+lord-of-chaos
 lord-of-the-flies
 lords-of-easy-money
 love-from-a-to-z
 love-in-the-time-of-cholera
 love-is-a-dog-from-hell
 love-on-the-brain
+love-theoretically
 macbeth
 maigret-and-the-tramp
 make-your-bed
@@ -590,6 +612,7 @@ neither-trumpets-nor-drums
 nervous-conditions
 neuromancer
 never-cry-wolf
+never-finished
 never-go-back
 never-split-the-difference
 neverwhere
@@ -735,15 +758,18 @@ sacred-games
 sailor-moon-vol-1
 saint-manuel-bueno-martyr
 salems-lot
+salome
 salvage-the-bones
 sarahs-key
 scary-stories-to-tell-in-the-dark
 scythe
 second-foundation
 secrets-of-the-millionaire-mind
+security-analysis
 severance
 shadow-and-bone
 shall-we-tell-the-president
+sharp-objects
 shatter-me
 shoe-dog
 shogun
@@ -766,6 +792,7 @@ snow-falling-on-cedars
 so-long-a-letter
 sodom-and-gomorrah
 sold
+solitaire
 something-i-never-told-you
 something-wicked-this-way-comes
 sonnets
@@ -783,6 +810,7 @@ stone-butch-blues
 stories-of-your-life-and-others
 storm-front
 storm-of-the-century
+stormbreaker
 storytelling-with-data
 strange-pilgrims
 suicide-med
@@ -801,6 +829,7 @@ the-33-strategies-of-war
 the-4-hour-workweek
 the-48-laws-of-power
 the-5-am-club
+the-50th-law
 the-5th-wave
 the-a-b-c-murders
 the-adolescent
@@ -809,6 +838,7 @@ the-aeneid
 the-age-of-surveillance-capitalism
 the-alchemist-jonson
 the-aleph
+the-amber-spyglass
 the-angels-game
 the-anthropocene-reviewed
 the-antichrist
@@ -826,6 +856,8 @@ the-autumn-of-the-patriarch
 the-awakening-smith
 the-ballad-of-songbirds-and-snakes
 the-battle-of-the-labyrinth
+the-beak-of-the-finch
+the-beautiful-and-damned
 the-bell-jar
 the-bellini-bride
 the-bfg
@@ -857,6 +889,7 @@ the-case-book-of-sherlock-holmes
 the-castle
 the-castle-of-otranto
 the-cat-in-the-hat
+the-caves-of-steel
 the-charterhouse-of-parma
 the-cheese-and-the-worms
 the-cherry-orchard
@@ -920,6 +953,8 @@ the-federalist
 the-fifth-woman
 the-fine-print
 the-fire-next-time
+the-firework-makers-daughter
+the-firm
 the-five-people-you-meet-in-heaven
 the-flanders-panel
 the-flowers-of-evil
@@ -929,6 +964,7 @@ the-gallic-war-and-the-civil-war
 the-gambler
 the-game-of-life-and-how-to-play-it
 the-ghost-bride
+the-girl-in-room-105
 the-girl-on-the-train
 the-girl-who-drank-the-moon
 the-girl-who-kicked-the-hornets-nest
@@ -1000,6 +1036,7 @@ the-last-man
 the-last-olympian
 the-last-precinct
 the-last-straw
+the-last-unicorn
 the-last-wish
 the-late-mattia-pascal
 the-lathe-of-heaven
@@ -1054,6 +1091,7 @@ the-mysterious-island
 the-mystery-of-the-blue-train
 the-myth-of-sisyphus
 the-mythical-man-month
+the-naked-sun
 the-name-of-the-wind
 the-new-girl
 the-new-jim-crow
@@ -1084,9 +1122,11 @@ the-pillars-of-the-earth
 the-plague
 the-plot-against-america
 the-poet-x
+the-poisonwood-bible
 the-posthumous-memoirs-of-bras-cubas
 the-power
 the-power-broker
+the-power-of-birthdays-stars-numbers
 the-power-of-habit
 the-power-of-now
 the-power-of-positive-thinking
@@ -1099,6 +1139,7 @@ the-psychiatrist
 the-purpose-driven-life
 the-queen-of-the-south
 the-railway-children
+the-rainmaker
 the-rape-of-the-lock
 the-raven
 the-reader
@@ -1126,6 +1167,7 @@ the-second-world-war
 the-secret-adversary
 the-secret-agent
 the-secret-in-old-edinburgh
+the-secret-language-of-relationships
 the-selection
 the-sellout
 the-seven-deaths-of-evelyn-hardcastle
@@ -1133,6 +1175,7 @@ the-seven-husbands-of-evelyn-hugo
 the-seven-principles-for-making-marriage-work
 the-shadow-rising
 the-shining
+the-shock-doctrine
 the-sign-of-four
 the-silence-of-the-lambs
 the-silent-patient
@@ -1185,12 +1228,14 @@ the-twelve-chairs
 the-two-towers
 the-ugly-truth
 the-ultimate-hitchhikers-guide-to-the-galaxy
+the-uninhabitable-earth
 the-valley-of-fear
 the-vampire-lestat
 the-vanishing-half
 the-village-by-the-sea
 the-viscount-who-loved-me
 the-wanderer
+the-waste-land
 the-waste-lands
 the-watsons-go-to-birmingham-1963
 the-waves
@@ -1213,6 +1258,7 @@ the-worldly-philosophers
 the-wretched-of-the-earth
 the-year-of-the-flood
 the-yiddish-policemens-union
+their-eyes-were-watching-god
 then-she-was-gone
 therapy
 therese-raquin
@@ -1229,6 +1275,7 @@ this-side-of-paradise
 throne-of-glass
 through-the-looking-glass
 thunderhead
+tipping-the-velvet
 to-all-the-boys-ive-loved-before
 to-selena-with-love
 to-the-lighthouse
@@ -1268,6 +1315,7 @@ ways-of-seeing
 we-have-always-lived-in-the-castle
 we-need-to-talk-about-kevin
 we-should-all-be-feminists
+weapons-of-math-destruction
 welcome-to-dead-house
 well-always-have-summer
 what-i-talk-about-when-i-talk-about-running
@@ -1285,6 +1333,7 @@ white-nights
 white-noise
 who-fears-death
 who-moved-my-cheese
+who-will-cry-when-you-die
 whos-afraid-of-virginia-woolf
 whose-body
 why-does-he-do-that
@@ -1307,6 +1356,7 @@ wool
 world-war-z
 wyrd-sisters
 yellowface
+yertle-the-turtle
 yes-please
 yotsuba-vol-1
 you-are-a-badass

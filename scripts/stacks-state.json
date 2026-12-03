@@ -1,5 +1,5 @@
 {
- "turn": 42,
+ "turn": 0,
  "pages": {
   "latin american fiction": "done",
   "korean fiction": "done",
@@ -51,7 +51,9 @@
   "dystopias": "done",
   "fantasy": 2,
   "crime fiction": "done",
-  "economics": 2
+  "economics": 2,
+  "nature": "done",
+  "thriller": 2
  },
  "refused": [
   "/works/OL6658317W",
@@ -314,6 +316,20 @@
   "/works/OL17321263W",
   "/works/OL18170596W",
   "/works/OL452451W",
-  "/works/OL17883121W"
+  "/works/OL17883121W",
+  "/works/OL2680118W",
+  "/works/OL2647487W",
+  "/works/OL85336W",
+  "/works/OL3282884W",
+  "/works/OL222777W",
+  "/works/OL31821W",
+  "/works/OL167169W",
+  "/works/OL3368234W",
+  "/works/OL37534151W",
+  "/works/OL1400344W",
+  "/works/OL5599445W",
+  "/works/OL1821254W",
+  "/works/OL6035941W",
+  "/works/OL31191485W"
  ]
 }
