@@ -1,5 +1,5 @@
 {
- "turn": 0,
+ "turn": 43,
  "pages": {
   "latin american fiction": "done",
   "korean fiction": "done",
@@ -25,14 +25,14 @@
   "gothic fiction": "done",
   "japanese fiction": "done",
   "greek literature": "done",
-  "classic literature": 2,
+  "classic literature": 3,
   "magical realism": "done",
-  "history": 2,
+  "history": 3,
   "science": 3,
   "science fiction": 2,
   "drama": 2,
   "english literature": 2,
-  "translations into english": 2,
+  "translations into english": 3,
   "french literature": "done",
   "philosophy": 2,
   "psychology": 3,
@@ -330,6 +330,16 @@
   "/works/OL5599445W",
   "/works/OL1821254W",
   "/works/OL6035941W",
-  "/works/OL31191485W"
+  "/works/OL31191485W",
+  "/works/OL151104W",
+  "/works/OL15088382W",
+  "/works/OL42735465W",
+  "/works/OL7960560W",
+  "/works/OL24412371W",
+  "/works/OL270564W",
+  "/works/OL1806274W",
+  "/works/OL38077499W",
+  "/works/OL17710018W",
+  "/works/OL20429311W"
  ]
 }

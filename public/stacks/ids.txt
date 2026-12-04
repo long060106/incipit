@@ -28,6 +28,7 @@ a-heart-so-white
 a-history-of-western-philosophy
 a-little-life
 a-little-princess
+a-long-walk-to-water
 a-long-way-gone
 a-man-of-the-people
 a-mans-head
@@ -46,6 +47,7 @@ a-sand-county-almanac
 a-storm-of-swords
 a-study-in-scarlet
 a-suitable-boy
+a-theory-of-justice
 a-thousand-boy-kisses
 a-thousand-splendid-suns
 a-time-to-kill
@@ -80,6 +82,7 @@ american-pastoral
 american-prometheus
 american-psycho
 amerika
+among-the-hidden
 amusing-ourselves-to-death
 an-abundance-of-katherines
 an-autobiography-the-story-of-my-experiments-with-truth
@@ -178,6 +181,7 @@ captains-of-the-sands
 caraval
 carrie
 casino-royale
+caste
 catch-22
 catching-fire
 cato
@@ -204,6 +208,7 @@ city-of-bones
 city-of-the-beasts
 clear-and-present-danger
 closer
+cloud-atlas
 collapse
 colorless-tsukuru-tazaki-and-his-years-of-pilgrimage
 comet-in-moominland
@@ -234,7 +239,9 @@ cujo
 cutting-for-stone
 cyclops
 dance-dance-dance
+danse-macabre
 dare-to-lead
+daring-greatly
 dark-matter
 dark-places
 darkest-fear
@@ -295,11 +302,13 @@ economic-development
 egalias-daughters
 el-deafo
 el-filibusterismo
+eldest
 eleanor-oliphant-is-completely-fine
 eleanor-park
 elon-musk
 emotional-intelligence
 emotional-intelligence-2-0
+empire-of-pain
 enders-game
 entangled-life
 equal-rites
@@ -328,9 +337,11 @@ fear-and-trembling-kierkegaard
 fear-no-evil
 feel-the-fear-and-do-it-anyway
 feet-of-clay
+feminine-psychology
 feminism-is-for-everybody
 fight-club
 finding-me
+finnegans-wake
 fire-blood
 firestarter
 first-term-at-malory-towers
@@ -353,6 +364,7 @@ freedom-at-midnight
 freedom-from-the-known
 friends-lovers-and-the-big-terrible-thing
 frightfuls-mountain
+from-here-to-eternity
 from-the-earth-to-the-moon
 fun-home
 galapagos
@@ -360,10 +372,12 @@ games-people-play
 gardens-of-the-moon
 gathering-blue
 gender-queer
+gender-trouble
 georges-marvelous-medicine
 getting-to-yes
 gideon-the-ninth
 giovannis-room
+glass-sword
 go-tell-it-on-the-mountain
 god-emperor-of-dune
 godel-escher-bach-an-eternal-golden-braid
@@ -398,12 +412,14 @@ hells-angels-a-strange-and-terrible-saga
 henry-v
 her-body-and-other-parties
 hercule-poirots-christmas
+herland
 hex
 hidden-figures
 hillbilly-elegy
 his-dark-materials
 his-last-bow
 history-of-rome
+history-of-the-filipino-people
 history-of-the-peloponnesian-war
 hogfather
 homage-to-catalonia
@@ -413,6 +429,7 @@ hopeless
 hopscotch
 horton-hears-a-who
 house-of-leaves
+how-europe-underdeveloped-africa
 how-the-mind-works
 how-to
 how-to-be-an-antiracist
@@ -488,6 +505,7 @@ jos-boys
 journey-to-the-end-of-the-night
 journey-to-the-west
 julius-caesar
+jungs-map-of-the-soul
 junie-b-jones-and-a-little-monkey-business
 just-after-sunset
 just-kids
@@ -525,6 +543,7 @@ life-on-the-mississippi
 life-the-universe-and-everything
 liseys-story
 little-big
+little-house-on-the-prairie
 little-men
 long-walk-to-freedom
 looking-for-alaska
@@ -576,6 +595,7 @@ misery
 miss-peregrines-home-for-peculiar-children
 mist
 mockingjay
+models-attract-women-through-honesty
 molecular-biology-of-the-cell
 molloy
 money-master-the-game
@@ -584,6 +604,7 @@ mood-indigo
 moonwalking-with-einstein
 moralia
 mort
+mother-courage-and-her-children
 mother-goose-tales
 mother-night
 mr-mercedes
@@ -631,11 +652,13 @@ nobodys-boy
 northern-lights
 not-a-penny-more-not-a-penny-less
 not-without-my-daughter
+notes-from-a-small-island
 noughts-crosses
 nudge
 number-the-stars
 oblomov
 ocean-sea
+of-human-bondage
 of-love-and-other-demons
 of-love-and-shadows
 of-mice-and-men
@@ -661,6 +684,7 @@ one-of-us-is-next
 one-piece-vol-1-romance-dawn
 one-punch-man-vol-1
 one-shot
+open-veins-of-latin-america
 origin
 orlando
 orthodoxy
@@ -761,6 +785,7 @@ salems-lot
 salome
 salvage-the-bones
 sarahs-key
+satyricon
 scary-stories-to-tell-in-the-dark
 scythe
 second-foundation
@@ -803,6 +828,8 @@ specials
 split-second
 spring-snow
 spy-school-of-doom
+stardust
+starship-troopers
 start-with-why
 steelheart
 steve-jobs
@@ -838,6 +865,7 @@ the-aeneid
 the-age-of-surveillance-capitalism
 the-alchemist-jonson
 the-aleph
+the-alhambra
 the-amber-spyglass
 the-angels-game
 the-anthropocene-reviewed
@@ -848,6 +876,7 @@ the-art-of-seduction
 the-art-of-thinking-clearly
 the-art-of-war-machiavelli
 the-artists-way
+the-assassins-blade
 the-audacity-of-hope
 the-austere-academy
 the-authoritative-calvin-and-hobbes
@@ -860,6 +889,7 @@ the-beak-of-the-finch
 the-beautiful-and-damned
 the-bell-jar
 the-bellini-bride
+the-best-we-could-do
 the-bfg
 the-big-four
 the-black-dahlia
@@ -872,6 +902,7 @@ the-bluest-eye
 the-body-in-the-library
 the-body-keeps-the-score
 the-bonesetters-daughter
+the-book
 the-book-of-disquiet
 the-book-of-five-rings
 the-book-of-laughter-and-forgetting
@@ -914,6 +945,7 @@ the-curious-incident-of-the-dog-in-the-night-time
 the-cyberiad
 the-da-vinci-code
 the-daily-laws
+the-dark-prophecy
 the-dawn-of-everything
 the-day-of-the-triffids
 the-days-of-abandonment
@@ -930,6 +962,7 @@ the-discovery-of-heaven
 the-dispossessed
 the-dogs-of-riga
 the-door-in-the-wall
+the-dragonet-prophecy
 the-dragons-of-eden
 the-drawing-of-the-three
 the-dream-of-the-red-chamber
@@ -937,6 +970,8 @@ the-duke-and-i
 the-edge-of-the-sea
 the-elementary-particles
 the-elite
+the-enchanted-castle
+the-end-of-eternity
 the-enemy
 the-essays
 the-essential-rumi
@@ -992,10 +1027,12 @@ the-halloween-tree
 the-happy-prince-and-other-tales
 the-hard-way
 the-hating-game
+the-haunted-mask
 the-haunting-of-hill-house
 the-help
 the-hidden-life-of-trees
 the-hidden-oracle
+the-hiding-place
 the-hired-girl
 the-histories
 the-history-of-alexander-the-great
@@ -1015,6 +1052,7 @@ the-hunt-for-the-blue-beetle
 the-immortals-of-meluha
 the-inheritance-games
 the-innovators-dilemma
+the-institute
 the-interpreters
 the-invisible-life-of-addie-larue
 the-iron-heel
@@ -1061,6 +1099,7 @@ the-lost-symbol
 the-lost-world-crichton
 the-love-hypothesis
 the-lover
+the-lusiads
 the-magic-mountain
 the-magic-of-reality
 the-magic-of-the-lost-temple
@@ -1068,6 +1107,7 @@ the-magic-of-thinking-big
 the-magicians-nephew
 the-man-in-the-brown-suit
 the-man-in-the-high-castle
+the-man-in-the-iron-mask
 the-man-who-mistook-his-wife-for-a-hat
 the-man-who-smiled
 the-man-without-qualities
@@ -1101,6 +1141,7 @@ the-notebook
 the-number-devil
 the-obstacle-is-the-way
 the-ocean-at-the-end-of-the-lane
+the-old-curiosity-shop
 the-omnivores-dilemma
 the-once-and-future-king
 the-ones-who-walk-away-from-omelas
@@ -1117,12 +1158,15 @@ the-perfect-storm
 the-perks-of-being-a-wallflower
 the-phantom-tollbooth
 the-phoenix-project
+the-pig-that-wants-to-be-eaten
 the-pilgrims-progress
 the-pillars-of-the-earth
 the-plague
+the-pleasure-of-finding-things-out
 the-plot-against-america
 the-poet-x
 the-poisonwood-bible
+the-poppy-war
 the-posthumous-memoirs-of-bras-cubas
 the-power
 the-power-broker
@@ -1170,6 +1214,7 @@ the-secret-in-old-edinburgh
 the-secret-language-of-relationships
 the-selection
 the-sellout
+the-serpents-shadow
 the-seven-deaths-of-evelyn-hardcastle
 the-seven-husbands-of-evelyn-hugo
 the-seven-principles-for-making-marriage-work
@@ -1196,6 +1241,7 @@ the-stepford-wives
 the-story-of-a-new-name
 the-story-of-philosophy
 the-story-of-the-lost-child
+the-street-lawyer
 the-subtle-knife
 the-suitcase
 the-summer-book
@@ -1266,6 +1312,7 @@ they-both-die-at-the-end
 they-came-to-baghdad
 things-we-lost-in-the-fire
 things-we-never-got-over
+think
 think-again
 thinking-in-systems
 thinner
@@ -1282,6 +1329,7 @@ to-the-lighthouse
 tokyo-ghoul-vol-1
 tomie
 tools-of-titans
+tortilla-flat
 trading-in-the-zone
 train-to-pakistan
 treasure
@@ -1326,6 +1374,7 @@ when-breath-becomes-air
 when-i-was-puerto-rican
 when-the-body-says-no
 when-the-sleeper-awakes
+when-we-cease-to-understand-the-world
 where-the-red-fern-grows
 where-the-sidewalk-ends
 white-king
@@ -1342,6 +1391,7 @@ why-nations-fail
 why-we-sleep
 wicked
 wintersmith
+wishcraft
 wishtree
 without-fail
 wizard-and-glass
