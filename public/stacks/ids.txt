@@ -580,6 +580,7 @@ liseys-story
 little-big
 little-house-on-the-prairie
 little-men
+lonesome-dove
 long-walk-to-freedom
 looking-for-alaska
 lord-of-chaos
@@ -851,6 +852,7 @@ shatter-me
 shoe-dog
 shogun
 shuggie-bain
+silent-vows
 simon-vs-the-homo-sapiens-agenda
 sister-outsider
 six-of-crows
@@ -1489,6 +1491,7 @@ why-im-no-longer-talking-to-white-people-about-race
 why-nations-fail
 why-we-sleep
 wicked
+wildfire
 wintersmith
 wishcraft
 wishtree

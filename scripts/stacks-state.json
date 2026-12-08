@@ -1,5 +1,5 @@
 {
- "turn": 54,
+ "turn": 1,
  "pages": {
   "latin american fiction": "done",
   "korean fiction": "done",
@@ -38,7 +38,7 @@
   "psychology": 3,
   "american literature": 2,
   "nonfiction": 3,
-  "romance": 2,
+  "romance": 3,
   "german literature": "done",
   "literary fiction": "done",
   "satire": "done",
@@ -364,6 +364,7 @@
   "/works/OL3244616W",
   "/works/OL17597666W",
   "/works/OL803597W",
-  "/works/OL42406707W"
+  "/works/OL42406707W",
+  "/works/OL27838518W"
  ]
 }
