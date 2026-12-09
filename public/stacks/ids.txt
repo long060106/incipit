@@ -1,6 +1,8 @@
 1-is-one
+10-happier
 100-ways-to-motivate-yourself
 101-essays-that-will-change-the-way-you-think
+11-22-63
 1491-new-revelations-of-the-americas-before-columbus
 1q84
 2001-a-space-odyssey
@@ -26,6 +28,7 @@ a-good-man-is-hard-to-find
 a-grief-observed
 a-happy-death
 a-heart-so-white
+a-history-of-the-modern-world
 a-history-of-western-philosophy
 a-little-life
 a-little-princess
@@ -69,11 +72,13 @@ after-the-funeral
 against-interpretation
 against-nature
 airframe
+alan-turing-the-enigma
 alexander-hamilton
 all-about-love
 all-boys-arent-blue
 all-fires-the-fire
 all-men-are-mortal
+all-systems-red
 all-the-bright-places
 all-the-light-we-cannot-see
 alls-well-that-ends-well
@@ -88,6 +93,7 @@ amerika
 among-the-hidden
 amusing-ourselves-to-death
 an-abundance-of-katherines
+an-american-tragedy
 an-autobiography-the-story-of-my-experiments-with-truth
 an-inspector-calls
 an-offer-from-a-gentleman
@@ -112,6 +118,7 @@ apology
 archers-voice
 arrow-of-god
 artemis
+artemis-fowl-and-the-eternity-code
 artificial-intelligence-a-modern-approach
 arturos-island
 as-a-man-thinketh
@@ -138,6 +145,7 @@ bad-luck-and-trouble
 bag-of-bones
 bambi
 band-of-brothers
+bartleby-the-scrivener
 basic-economics
 batman-year-one
 baudolino
@@ -160,6 +168,7 @@ black-notice
 blankets
 bleak-house
 blink
+blood-of-elves
 bonjour-tristesse
 borderlands-la-frontera
 bouvard-and-pecuchet
@@ -214,6 +223,7 @@ citizen
 city-of-bones
 city-of-the-beasts
 clear-and-present-danger
+clockwork-angel
 closer
 cloud-atlas
 collapse
@@ -256,6 +266,7 @@ dark-matter
 dark-places
 darkest-fear
 darkly-dreaming-dexter
+darkstalker
 dawn-to-the-west
 deal-breaker
 dear-ijeawele-or-a-feminist-manifesto-in-fifteen-suggestions
@@ -463,11 +474,13 @@ how-to-make-money-in-stocks
 how-to-read-a-book
 how-to-win-friends-and-influence-people
 how-we-think
+howards-end
 howl-and-other-poems
 howls-moving-castle
 human-acts
 humankind-a-hopeful-history
 hygiene-and-the-assassin
+hyperfocus
 hyperion
 i-am-a-cat
 i-am-malala
@@ -517,6 +530,7 @@ into-the-wild-krakauer
 into-thin-air
 invisible
 invisible-planets
+invisible-women
 invitation-to-the-game
 ishmael
 island-of-the-blue-dolphins
@@ -584,6 +598,7 @@ lonesome-dove
 long-walk-to-freedom
 looking-for-alaska
 lord-of-chaos
+lord-of-light
 lord-of-the-flies
 lords-of-easy-money
 love-from-a-to-z
@@ -595,6 +610,7 @@ macbeth
 maigret-and-the-tramp
 make-your-bed
 malgudi-days
+man-and-his-symbols
 manon-lescaut
 mans-fate
 manufacturing-consent
@@ -619,6 +635,7 @@ men-without-women
 mercury-and-me
 mere-christianity
 metamorphoses
+metro-2033
 mexican-gothic
 michael-strogoff
 midnight-sun
@@ -627,6 +644,7 @@ milk-and-honey
 mindhunter
 mindset-the-new-psychology-of-success
 mio-my-son
+misbehaving-the-making-of-behavioral-economics
 misery
 miss-peregrines-home-for-peculiar-children
 mist
@@ -755,6 +773,7 @@ pax
 pebble-in-the-sky
 pedagogy-of-the-oppressed
 percy-jacksons-greek-gods
+percy-jacksons-greek-heroes
 perdido-street-station
 perfume
 permanent-record
@@ -778,6 +797,7 @@ poetics
 poirot-investigates
 politics
 pollyanna
+poor-charlies-almanack
 poor-folk
 post-office
 predictably-irrational
@@ -786,6 +806,7 @@ pretty-girls
 prince-caspian
 principles
 principles-for-dealing-with-the-changing-world-order
+prisoner-b-3087
 prisoners-of-geography
 project-hail-mary
 prometheus-bound
@@ -830,6 +851,7 @@ roadside-picnic
 rock-paper-scissors
 roll-of-thunder-hear-my-cry
 room
+running-with-scissors
 sacred-games
 sailor-moon-vol-1
 saint-manuel-bueno-martyr
@@ -881,6 +903,7 @@ sonnets
 sophies-world
 soul-music
 spare
+speaker-for-the-dead
 specials
 split-second
 spring-snow
@@ -891,7 +914,9 @@ start-with-why
 steelheart
 steve-jobs
 still-alice
+stillness-is-the-key
 stone-butch-blues
+stoner
 stories-of-your-life-and-others
 storm-front
 storm-of-the-century
@@ -907,6 +932,7 @@ symposium
 talk-like-ted
 talking-to-strangers
 talking-with-psychopaths-and-savages
+tattoos-on-the-heart
 technical-analysis-of-stock-trends
 tender-is-the-flesh
 tender-is-the-night
@@ -927,6 +953,7 @@ the-aleph
 the-alhambra
 the-amber-spyglass
 the-angels-game
+the-antecedents-of-self-esteem
 the-anthropocene-reviewed
 the-antichrist
 the-art-of-loving
@@ -942,6 +969,7 @@ the-authoritative-calvin-and-hobbes
 the-autobiography-of-malcolm-x
 the-autumn-of-the-patriarch
 the-awakening-smith
+the-ballad-of-never-after
 the-ballad-of-songbirds-and-snakes
 the-battle-of-the-labyrinth
 the-bazaar-of-bad-dreams
@@ -951,6 +979,7 @@ the-beauty-myth
 the-bell-jar
 the-bellini-bride
 the-best-we-could-do
+the-better-angels-of-our-nature
 the-bfg
 the-big-four
 the-black-dahlia
@@ -986,6 +1015,7 @@ the-castle
 the-castle-of-otranto
 the-cat-in-the-hat
 the-caves-of-steel
+the-chalice-of-the-gods
 the-charterhouse-of-parma
 the-cheese-and-the-worms
 the-cherry-orchard
@@ -1036,9 +1066,11 @@ the-drawing-of-the-three
 the-dream-of-the-red-chamber
 the-duke-and-i
 the-edge-of-the-sea
+the-effective-executive
 the-elementary-particles
 the-elite
 the-emperor-of-all-maladies
+the-emperors-new-mind
 the-enchanted-castle
 the-end-of-eternity
 the-enemy
@@ -1063,6 +1095,7 @@ the-firm
 the-five-people-you-meet-in-heaven
 the-flanders-panel
 the-flowers-of-evil
+the-forever-war
 the-four-agreements
 the-freedom-writers-diary
 the-gallic-war-and-the-civil-war
@@ -1073,6 +1106,7 @@ the-girl-in-room-105
 the-girl-on-the-train
 the-girl-who-drank-the-moon
 the-girl-who-kicked-the-hornets-nest
+the-girl-who-loved-tom-gordon
 the-girl-who-played-with-fire
 the-girl-with-all-the-gifts
 the-giver
@@ -1116,6 +1150,7 @@ the-house-in-the-cerulean-sea
 the-house-of-hades
 the-house-of-mirth
 the-house-of-the-dead
+the-house-on-the-borderland
 the-housemaid-is-watching
 the-housemaids-secret
 the-human-condition
@@ -1126,6 +1161,7 @@ the-hunt-for-the-blue-beetle
 the-illustrated-man
 the-immortals-of-meluha
 the-inheritance-games
+the-innovators
 the-innovators-dilemma
 the-institute
 the-interpreters
@@ -1206,6 +1242,7 @@ the-moon-is-a-harsh-mistress
 the-moon-is-down
 the-moors-last-sigh
 the-mountain-is-you
+the-muqaddimah
 the-murder-at-the-vicarage
 the-murders-in-the-rue-morgue
 the-mysterious-affair-at-styles
@@ -1215,6 +1252,7 @@ the-myth-of-sisyphus
 the-mythical-man-month
 the-naked-sun
 the-name-of-the-wind
+the-napoleon-of-notting-hill
 the-new-girl
 the-new-jim-crow
 the-night-circus
@@ -1227,6 +1265,7 @@ the-old-curiosity-shop
 the-omnivores-dilemma
 the-once-and-future-king
 the-ones-who-walk-away-from-omelas
+the-order-of-time
 the-origins-of-totalitarianism
 the-outsiders
 the-overstory
@@ -1264,6 +1303,7 @@ the-priory-of-the-orange-tree
 the-psychiatrist
 the-psychopath-test
 the-purpose-driven-life
+the-queen-of-nothing
 the-queen-of-the-south
 the-quiet-american
 the-railway-children
@@ -1312,6 +1352,7 @@ the-shadow-rising
 the-shining
 the-shock-doctrine
 the-sign-of-four
+the-signal-and-the-noise
 the-silence-of-the-lambs
 the-silent-patient
 the-silmarillion
@@ -1331,7 +1372,10 @@ the-stepford-wives
 the-stonekeeper
 the-storied-life-of-a-j-fikry
 the-story-of-a-new-name
+the-story-of-art
+the-story-of-my-life
 the-story-of-philosophy
+the-story-of-the-amulet
 the-story-of-the-lost-child
 the-street-lawyer
 the-street-of-crocodiles
@@ -1343,6 +1387,7 @@ the-sun-and-her-flowers
 the-sun-is-also-a-star
 the-sword-in-the-stone
 the-sword-of-summer
+the-tale-of-despereaux
 the-talented-mr-ripley
 the-tao-of-physics
 the-tao-of-pooh
@@ -1382,6 +1427,7 @@ the-watsons-go-to-birmingham-1963
 the-waves
 the-way-of-kings
 the-way-of-zen
+the-well-of-ascension
 the-white-book
 the-white-castle
 the-white-lioness
@@ -1389,6 +1435,7 @@ the-white-mountains
 the-wicked-king
 the-wild-robot
 the-wind-up-bird-chronicle
+the-wise-mans-fear
 the-witches
 the-witches-of-eastwick
 the-witching-hour
@@ -1410,6 +1457,7 @@ things-we-lost-in-the-fire
 things-we-never-got-over
 think
 think-again
+thinking-in-bets
 thinking-in-systems
 thinner
 thirteen-reasons-why
@@ -1425,6 +1473,7 @@ to-sir-phillip-with-love
 to-the-lighthouse
 tokyo-ghoul-vol-1
 tomie
+too-big-to-fail
 tools-of-titans
 tortilla-flat
 trading-in-the-zone
@@ -1446,6 +1495,7 @@ under-the-dome
 understanding-power
 understanding-public-policy
 unfuck-your-brain
+unite-me
 unmasking-autism
 unravel-me
 untamed
