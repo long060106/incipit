@@ -71,6 +71,7 @@ after-the-fact
 after-the-funeral
 against-interpretation
 against-nature
+agnes-grey
 airframe
 alan-turing-the-enigma
 alexander-hamilton
@@ -150,6 +151,7 @@ basic-economics
 batman-year-one
 baudolino
 beach-read
+beautiful-boy
 becoming
 before-december
 behave
@@ -159,10 +161,12 @@ being-and-time
 being-mortal
 bel-ami
 believe-it-to-achieve-it
+benjamin-franklin-an-american-life
 better-than-the-movies
 between-the-world-and-me
 beware-of-pity
 beyond-the-wand
+big-little-lies
 biomimicry
 black-notice
 blankets
@@ -270,6 +274,7 @@ darkstalker
 dawn-to-the-west
 deal-breaker
 dear-ijeawele-or-a-feminist-manifesto-in-fifteen-suggestions
+death-in-the-clouds
 death-in-venice
 death-of-a-salesman
 death-on-credit
@@ -348,11 +353,14 @@ eugenie-grandet
 eva-luna
 every-heart-a-doorway
 every-last-word
+every-summer-after
 everything-is-f-cked
+everythings-eventual
 evicted
 evil-under-the-sun
 exemplary-novels
 exile-and-the-kingdom
+exit-west
 experience-and-education
 fables
 faceless-killers
@@ -379,6 +387,7 @@ five-survive
 flow
 flowers-for-algernon
 flowers-in-the-attic
+fooled-by-randomness
 for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf
 for-whom-the-bell-tolls
 forever
@@ -390,6 +399,7 @@ four-thousand-weeks
 fox-in-socks
 freedom-at-midnight
 freedom-from-the-known
+freedom-in-exile
 friends-lovers-and-the-big-terrible-thing
 frightfuls-mountain
 from-here-to-eternity
@@ -410,6 +420,7 @@ giovannis-room
 glass-sword
 go-tell-it-on-the-mountain
 god-emperor-of-dune
+god-is-not-great
 godel-escher-bach-an-eternal-golden-braid
 gods-bits-of-wood
 going-postal
@@ -484,6 +495,7 @@ hyperfocus
 hyperion
 i-am-a-cat
 i-am-malala
+i-am-malala-how-one-girl-stood-up-for-education-and-changed-the-world
 i-am-not-going-to-get-up-today
 i-claudius
 i-fell-in-love-with-hope
@@ -493,11 +505,14 @@ i-know-why-the-caged-bird-sings
 i-robot
 i-too-had-a-love-story
 i-want-to-die-but-i-want-to-eat-tteokbokki
+i-will-marry-when-i-want
 icebreaker
 if-cats-disappeared-from-the-world
 if-he-had-been-with-me
 if-not-now-when
+if-not-winter
 if-on-a-winters-night-a-traveler
+if-this-is-a-man
 if-we-were-villains
 ignite-me
 im-glad-my-mom-died
@@ -539,6 +554,7 @@ it-cant-happen-here
 it-starts-with-us
 its-in-his-kiss
 its-trevor-noah-born-a-crime-stories-from-a-south-african-childhood-ad
+jacobs-room
 james
 james-and-the-giant-peach
 jaws
@@ -564,11 +580,13 @@ kim-jiyoung-born-1982
 kindred
 king-lear
 king-solomons-mines
+kiss-the-girls
 kitchen-confidential
 klara-and-the-sun
 know-my-name
 kokoro
 labyrinths
+laughable-loves
 leaf-storm
 leaves-of-grass
 legend
@@ -600,7 +618,9 @@ looking-for-alaska
 lord-of-chaos
 lord-of-light
 lord-of-the-flies
+lords-and-ladies
 lords-of-easy-money
+losing-hope
 love-from-a-to-z
 love-in-the-time-of-cholera
 love-is-a-dog-from-hell
@@ -613,6 +633,7 @@ malgudi-days
 man-and-his-symbols
 manon-lescaut
 mans-fate
+mansfield-park
 manufacturing-consent
 march-book-one
 market-wizards
@@ -638,6 +659,7 @@ metamorphoses
 metro-2033
 mexican-gothic
 michael-strogoff
+midnight-in-the-garden-of-good-and-evil
 midnight-sun
 midnights-children
 milk-and-honey
@@ -702,6 +724,7 @@ night-at-the-crossroads
 night-flight
 night-shift
 nineteen-minutes
+ninth-house
 no-country-for-old-men
 no-logo
 no-longer-at-ease
@@ -781,6 +804,7 @@ persian-letters
 persuader
 pet-sematary
 petals-on-the-wind
+phaedo
 phantastes
 philosophiae-naturalis-principia-mathematica
 physics
@@ -794,6 +818,7 @@ poems-and-fragments
 poems-kabbani
 poems-wilde
 poetics
+point-blanc
 poirot-investigates
 politics
 pollyanna
@@ -810,6 +835,7 @@ prisoner-b-3087
 prisoners-of-geography
 project-hail-mary
 prometheus-bound
+propaganda
 prozac-nation
 psycho-cybernetics
 psychology-themes-and-variations
@@ -845,12 +871,15 @@ revolting-rhymes
 revolution-2020
 rework
 rich-dad-poor-dad-for-teens
+richard-iii
 ring
 ringworld
 roadside-picnic
 rock-paper-scissors
 roll-of-thunder-hear-my-cry
 room
+rosemarys-baby
+rosencrantz-and-guildenstern-are-dead
 running-with-scissors
 sacred-games
 sailor-moon-vol-1
@@ -866,6 +895,7 @@ scythe
 second-foundation
 secrets-of-the-millionaire-mind
 security-analysis
+selected-poems
 severance
 shadow-and-bone
 shall-we-tell-the-president
@@ -932,11 +962,14 @@ symposium
 talk-like-ted
 talking-to-strangers
 talking-with-psychopaths-and-savages
+tarzan-of-the-apes
 tattoos-on-the-heart
+team-of-rivals
 technical-analysis-of-stock-trends
 tender-is-the-flesh
 tender-is-the-night
 tenth-of-december
+terms-and-conditions
 the-33-strategies-of-war
 the-4-hour-workweek
 the-48-laws-of-power
@@ -956,6 +989,7 @@ the-angels-game
 the-antecedents-of-self-esteem
 the-anthropocene-reviewed
 the-antichrist
+the-anxious-generation
 the-art-of-loving
 the-art-of-money-getting
 the-art-of-seduction
@@ -974,6 +1008,7 @@ the-ballad-of-songbirds-and-snakes
 the-battle-of-the-labyrinth
 the-bazaar-of-bad-dreams
 the-beak-of-the-finch
+the-bear-and-the-dragon
 the-beautiful-and-damned
 the-beauty-myth
 the-bell-jar
@@ -982,6 +1017,7 @@ the-best-we-could-do
 the-better-angels-of-our-nature
 the-bfg
 the-big-four
+the-birth-of-tragedy
 the-black-dahlia
 the-blank-slate
 the-blind-assassin
@@ -1015,6 +1051,7 @@ the-castle
 the-castle-of-otranto
 the-cat-in-the-hat
 the-caves-of-steel
+the-cay
 the-chalice-of-the-gods
 the-charterhouse-of-parma
 the-cheese-and-the-worms
@@ -1134,6 +1171,7 @@ the-hard-way
 the-hating-game
 the-haunted-mask
 the-haunting-of-hill-house
+the-hawthorne-legacy
 the-help
 the-hidden-life-of-trees
 the-hidden-oracle
@@ -1165,6 +1203,7 @@ the-innovators
 the-innovators-dilemma
 the-institute
 the-interpreters
+the-invention-of-hugo-cabret
 the-invisible-life-of-addie-larue
 the-iron-heel
 the-island-of-the-day-before
@@ -1221,6 +1260,7 @@ the-magic-of-reality
 the-magic-of-the-lost-temple
 the-magic-of-thinking-big
 the-magicians-nephew
+the-making-of-the-atomic-bomb
 the-man-in-the-brown-suit
 the-man-in-the-high-castle
 the-man-in-the-iron-mask
@@ -1253,6 +1293,7 @@ the-mythical-man-month
 the-naked-sun
 the-name-of-the-wind
 the-napoleon-of-notting-hill
+the-narrative-of-arthur-gordon-pym
 the-new-girl
 the-new-jim-crow
 the-night-circus
@@ -1297,7 +1338,9 @@ the-power-of-now
 the-power-of-positive-thinking
 the-power-of-your-subconscious-mind
 the-price-of-salt
+the-prime-of-miss-jean-brodie
 the-princess-and-the-goblin
+the-princess-bride
 the-princess-of-cleves
 the-priory-of-the-orange-tree
 the-psychiatrist
@@ -1364,6 +1407,7 @@ the-slave-girl
 the-slippery-slope
 the-son-of-neptune
 the-song-of-achilles
+the-song-of-the-cid
 the-sound-and-the-fury
 the-spanish-love-deception
 the-spy-who-came-in-from-the-cold
@@ -1405,8 +1449,10 @@ the-titans-curse
 the-tobacconist
 the-toll
 the-tower-of-the-swallow
+the-tragic-sense-of-life
 the-travels-of-marco-polo
 the-tree-of-knowledge
+the-troop
 the-truth-about-the-harry-quebert-affair
 the-tunnel
 the-twelve-chairs
@@ -1416,6 +1462,7 @@ the-ultimate-hitchhikers-guide-to-the-galaxy
 the-uninhabitable-earth
 the-valley-of-fear
 the-vampire-lestat
+the-vampyre
 the-vanishing-half
 the-village-by-the-sea
 the-viscount-who-loved-me
@@ -1463,6 +1510,7 @@ thinner
 thirteen-reasons-why
 this-is-how-you-lose-the-time-war
 this-side-of-paradise
+three-sisters
 throne-of-glass
 through-the-looking-glass
 thunderhead
@@ -1476,6 +1524,7 @@ tomie
 too-big-to-fail
 tools-of-titans
 tortilla-flat
+towards-zero
 trading-in-the-zone
 train-to-pakistan
 treasure
@@ -1492,6 +1541,7 @@ ultralearning
 unbroken
 uncle-vanya
 under-the-dome
+understanding-comics
 understanding-power
 understanding-public-policy
 unfuck-your-brain
