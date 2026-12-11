@@ -20,9 +20,11 @@ a-clockwork-orange
 a-concise-history-of-pakistan
 a-confederacy-of-dunces
 a-connecticut-yankee-in-king-arthurs-court
+a-darker-shade-of-magic
 a-discovery-of-witches
 a-feast-for-crows
 a-fine-balance
+a-fire-upon-the-deep
 a-good-girls-guide-to-murder
 a-good-man-is-hard-to-find
 a-grief-observed
@@ -66,6 +68,7 @@ a-woman-in-berlin
 a-wrinkle-in-time
 abraham-lincoln-the-prairie-years
 ada-or-ardor-a-family-chronicle
+adult-children-of-emotionally-immature-parents
 african-short-stories
 after-the-fact
 after-the-funeral
@@ -119,6 +122,7 @@ apology
 archers-voice
 arrow-of-god
 artemis
+artemis-fowl
 artemis-fowl-and-the-eternity-code
 artificial-intelligence-a-modern-approach
 arturos-island
@@ -129,6 +133,7 @@ as-you-like-it
 assata-an-autobiography
 asterix-the-gaul
 astrophysics-for-people-in-a-hurry
+at-home
 at-the-mountains-of-madness
 atomic-habits
 atonement
@@ -173,6 +178,7 @@ blankets
 bleak-house
 blink
 blood-of-elves
+blue-ocean-strategy
 bonjour-tristesse
 borderlands-la-frontera
 bouvard-and-pecuchet
@@ -186,8 +192,10 @@ bridge-to-terabithia
 bridget-joness-diary
 brief-answers-to-the-big-questions
 bring-up-the-bodies
+brisingr
 brown-girl-dreaming
 bullshit-jobs
+bunnicula
 bunny
 calculus
 call-me-by-your-name
@@ -202,6 +210,7 @@ carrie
 casino-royale
 caste
 castle-in-the-air
+cat-on-a-hot-tin-roof
 catch-22
 catching-fire
 cato
@@ -209,6 +218,7 @@ cats-cradle
 cell
 central-park
 champion
+chaos-charles-manson-the-cia-and-the-secret-history-of-the-sixties
 charlie-and-the-chocolate-factory
 charlottes-web
 chicka-chicka-boom-boom
@@ -289,8 +299,10 @@ democracy-in-america
 demon-copperhead
 demon-slayer-kimetsu-no-yaiba-vol-1
 demons
+desert-flower
 design-with-nature
 despair
+desperation
 destroy-me
 diary-of-a-country-priest
 diary-of-a-wimpy-kid
@@ -306,6 +318,7 @@ divergent
 do-androids-dream-of-electric-sheep
 doctor-faustus
 doctor-faustus-marlowe
+doctor-sleep
 doctor-zhivago
 dom-casmurro
 dona-flor-and-her-two-husbands
@@ -318,10 +331,13 @@ down-and-out-in-paris-and-london
 dragon-ball
 dragon-rider
 dragonflight
+dragonsong
 dream-psychology
 dress-your-family-in-corduroy-and-denim
 drive-the-surprising-truth-about-what-motivates-us
 dune-messiah
+dungeon-crawler-carl
+earth-air-fire-water
 east-of-eden
 eat-that-frog
 eaters-of-the-dead
@@ -405,6 +421,7 @@ frightfuls-mountain
 from-here-to-eternity
 from-the-earth-to-the-moon
 fun-home
+fundamentals-of-ecology
 galapagos
 games-people-play
 gardens-of-the-moon
@@ -413,6 +430,7 @@ gender-queer
 gender-trouble
 georges-marvelous-medicine
 geralds-game
+getting-things-done
 getting-to-yes
 gideon-the-ninth
 gifted-hands-the-ben-carson-story
@@ -430,6 +448,7 @@ gone-girl
 gone-with-the-wind
 good-girl-bad-blood
 good-wives
+goodbye-things
 gravitys-rainbow
 green-eggs-and-ham
 greenlights
@@ -452,6 +471,7 @@ hearts-in-atlantis
 heated-rivalry
 heir-of-fire
 hells-angels-a-strange-and-terrible-saga
+henry-iv-part-1
 henry-v
 her-body-and-other-parties
 hercule-poirots-christmas
@@ -515,8 +535,10 @@ if-on-a-winters-night-a-traveler
 if-this-is-a-man
 if-we-were-villains
 ignite-me
+ignited-minds
 im-glad-my-mom-died
 im-thinking-of-ending-things
+implementing-public-policy
 in-cold-blood
 in-defense-of-food
 in-evil-hour
@@ -530,6 +552,7 @@ in-the-woods
 incidents-in-the-life-of-a-slave-girl
 india-after-gandhi
 india-from-curzon-to-nehru-and-after
+indian-philosophy
 inferno
 inferno-brown
 innocent-erendira-and-her-heartless-grandmother
@@ -544,6 +567,7 @@ into-the-wild
 into-the-wild-krakauer
 into-thin-air
 invisible
+invisible-man
 invisible-planets
 invisible-women
 invitation-to-the-game
@@ -652,6 +676,7 @@ memoirs-of-sherlock-holmes
 memories-dreams-reflections
 memories-of-my-melancholy-whores
 men-are-from-mars-women-are-from-venus
+men-explain-things-to-me
 men-without-women
 mercury-and-me
 mere-christianity
@@ -730,6 +755,7 @@ no-logo
 no-longer-at-ease
 no-one-writes-to-the-colonel
 nobodys-boy
+norse-mythology
 northern-lights
 not-a-penny-more-not-a-penny-less
 not-without-my-daughter
@@ -737,6 +763,7 @@ notes-from-a-small-island
 noughts-crosses
 nudge
 number-the-stars
+object-oriented-programming-with-c
 oblomov
 ocean-sea
 of-human-bondage
@@ -807,6 +834,7 @@ petals-on-the-wind
 phaedo
 phantastes
 philosophiae-naturalis-principia-mathematica
+physical-chemistry
 physics
 pimp-the-story-of-my-life
 pippi-longstocking
@@ -846,6 +874,7 @@ qed
 querelle-of-brest
 quiet
 r-u-r-and-the-insect-play
+radical-candor
 rainbow-six
 ramayana
 range-why-generalists-triumph-in-a-specialized-world
@@ -853,6 +882,7 @@ rapture-in-death
 ready-player-one
 recursion
 red-dragon
+red-mars
 red-queen
 red-rabbit
 red-rising
@@ -889,12 +919,14 @@ salome
 salvage-the-bones
 sarahs-key
 satyricon
+say-cheese-and-die
 scary-stories-to-tell-in-the-dark
 scattered
 scythe
 second-foundation
 secrets-of-the-millionaire-mind
 security-analysis
+seeing-like-a-state
 selected-poems
 severance
 shadow-and-bone
@@ -942,6 +974,7 @@ stardust
 starship-troopers
 start-with-why
 steelheart
+stellarlune
 steve-jobs
 still-alice
 stillness-is-the-key
@@ -956,6 +989,7 @@ strange-pilgrims
 suicide-med
 suite-francaise
 sula
+sunburn
 superintelligence
 surrounded-by-idiots
 symposium
@@ -990,6 +1024,7 @@ the-antecedents-of-self-esteem
 the-anthropocene-reviewed
 the-antichrist
 the-anxious-generation
+the-art-of-deception
 the-art-of-loving
 the-art-of-money-getting
 the-art-of-seduction
@@ -1011,6 +1046,7 @@ the-beak-of-the-finch
 the-bear-and-the-dragon
 the-beautiful-and-damned
 the-beauty-myth
+the-beginning-of-infinity
 the-bell-jar
 the-bellini-bride
 the-best-we-could-do
@@ -1041,6 +1077,7 @@ the-boy-in-the-striped-pyjamas
 the-boy-the-mole-the-fox-and-the-horse
 the-boy-who-harnessed-the-wind
 the-buddha-in-the-attic
+the-burning-maze
 the-burning-plain
 the-butterfly-garden
 the-butterflys-burden
@@ -1062,12 +1099,14 @@ the-city-the-city
 the-client
 the-club-dumas
 the-code-book
+the-color-of-law
 the-color-of-water
 the-color-purple
 the-colour-of-magic
 the-complete-stories
 the-concubine
 the-conformist
+the-conquest-of-bread
 the-cossacks
 the-courage-to-be-disliked
 the-cruel-prince
@@ -1090,6 +1129,7 @@ the-death-of-ivan-ilyich
 the-design-of-everyday-things
 the-devil-and-miss-prym
 the-devil-in-the-white-city
+the-diamond-age
 the-diary-of-a-ceo
 the-diary-of-anne-frank
 the-discovery-of-heaven
@@ -1152,6 +1192,7 @@ the-glass-bead-game
 the-glass-castle
 the-glass-menagerie
 the-god-delusion
+the-gods-themselves
 the-golden-ass
 the-golden-bough
 the-goldfinch
@@ -1166,6 +1207,7 @@ the-guest-list
 the-gulag-archipelago
 the-gunslinger
 the-halloween-tree
+the-hammer-of-thor
 the-happy-prince-and-other-tales
 the-hard-way
 the-hating-game
@@ -1176,6 +1218,7 @@ the-help
 the-hidden-life-of-trees
 the-hidden-oracle
 the-hiding-place
+the-highly-sensitive-person
 the-hired-girl
 the-histories
 the-history-of-alexander-the-great
@@ -1270,6 +1313,7 @@ the-man-without-qualities
 the-mark-of-athena
 the-marriage-of-anansewa
 the-martian-chronicles
+the-master-key-system
 the-maze-runner
 the-mephisto-club
 the-merchant-of-venice
@@ -1291,6 +1335,7 @@ the-mystery-of-the-blue-train
 the-myth-of-sisyphus
 the-mythical-man-month
 the-naked-sun
+the-name-it-and-claim-it-game
 the-name-of-the-wind
 the-napoleon-of-notting-hill
 the-narrative-of-arthur-gordon-pym
@@ -1366,6 +1411,7 @@ the-righteous-mind
 the-rime-of-the-ancient-mariner
 the-rise-and-fall-of-the-third-reich
 the-road-less-traveled
+the-road-to-character
 the-road-to-serfdom
 the-rose-that-grew-from-concrete
 the-ruins-of-gorlan
@@ -1393,6 +1439,7 @@ the-seven-husbands-of-evelyn-hugo
 the-seven-principles-for-making-marriage-work
 the-shadow-rising
 the-shining
+the-shipping-news
 the-shock-doctrine
 the-sign-of-four
 the-signal-and-the-noise
@@ -1448,6 +1495,7 @@ the-tipping-point
 the-titans-curse
 the-tobacconist
 the-toll
+the-tombs-of-atuan
 the-tower-of-the-swallow
 the-tragic-sense-of-life
 the-travels-of-marco-polo
@@ -1465,6 +1513,7 @@ the-vampire-lestat
 the-vampyre
 the-vanishing-half
 the-village-by-the-sea
+the-virgin-suicides
 the-viscount-who-loved-me
 the-wall
 the-wanderer
@@ -1535,6 +1584,7 @@ twenty-love-poems-and-a-song-of-despair
 twenty-years-after
 twilight
 two-little-girls-in-blue
+ubik
 uglies
 ugly-love
 ultralearning
