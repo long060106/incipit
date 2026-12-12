@@ -1,6 +1,7 @@
 1-is-one
 10-happier
 100-ways-to-motivate-yourself
+1000-chairs
 101-essays-that-will-change-the-way-you-think
 11-22-63
 1491-new-revelations-of-the-americas-before-columbus
@@ -13,6 +14,7 @@
 400-days
 61-hours
 a-canticle-for-leibowitz
+a-caribbean-mystery
 a-certain-hunger
 a-child-called-it
 a-clash-of-kings
@@ -55,6 +57,7 @@ a-sand-county-almanac
 a-storm-of-swords
 a-study-in-scarlet
 a-suitable-boy
+a-tale-of-love-and-darkness
 a-theory-of-justice
 a-thousand-boy-kisses
 a-thousand-splendid-suns
@@ -62,6 +65,7 @@ a-time-to-kill
 a-tree-grows-in-brooklyn
 a-vindication-of-the-rights-of-woman
 a-walk-in-the-woods
+a-walk-to-remember
 a-wild-sheep-chase
 a-wizard-of-earthsea
 a-woman-in-berlin
@@ -119,6 +123,7 @@ antifragile-things-that-gain-from-disorder
 antigone
 anxious-people
 apology
+arch-of-triumph
 archers-voice
 arrow-of-god
 artemis
@@ -172,7 +177,11 @@ between-the-world-and-me
 beware-of-pity
 beyond-the-wand
 big-little-lies
+billy-summers
 biomimicry
+black-boy
+black-friday
+black-like-me
 black-notice
 blankets
 bleak-house
@@ -187,6 +196,7 @@ braiding-sweetgrass
 brain-damage
 breakfast-of-champions
 breaking-the-habit-of-being-yourself
+breath-the-new-science-of-a-lost-art
 brideshead-revisited
 bridge-to-terabithia
 bridget-joness-diary
@@ -197,6 +207,7 @@ brown-girl-dreaming
 bullshit-jobs
 bunnicula
 bunny
+burmese-days
 calculus
 call-me-by-your-name
 cant-hurt-me
@@ -204,6 +215,7 @@ capital
 capitalist-realism
 captain-alatriste
 captain-pantoja-and-the-special-service
+captains-courageous
 captains-of-the-sands
 caraval
 carrie
@@ -273,6 +285,7 @@ cutting-for-stone
 cyclops
 daddy-long-legs
 dance-dance-dance
+dandelion-wine
 danse-macabre
 dare-to-lead
 daring-greatly
@@ -281,6 +294,7 @@ dark-places
 darkest-fear
 darkly-dreaming-dexter
 darkstalker
+david-and-goliath
 dawn-to-the-west
 deal-breaker
 dear-ijeawele-or-a-feminist-manifesto-in-fifteen-suggestions
@@ -333,6 +347,7 @@ dragon-rider
 dragonflight
 dragonsong
 dream-psychology
+dreams-from-my-father
 dress-your-family-in-corduroy-and-denim
 drive-the-surprising-truth-about-what-motivates-us
 dune-messiah
@@ -351,6 +366,7 @@ el-filibusterismo
 eldest
 eleanor-oliphant-is-completely-fine
 eleanor-park
+eleven-minutes
 elon-musk
 emotional-intelligence
 emotional-intelligence-2-0
@@ -370,6 +386,7 @@ eva-luna
 every-heart-a-doorway
 every-last-word
 every-summer-after
+everything-everything
 everything-is-f-cked
 everythings-eventual
 evicted
@@ -382,6 +399,7 @@ fables
 faceless-killers
 fairy-tales-and-stories
 family-sayings
+farewell-to-manzanar
 fast-food-nation
 faust
 fear-and-trembling
@@ -393,6 +411,7 @@ feminine-psychology
 feminism-is-for-everybody
 fight-club
 finding-me
+finite-and-infinite-games
 finnegans-wake
 fire-blood
 firestarter
@@ -486,6 +505,7 @@ history-of-rome
 history-of-the-filipino-people
 history-of-the-peloponnesian-war
 hogfather
+holding-up-the-universe
 homage-to-catalonia
 homo-deus-a-brief-history-of-tomorrow
 hood-feminism
@@ -498,11 +518,13 @@ how-europe-underdeveloped-africa
 how-the-mind-works
 how-to
 how-to-be-an-antiracist
+how-to-cook-everything
 how-to-do-nothing
 how-to-lie-with-statistics
 how-to-live-on-24-hours-a-day
 how-to-make-money-in-stocks
 how-to-read-a-book
+how-to-think-like-a-roman-emperor
 how-to-win-friends-and-influence-people
 how-we-think
 howards-end
@@ -560,6 +582,7 @@ inside-out-back-again
 insomnia
 inspired
 insurgent
+intensity
 interesting-times
 international-economics
 interview-with-the-vampire
@@ -599,6 +622,7 @@ kafka-on-the-shore
 kane-and-abel
 keeper-of-the-lost-cities
 kensukes-kingdom
+killers-of-the-flower-moon
 killing-floor
 kim-jiyoung-born-1982
 kindred
@@ -614,6 +638,7 @@ laughable-loves
 leaf-storm
 leaves-of-grass
 legend
+leonardo-da-vinci
 les-enfants-terribles
 less
 lessons-in-chemistry
@@ -634,6 +659,7 @@ limitless
 linear-algebra-and-its-applications
 liseys-story
 little-big
+little-dorrit
 little-house-on-the-prairie
 little-men
 lonesome-dove
@@ -681,6 +707,7 @@ men-without-women
 mercury-and-me
 mere-christianity
 metamorphoses
+metaphors-we-live-by
 metro-2033
 mexican-gothic
 michael-strogoff
@@ -763,6 +790,7 @@ notes-from-a-small-island
 noughts-crosses
 nudge
 number-the-stars
+o-pioneers
 object-oriented-programming-with-c
 oblomov
 ocean-sea
@@ -778,6 +806,7 @@ on-food-and-cooking
 on-heroes-and-tombs
 on-liberty
 on-the-banks-of-plum-creek
+on-the-genealogy-of-morals
 on-the-road
 on-the-social-contract
 on-tyranny
@@ -826,6 +855,7 @@ percy-jacksons-greek-gods
 percy-jacksons-greek-heroes
 perdido-street-station
 perfume
+peril-at-end-house
 permanent-record
 persian-letters
 persuader
@@ -833,6 +863,7 @@ pet-sematary
 petals-on-the-wind
 phaedo
 phantastes
+phantoms
 philosophiae-naturalis-principia-mathematica
 physical-chemistry
 physics
@@ -856,6 +887,7 @@ post-office
 predictably-irrational
 pretties
 pretty-girls
+pretty-little-liars
 prince-caspian
 principles
 principles-for-dealing-with-the-changing-world-order
@@ -1017,6 +1049,7 @@ the-aeneid
 the-age-of-surveillance-capitalism
 the-alchemist-jonson
 the-aleph
+the-aleph-and-other-stories
 the-alhambra
 the-amber-spyglass
 the-angels-game
@@ -1053,6 +1086,7 @@ the-best-we-could-do
 the-better-angels-of-our-nature
 the-bfg
 the-big-four
+the-birchbark-house
 the-birth-of-tragedy
 the-black-dahlia
 the-blank-slate
@@ -1070,6 +1104,7 @@ the-bonesetters-daughter
 the-book
 the-book-of-disquiet
 the-book-of-five-rings
+the-book-of-good-love
 the-book-of-laughter-and-forgetting
 the-botany-of-desire
 the-boxcar-children
@@ -1117,6 +1152,7 @@ the-curious-incident-of-the-dog-in-the-night-time
 the-cyberiad
 the-da-vinci-code
 the-daily-laws
+the-dark-half
 the-dark-prophecy
 the-dawn-of-everything
 the-day-of-the-triffids
@@ -1124,6 +1160,7 @@ the-days-of-abandonment
 the-de-santis-marriage
 the-dead-zone
 the-deal
+the-death-and-life-of-great-american-cities
 the-death-cure
 the-death-of-ivan-ilyich
 the-design-of-everyday-things
@@ -1149,6 +1186,7 @@ the-elite
 the-emperor-of-all-maladies
 the-emperors-new-mind
 the-enchanted-castle
+the-enchantress-returns
 the-end-of-eternity
 the-enemy
 the-epic-of-gilgamesh
@@ -1161,9 +1199,11 @@ the-eyes-of-darkness
 the-eyes-of-the-dragon
 the-faerie-queene
 the-fall
+the-family-upstairs
 the-fault-in-our-stars
 the-feast-of-the-goat
 the-federalist
+the-fifth-season
 the-fifth-woman
 the-fine-print
 the-fire-next-time
@@ -1269,6 +1309,7 @@ the-last-man
 the-last-olympian
 the-last-precinct
 the-last-straw
+the-last-thing-he-told-me
 the-last-unicorn
 the-last-wish
 the-late-mattia-pascal
@@ -1394,6 +1435,7 @@ the-purpose-driven-life
 the-queen-of-nothing
 the-queen-of-the-south
 the-quiet-american
+the-radetzky-march
 the-railway-children
 the-rainmaker
 the-rape-of-the-lock
@@ -1447,11 +1489,13 @@ the-silence-of-the-lambs
 the-silent-patient
 the-silmarillion
 the-silver-chair
+the-silver-sword
 the-sirens-of-titan
 the-six-pillars-of-self-esteem
 the-sixth-extinction
 the-slave-girl
 the-slippery-slope
+the-society-of-the-spectacle
 the-son-of-neptune
 the-song-of-achilles
 the-song-of-the-cid
@@ -1507,6 +1551,7 @@ the-twelve-chairs
 the-two-towers
 the-ugly-truth
 the-ultimate-hitchhikers-guide-to-the-galaxy
+the-underground-railroad
 the-uninhabitable-earth
 the-valley-of-fear
 the-vampire-lestat
@@ -1531,6 +1576,7 @@ the-white-mountains
 the-wicked-king
 the-wild-robot
 the-wind-up-bird-chronicle
+the-winter-of-our-discontent
 the-wise-mans-fear
 the-witches
 the-witches-of-eastwick
@@ -1545,9 +1591,11 @@ the-year-of-the-flood
 the-yiddish-policemens-union
 their-eyes-were-watching-god
 then-she-was-gone
+theories-of-human-communication
 therapy
 therese-raquin
 they-both-die-at-the-end
+they-called-us-enemy
 they-came-to-baghdad
 things-we-lost-in-the-fire
 things-we-never-got-over
@@ -1603,6 +1651,7 @@ unwind
 utilitarianism
 v-for-vendetta
 violet-bent-backwards-over-the-grass
+violets-are-blue
 voices-from-chernobyl
 waiting-for-godot
 war-horse
@@ -1628,6 +1677,7 @@ when-we-cease-to-understand-the-world
 when-we-were-very-young
 where-the-red-fern-grows
 where-the-sidewalk-ends
+white-fragility
 white-king
 white-nights
 white-noise
