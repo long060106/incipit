@@ -23,6 +23,7 @@ a-concise-history-of-pakistan
 a-confederacy-of-dunces
 a-connecticut-yankee-in-king-arthurs-court
 a-darker-shade-of-magic
+a-deadly-education
 a-discovery-of-witches
 a-feast-for-crows
 a-fine-balance
@@ -171,6 +172,7 @@ being-and-time
 being-mortal
 bel-ami
 believe-it-to-achieve-it
+ben-hur-a-tale-of-the-christ
 benjamin-franklin-an-american-life
 better-than-the-movies
 between-the-world-and-me
@@ -185,6 +187,7 @@ black-like-me
 black-notice
 blankets
 bleak-house
+blindsight
 blink
 blood-of-elves
 blue-ocean-strategy
@@ -235,6 +238,7 @@ charlie-and-the-chocolate-factory
 charlottes-web
 chicka-chicka-boom-boom
 childhoods-end
+children-of-blood-and-bone
 children-of-dune
 children-of-time
 chinese-cinderella
@@ -252,6 +256,7 @@ clear-and-present-danger
 clockwork-angel
 closer
 cloud-atlas
+code-the-hidden-language-of-computer-hardware-and-software
 collapse
 colloquies
 colorless-tsukuru-tazaki-and-his-years-of-pilgrimage
@@ -284,6 +289,7 @@ cujo
 cutting-for-stone
 cyclops
 daddy-long-legs
+daemon
 dance-dance-dance
 dandelion-wine
 danse-macabre
@@ -336,6 +342,7 @@ doctor-sleep
 doctor-zhivago
 dom-casmurro
 dona-flor-and-her-two-husbands
+dont-make-me-think
 dopamine-nation
 dork-diaries
 dork-diaries-7-tales-from-a-not-so-glam-tv-star
@@ -350,6 +357,7 @@ dream-psychology
 dreams-from-my-father
 dress-your-family-in-corduroy-and-denim
 drive-the-surprising-truth-about-what-motivates-us
+duma-key
 dune-messiah
 dungeon-crawler-carl
 earth-air-fire-water
@@ -363,6 +371,7 @@ eichmann-in-jerusalem
 einstein-his-life-and-universe
 el-deafo
 el-filibusterismo
+elantris
 eldest
 eleanor-oliphant-is-completely-fine
 eleanor-park
@@ -399,6 +408,7 @@ fables
 faceless-killers
 fairy-tales-and-stories
 family-sayings
+far-away-and-long-ago
 farewell-to-manzanar
 fast-food-nation
 faust
@@ -409,6 +419,7 @@ feel-the-fear-and-do-it-anyway
 feet-of-clay
 feminine-psychology
 feminism-is-for-everybody
+fever-1793
 fight-club
 finding-me
 finite-and-infinite-games
@@ -514,17 +525,20 @@ hopeless
 hopscotch
 horton-hears-a-who
 house-of-leaves
+how-democracies-die
 how-europe-underdeveloped-africa
 how-the-mind-works
 how-to
 how-to-be-an-antiracist
 how-to-cook-everything
+how-to-develop-self-confidence
 how-to-do-nothing
 how-to-lie-with-statistics
 how-to-live-on-24-hours-a-day
 how-to-make-money-in-stocks
 how-to-read-a-book
 how-to-think-like-a-roman-emperor
+how-to-train-your-dragon
 how-to-win-friends-and-influence-people
 how-we-think
 howards-end
@@ -560,6 +574,7 @@ ignite-me
 ignited-minds
 im-glad-my-mom-died
 im-thinking-of-ending-things
+imperialism-the-highest-stage-of-capitalism
 implementing-public-policy
 in-cold-blood
 in-defense-of-food
@@ -570,6 +585,7 @@ in-search-of-lost-time
 in-the-dream-house
 in-the-miso-soup
 in-the-skin-of-a-lion
+in-the-time-of-the-butterflies
 in-the-woods
 incidents-in-the-life-of-a-slave-girl
 india-after-gandhi
@@ -627,6 +643,7 @@ killing-floor
 kim-jiyoung-born-1982
 kindred
 king-lear
+king-leopolds-ghost
 king-solomons-mines
 kiss-the-girls
 kitchen-confidential
@@ -650,10 +667,12 @@ letters-to-a-young-poet
 letters-to-milena
 leviathan
 leviathan-wakes
+liars-poker
 life-3-0
 life-a-users-manual
 life-as-we-knew-it
 life-on-the-mississippi
+life-span-development
 life-the-universe-and-everything
 limitless
 linear-algebra-and-its-applications
@@ -711,6 +730,7 @@ metaphors-we-live-by
 metro-2033
 mexican-gothic
 michael-strogoff
+midnight-in-chernobyl
 midnight-in-the-garden-of-good-and-evil
 midnight-sun
 midnights-children
@@ -726,7 +746,9 @@ mockingjay
 models-attract-women-through-honesty
 molecular-biology-of-the-cell
 molloy
+momo
 money-master-the-game
+monster-blood
 monster-the-autobiography-of-an-l-a-gang-member
 mood-indigo
 moonwalk
@@ -747,6 +769,7 @@ my-family-and-other-animals
 my-lesbian-experience-with-loneliness
 my-policeman
 my-sister-the-serial-killer
+my-sisters-keeper
 my-year-of-rest-and-relaxation
 mythologies
 nada
@@ -794,6 +817,7 @@ o-pioneers
 object-oriented-programming-with-c
 oblomov
 ocean-sea
+odd-thomas
 of-human-bondage
 of-love-and-other-demons
 of-love-and-shadows
@@ -809,6 +833,7 @@ on-the-banks-of-plum-creek
 on-the-genealogy-of-morals
 on-the-road
 on-the-social-contract
+on-the-way-to-the-wedding
 on-tyranny
 on-war
 on-writing
@@ -884,6 +909,7 @@ pollyanna
 poor-charlies-almanack
 poor-folk
 post-office
+practising-the-power-of-now
 predictably-irrational
 pretties
 pretty-girls
@@ -926,6 +952,7 @@ redshirts
 redwall
 reminders-of-him
 rendezvous-with-rama
+renegades
 requiem-for-a-spanish-peasant
 restore-me
 resurrection
@@ -943,6 +970,7 @@ room
 rosemarys-baby
 rosencrantz-and-guildenstern-are-dead
 running-with-scissors
+sabriel
 sacred-games
 sailor-moon-vol-1
 saint-manuel-bueno-martyr
@@ -980,6 +1008,7 @@ sleeping-murder
 small-country
 small-gods
 small-is-beautiful
+small-island
 smile
 smillas-sense-of-snow
 snow
@@ -1018,10 +1047,12 @@ storm-of-the-century
 stormbreaker
 storytelling-with-data
 strange-pilgrims
+structure-and-interpretation-of-computer-programs
 suicide-med
 suite-francaise
 sula
 sunburn
+superfreakonomics
 superintelligence
 surrounded-by-idiots
 symposium
@@ -1131,6 +1162,7 @@ the-cherry-orchard
 the-circular-staircase
 the-city-of-ember
 the-city-the-city
+the-clash-of-civilizations-and-the-remaking-of-world-order
 the-client
 the-club-dumas
 the-code-book
@@ -1138,6 +1170,7 @@ the-color-of-law
 the-color-of-water
 the-color-purple
 the-colour-of-magic
+the-comedy-of-errors
 the-complete-stories
 the-concubine
 the-conformist
@@ -1169,6 +1202,7 @@ the-devil-in-the-white-city
 the-diamond-age
 the-diary-of-a-ceo
 the-diary-of-anne-frank
+the-dictators-handbook
 the-discovery-of-heaven
 the-discovery-of-india
 the-dispossessed
@@ -1207,6 +1241,7 @@ the-fifth-season
 the-fifth-woman
 the-fine-print
 the-fire-next-time
+the-fires-of-heaven
 the-firework-makers-daughter
 the-firm
 the-five-people-you-meet-in-heaven
@@ -1255,6 +1290,7 @@ the-haunted-mask
 the-haunting-of-hill-house
 the-hawthorne-legacy
 the-help
+the-hero-with-a-thousand-faces
 the-hidden-life-of-trees
 the-hidden-oracle
 the-hiding-place
@@ -1276,6 +1312,7 @@ the-housemaid-is-watching
 the-housemaids-secret
 the-human-condition
 the-hundred-dresses
+the-hundred-years-war-on-palestine
 the-hunger-games
 the-hunt-for-red-october
 the-hunt-for-the-blue-beetle
@@ -1332,6 +1369,7 @@ the-looming-tower
 the-lorax
 the-lord-of-the-rings
 the-lost-boy
+the-lost-city-of-z
 the-lost-hero
 the-lost-honour-of-katharina-blum
 the-lost-symbol
@@ -1380,6 +1418,7 @@ the-name-it-and-claim-it-game
 the-name-of-the-wind
 the-napoleon-of-notting-hill
 the-narrative-of-arthur-gordon-pym
+the-neverending-story
 the-new-girl
 the-new-jim-crow
 the-night-circus
@@ -1416,6 +1455,7 @@ the-poet-x
 the-poisonwood-bible
 the-poppy-war
 the-posthumous-memoirs-of-bras-cubas
+the-postman-always-rings-twice
 the-power
 the-power-broker
 the-power-of-birthdays-stars-numbers
@@ -1455,6 +1495,7 @@ the-rise-and-fall-of-the-third-reich
 the-road-less-traveled
 the-road-to-character
 the-road-to-serfdom
+the-robots-of-dawn
 the-rose-that-grew-from-concrete
 the-ruins-of-gorlan
 the-running-man
@@ -1529,6 +1570,7 @@ the-tao-of-pooh
 the-tempest
 the-testaments
 the-theory-of-everything
+the-things-they-carried
 the-things-we-leave-unfinished
 the-things-you-can-see-only-when-you-slow-down
 the-throne-of-fire
@@ -1540,6 +1582,7 @@ the-titans-curse
 the-tobacconist
 the-toll
 the-tombs-of-atuan
+the-tommyknockers
 the-tower-of-the-swallow
 the-tragic-sense-of-life
 the-travels-of-marco-polo
@@ -1553,6 +1596,7 @@ the-ugly-truth
 the-ultimate-hitchhikers-guide-to-the-galaxy
 the-underground-railroad
 the-uninhabitable-earth
+the-vagina-monologues
 the-valley-of-fear
 the-vampire-lestat
 the-vampyre
@@ -1560,6 +1604,7 @@ the-vanishing-half
 the-village-by-the-sea
 the-virgin-suicides
 the-viscount-who-loved-me
+the-voyage-of-the-dawn-treader
 the-wall
 the-wanderer
 the-waste-land
@@ -1575,6 +1620,7 @@ the-white-lioness
 the-white-mountains
 the-wicked-king
 the-wild-robot
+the-will-to-change
 the-wind-up-bird-chronicle
 the-winter-of-our-discontent
 the-wise-mans-fear
@@ -1649,6 +1695,7 @@ unravel-me
 untamed
 unwind
 utilitarianism
+uzumaki
 v-for-vendetta
 violet-bent-backwards-over-the-grass
 violets-are-blue
@@ -1661,6 +1708,7 @@ ways-of-seeing
 we-have-always-lived-in-the-castle
 we-need-to-talk-about-kevin
 we-should-all-be-feminists
+we-wish-to-inform-you-that-tomorrow-we-will-be-killed-with-our-familie
 weapons-of-math-destruction
 welcome-to-dead-house
 well-always-have-summer
@@ -1706,6 +1754,7 @@ women-who-love-too-much
 women-who-run-with-the-wolves
 wonder
 wool
+words-of-radiance
 world-war-z
 wyrd-sisters
 yellowface
@@ -1713,6 +1762,7 @@ yertle-the-turtle
 yes-please
 yotsuba-vol-1
 you-are-a-badass
+you-can-heal-your-life
 your-inner-fish
 youve-reached-sam
 zen-and-the-art-of-motorcycle-maintenance
