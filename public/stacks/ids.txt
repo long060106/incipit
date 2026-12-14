@@ -10,6 +10,7 @@
 21-lessons-for-the-21st-century
 22-cells-in-nuremberg
 2666
+2nd-chance
 4-50-from-paddington
 400-days
 61-hours
@@ -25,6 +26,7 @@ a-connecticut-yankee-in-king-arthurs-court
 a-darker-shade-of-magic
 a-deadly-education
 a-discovery-of-witches
+a-dogs-purpose
 a-feast-for-crows
 a-fine-balance
 a-fire-upon-the-deep
@@ -43,6 +45,7 @@ a-man-of-the-people
 a-mans-head
 a-mans-place
 a-mind-for-numbers
+a-mind-that-found-itself
 a-murder-is-announced
 a-new-earth
 a-pale-view-of-hills
@@ -136,6 +139,7 @@ as-a-man-thinketh
 as-good-as-dead
 as-long-as-the-lemon-trees-grow
 as-you-like-it
+assassins-apprentice
 assata-an-autobiography
 asterix-the-gaul
 astrophysics-for-people-in-a-hurry
@@ -165,6 +169,7 @@ beach-read
 beautiful-boy
 becoming
 before-december
+before-we-were-strangers
 behave
 behold-a-pale-horse
 being-and-nothingness
@@ -177,6 +182,7 @@ benjamin-franklin-an-american-life
 better-than-the-movies
 between-the-world-and-me
 beware-of-pity
+beyond-the-story-10-year-record-of-bts
 beyond-the-wand
 big-little-lies
 billy-summers
@@ -211,17 +217,21 @@ bullshit-jobs
 bunnicula
 bunny
 burmese-days
+by-the-great-horn-spoon
 calculus
+caligula
 call-me-by-your-name
 cant-hurt-me
 capital
 capitalist-realism
 captain-alatriste
 captain-pantoja-and-the-special-service
+captain-underpants-and-the-attack-of-the-talking-toilets
 captains-courageous
 captains-of-the-sands
 caraval
 carrie
+carry-on-mr-bowditch
 casino-royale
 caste
 castle-in-the-air
@@ -274,6 +284,7 @@ coraline
 cousin-bette
 cranford
 crazy-rich-asians
+creativity-inc
 credence
 cronopios-and-famas
 crooked-house
@@ -404,6 +415,7 @@ exemplary-novels
 exile-and-the-kingdom
 exit-west
 experience-and-education
+extreme-ownership
 fables
 faceless-killers
 fairy-tales-and-stories
@@ -421,6 +433,7 @@ feminine-psychology
 feminism-is-for-everybody
 fever-1793
 fight-club
+finders-keepers
 finding-me
 finite-and-infinite-games
 finnegans-wake
@@ -439,6 +452,7 @@ for-whom-the-bell-tolls
 forever
 foucaults-pendulum
 foundation
+foundation-and-earth
 foundation-and-empire
 foundations-edge
 four-thousand-weeks
@@ -448,6 +462,7 @@ freedom-from-the-known
 freedom-in-exile
 friends-lovers-and-the-big-terrible-thing
 frightfuls-mountain
+from-a-buick-8
 from-here-to-eternity
 from-the-earth-to-the-moon
 fun-home
@@ -652,6 +667,7 @@ know-my-name
 kokoro
 labyrinths
 laughable-loves
+laughter-in-the-dark
 leaf-storm
 leaves-of-grass
 legend
@@ -668,6 +684,7 @@ letters-to-milena
 leviathan
 leviathan-wakes
 liars-poker
+lies-my-teacher-told-me
 life-3-0
 life-a-users-manual
 life-as-we-knew-it
@@ -695,7 +712,9 @@ love-in-the-time-of-cholera
 love-is-a-dog-from-hell
 love-on-the-brain
 love-theoretically
+lysistrata
 macbeth
+madame-curie
 maigret-and-the-tramp
 make-your-bed
 malgudi-days
@@ -737,6 +756,7 @@ midnights-children
 milk-and-honey
 mindhunter
 mindset-the-new-psychology-of-success
+minecraft-the-island
 mio-my-son
 misbehaving-the-making-of-behavioral-economics
 misery
@@ -793,6 +813,7 @@ never-split-the-difference
 neverwhere
 new-moon
 nick-and-charlie
+nickel-and-dimed
 nicomachean-ethics
 night
 night-at-the-crossroads
@@ -803,7 +824,9 @@ ninth-house
 no-country-for-old-men
 no-logo
 no-longer-at-ease
+no-longer-human
 no-one-writes-to-the-colonel
+no-rules-rules
 nobodys-boy
 norse-mythology
 northern-lights
@@ -829,6 +852,7 @@ old-school
 on-food-and-cooking
 on-heroes-and-tombs
 on-liberty
+on-photography
 on-the-banks-of-plum-creek
 on-the-genealogy-of-morals
 on-the-road
@@ -858,8 +882,10 @@ othello
 our-husband-has-gone-mad-again
 our-wives-under-the-sea
 out
+out-of-the-silent-planet
 outlander
 outliers
+outlive
 outwitting-the-devil
 p-s-i-still-love-you
 pale-fire
@@ -933,11 +959,13 @@ querelle-of-brest
 quiet
 r-u-r-and-the-insect-play
 radical-candor
+radio-silence
 rainbow-six
 ramayana
 range-why-generalists-triumph-in-a-specialized-world
 rapture-in-death
 ready-player-one
+real-friends
 recursion
 red-dragon
 red-mars
@@ -972,6 +1000,7 @@ rosencrantz-and-guildenstern-are-dead
 running-with-scissors
 sabriel
 sacred-games
+sadako-and-the-thousand-paper-cranes
 sailor-moon-vol-1
 saint-manuel-bueno-martyr
 salems-lot
@@ -979,6 +1008,7 @@ salome
 salvage-the-bones
 sarahs-key
 satyricon
+save-the-cat
 say-cheese-and-die
 scary-stories-to-tell-in-the-dark
 scattered
@@ -996,6 +1026,7 @@ shatter-me
 shoe-dog
 shogun
 shuggie-bain
+shutter-island
 silent-vows
 simon-vs-the-homo-sapiens-agenda
 sister-outsider
@@ -1102,6 +1133,8 @@ the-authoritative-calvin-and-hobbes
 the-autobiography-of-malcolm-x
 the-autumn-of-the-patriarch
 the-awakening-smith
+the-back-of-the-napkin
+the-balcony
 the-ballad-of-never-after
 the-ballad-of-songbirds-and-snakes
 the-battle-of-the-labyrinth
@@ -1120,6 +1153,7 @@ the-big-four
 the-birchbark-house
 the-birth-of-tragedy
 the-black-dahlia
+the-blade-itself
 the-blank-slate
 the-blind-assassin
 the-blind-owl
@@ -1180,6 +1214,7 @@ the-courage-to-be-disliked
 the-cruel-prince
 the-crush
 the-crying-of-lot-49
+the-crystal-shard
 the-cuckoos-calling
 the-curious-incident-of-the-dog-in-the-night-time
 the-cyberiad
@@ -1276,13 +1311,16 @@ the-grapes-of-wrath
 the-graveyard-book
 the-great-conversation
 the-great-god-pan
+the-greatest-show-on-earth
 the-green-mile
 the-green-witch
 the-guest-list
 the-gulag-archipelago
+the-guns-of-august
 the-gunslinger
 the-halloween-tree
 the-hammer-of-thor
+the-happiest-man-on-earth
 the-happy-prince-and-other-tales
 the-hard-way
 the-hating-game
@@ -1388,6 +1426,7 @@ the-man-in-the-high-castle
 the-man-in-the-iron-mask
 the-man-who-mistook-his-wife-for-a-hat
 the-man-who-smiled
+the-man-who-solved-the-market
 the-man-without-qualities
 the-mark-of-athena
 the-marriage-of-anansewa
@@ -1409,6 +1448,7 @@ the-muqaddimah
 the-murder-at-the-vicarage
 the-murders-in-the-rue-morgue
 the-mysterious-affair-at-styles
+the-mysterious-benedict-society
 the-mysterious-island
 the-mystery-of-the-blue-train
 the-myth-of-sisyphus
@@ -1469,6 +1509,7 @@ the-princess-and-the-goblin
 the-princess-bride
 the-princess-of-cleves
 the-priory-of-the-orange-tree
+the-protestant-ethic-and-the-spirit-of-capitalism
 the-psychiatrist
 the-psychopath-test
 the-purpose-driven-life
@@ -1514,6 +1555,7 @@ the-secret-agent
 the-secret-diary-of-adrian-mole-aged-13-3-4
 the-secret-in-old-edinburgh
 the-secret-language-of-relationships
+the-secret-of-chimneys
 the-selection
 the-sellout
 the-serpents-shadow
@@ -1560,11 +1602,13 @@ the-suitcase
 the-summer-book
 the-sun-also-rises
 the-sun-and-her-flowers
+the-sun-and-the-star
 the-sun-is-also-a-star
 the-sword-in-the-stone
 the-sword-of-summer
 the-tale-of-despereaux
 the-talented-mr-ripley
+the-tales-of-beedle-the-bard
 the-tao-of-physics
 the-tao-of-pooh
 the-tempest
@@ -1583,6 +1627,7 @@ the-tobacconist
 the-toll
 the-tombs-of-atuan
 the-tommyknockers
+the-tower-of-nero
 the-tower-of-the-swallow
 the-tragic-sense-of-life
 the-travels-of-marco-polo
@@ -1607,6 +1652,7 @@ the-viscount-who-loved-me
 the-voyage-of-the-dawn-treader
 the-wall
 the-wanderer
+the-war-that-saved-my-life
 the-waste-land
 the-waste-lands
 the-watsons-go-to-birmingham-1963
@@ -1672,11 +1718,13 @@ trading-in-the-zone
 train-to-pakistan
 treasure
 tripwire
+tuck-everlasting
 tuesdays-with-morrie
 twelfth-night
 twenty-love-poems-and-a-song-of-despair
 twenty-years-after
 twilight
+two-can-keep-a-secret
 two-little-girls-in-blue
 ubik
 uglies
@@ -1712,8 +1760,10 @@ we-wish-to-inform-you-that-tomorrow-we-will-be-killed-with-our-familie
 weapons-of-math-destruction
 welcome-to-dead-house
 well-always-have-summer
+what-i-know-for-sure
 what-i-talk-about-when-i-talk-about-running
 what-if
+what-is-life
 what-my-bones-know
 whatever
 when-breath-becomes-air

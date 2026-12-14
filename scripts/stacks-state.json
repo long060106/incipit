@@ -1,5 +1,5 @@
 {
- "turn": 52,
+ "turn": 43,
  "pages": {
   "latin american fiction": "done",
   "korean fiction": "done",
@@ -53,7 +53,7 @@
   "crime fiction": "done",
   "economics": 2,
   "nature": "done",
-  "thriller": 2,
+  "thriller": 3,
   "memoir": "done",
   "horror": 2
  },
@@ -407,6 +407,21 @@
   "/works/OL20641835W",
   "/works/OL3197054W",
   "/works/OL17566401W",
-  "/works/OL42544936W"
+  "/works/OL42544936W",
+  "/works/OL8227699W",
+  "/works/OL3930534W",
+  "/works/OL19353453W",
+  "/works/OL111597W",
+  "/works/OL17625829W",
+  "/works/OL5730720W",
+  "/works/OL14856828W",
+  "/works/OL15049616W",
+  "/works/OL1073561W",
+  "/works/OL71117W",
+  "/works/OL301143W",
+  "/works/OL8423529W",
+  "/works/OL17062332W",
+  "/works/OL516681W",
+  "/works/OL20919078W"
  ]
 }
