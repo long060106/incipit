@@ -1,5 +1,5 @@
 {
- "turn": 43,
+ "turn": 37,
  "pages": {
   "latin american fiction": "done",
   "korean fiction": "done",
@@ -30,8 +30,8 @@
   "history": 4,
   "science": 5,
   "science fiction": 3,
-  "drama": 3,
-  "english literature": 2,
+  "drama": "done",
+  "english literature": 3,
   "translations into english": 3,
   "french literature": "done",
   "philosophy": 3,
@@ -422,6 +422,20 @@
   "/works/OL8423529W",
   "/works/OL17062332W",
   "/works/OL516681W",
-  "/works/OL20919078W"
+  "/works/OL20919078W",
+  "/works/OL14917539W",
+  "/works/OL81604W",
+  "/works/OL72340W",
+  "/works/OL3535885W",
+  "/works/OL17452055W",
+  "/works/OL1984583W",
+  "/works/OL7924099W",
+  "/works/OL24319985W",
+  "/works/OL38042319W",
+  "/works/OL34811234W",
+  "/works/OL17444354W",
+  "/works/OL8488892W",
+  "/works/OL20172594W",
+  "/works/OL10702934W"
  ]
 }

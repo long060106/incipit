@@ -107,6 +107,7 @@ amusing-ourselves-to-death
 an-abundance-of-katherines
 an-american-tragedy
 an-autobiography-the-story-of-my-experiments-with-truth
+an-indigenous-peoples-history-of-the-united-states
 an-inspector-calls
 an-offer-from-a-gentleman
 anabasis
@@ -143,6 +144,7 @@ assassins-apprentice
 assata-an-autobiography
 asterix-the-gaul
 astrophysics-for-people-in-a-hurry
+at-bertrams-hotel
 at-home
 at-the-mountains-of-madness
 atomic-habits
@@ -201,8 +203,10 @@ bonjour-tristesse
 borderlands-la-frontera
 bouvard-and-pecuchet
 boy
+boyhood-adolescence-and-youth
 braiding-sweetgrass
 brain-damage
+brain-rules
 breakfast-of-champions
 breaking-the-habit-of-being-yourself
 breath-the-new-science-of-a-lost-art
@@ -261,6 +265,7 @@ citadel
 cities-of-the-plain
 citizen
 city-of-bones
+city-of-fallen-angels
 city-of-the-beasts
 clear-and-present-danger
 clockwork-angel
@@ -312,6 +317,7 @@ darkest-fear
 darkly-dreaming-dexter
 darkstalker
 david-and-goliath
+dawn
 dawn-to-the-west
 deal-breaker
 dear-ijeawele-or-a-feminist-manifesto-in-fifteen-suggestions
@@ -324,6 +330,7 @@ debt-the-first-5-000-years
 deception
 deep-rivers
 deep-work
+delilah-green-doesnt-care
 delirium
 demian
 democracy-in-america
@@ -337,6 +344,7 @@ desperation
 destroy-me
 diary-of-a-country-priest
 diary-of-a-wimpy-kid
+die-trying
 different-seasons
 digital-fortress
 digital-minimalism
@@ -416,6 +424,8 @@ exile-and-the-kingdom
 exit-west
 experience-and-education
 extreme-ownership
+extremely-loud-and-incredibly-close
+eye-of-the-needle
 fables
 faceless-killers
 fairy-tales-and-stories
@@ -450,6 +460,7 @@ fooled-by-randomness
 for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf
 for-whom-the-bell-tolls
 forever
+forward-the-foundation
 foucaults-pendulum
 foundation
 foundation-and-earth
@@ -457,6 +468,7 @@ foundation-and-empire
 foundations-edge
 four-thousand-weeks
 fox-in-socks
+frankenstein-or-the-modern-prometheus
 freedom-at-midnight
 freedom-from-the-known
 freedom-in-exile
@@ -473,6 +485,7 @@ gardens-of-the-moon
 gathering-blue
 gender-queer
 gender-trouble
+genghis-khan-and-the-making-of-the-modern-world
 georges-marvelous-medicine
 geralds-game
 getting-things-done
@@ -481,6 +494,7 @@ gideon-the-ninth
 gifted-hands-the-ben-carson-story
 giovannis-room
 glass-sword
+glucose-revolution
 go-tell-it-on-the-mountain
 god-emperor-of-dune
 god-is-not-great
@@ -524,6 +538,7 @@ heretics-of-dune
 herland
 hex
 hidden-figures
+hidden-pictures
 hillbilly-elegy
 his-dark-materials
 his-last-bow
@@ -534,6 +549,7 @@ hogfather
 holding-up-the-universe
 homage-to-catalonia
 homo-deus-a-brief-history-of-tomorrow
+honest-illusions
 hood-feminism
 hop-on-pop
 hopeless
@@ -583,12 +599,15 @@ if-he-had-been-with-me
 if-not-now-when
 if-not-winter
 if-on-a-winters-night-a-traveler
+if-there-be-thorns
 if-this-is-a-man
 if-we-were-villains
 ignite-me
 ignited-minds
 im-glad-my-mom-died
 im-thinking-of-ending-things
+imagined-communities
+immortality
 imperialism-the-highest-stage-of-capitalism
 implementing-public-policy
 in-cold-blood
@@ -596,6 +615,7 @@ in-defense-of-food
 in-evil-hour
 in-five-years
 in-order-to-live
+in-praise-of-folly
 in-search-of-lost-time
 in-the-dream-house
 in-the-miso-soup
@@ -701,12 +721,14 @@ little-men
 lonesome-dove
 long-walk-to-freedom
 looking-for-alaska
+lord-edgware-dies
 lord-of-chaos
 lord-of-light
 lord-of-the-flies
 lords-and-ladies
 lords-of-easy-money
 losing-hope
+love-and-freindship
 love-from-a-to-z
 love-in-the-time-of-cholera
 love-is-a-dog-from-hell
@@ -762,6 +784,7 @@ misbehaving-the-making-of-behavioral-economics
 misery
 miss-peregrines-home-for-peculiar-children
 mist
+mistakes-were-made-but-not-by-me
 mockingjay
 models-attract-women-through-honesty
 molecular-biology-of-the-cell
@@ -872,10 +895,13 @@ one-of-us-is-next
 one-piece-vol-1-romance-dawn
 one-punch-man-vol-1
 one-shot
+one-true-loves
 open-veins-of-latin-america
 organic-chemistry
+orientalism
 origin
 orlando
+orlando-furioso
 orthodoxy
 oryx-and-crake
 othello
@@ -902,6 +928,8 @@ paula
 pax
 pebble-in-the-sky
 pedagogy-of-the-oppressed
+penpal
+people-we-meet-on-vacation
 percy-jacksons-greek-gods
 percy-jacksons-greek-heroes
 perdido-street-station
@@ -935,8 +963,10 @@ pollyanna
 poor-charlies-almanack
 poor-folk
 post-office
+postmortem
 practising-the-power-of-now
 predictably-irrational
+preludes-nocturnes
 pretties
 pretty-girls
 pretty-little-liars
@@ -966,6 +996,7 @@ range-why-generalists-triumph-in-a-specialized-world
 rapture-in-death
 ready-player-one
 real-friends
+reaper-man
 recursion
 red-dragon
 red-mars
@@ -992,11 +1023,13 @@ richard-iii
 ring
 ringworld
 roadside-picnic
+robots-and-empire
 rock-paper-scissors
 roll-of-thunder-hear-my-cry
 room
 rosemarys-baby
 rosencrantz-and-guildenstern-are-dead
+roughing-it
 running-with-scissors
 sabriel
 sacred-games
@@ -1030,6 +1063,7 @@ shutter-island
 silent-vows
 simon-vs-the-homo-sapiens-agenda
 sister-outsider
+sisters
 six-of-crows
 skeleton-crew
 skinny-legs-and-all
@@ -1046,6 +1080,7 @@ snow
 snow-crash
 snow-falling-on-cedars
 so-long-a-letter
+so-long-and-thanks-for-all-the-fish
 so-you-want-to-talk-about-race
 sodom-and-gomorrah
 sold
@@ -1114,6 +1149,9 @@ the-aleph
 the-aleph-and-other-stories
 the-alhambra
 the-amber-spyglass
+the-amulet-of-samarkand
+the-anatomy-of-motive
+the-angel-experiment
 the-angels-game
 the-antecedents-of-self-esteem
 the-anthropocene-reviewed
@@ -1272,6 +1310,7 @@ the-family-upstairs
 the-fault-in-our-stars
 the-feast-of-the-goat
 the-federalist
+the-fifth-discipline
 the-fifth-season
 the-fifth-woman
 the-fine-print
@@ -1337,6 +1376,7 @@ the-hired-girl
 the-histories
 the-history-of-alexander-the-great
 the-history-of-the-decline-and-fall-of-the-roman-empire
+the-hitchhikers-guide-to-the-galaxy-the-original-radio-scripts
 the-hollow
 the-horse-and-his-boy
 the-hostile-hospital
@@ -1443,6 +1483,7 @@ the-monk-who-sold-his-ferrari
 the-moon-is-a-harsh-mistress
 the-moon-is-down
 the-moors-last-sigh
+the-mote-in-gods-eye
 the-mountain-is-you
 the-muqaddimah
 the-murder-at-the-vicarage
@@ -1464,6 +1505,7 @@ the-new-jim-crow
 the-night-circus
 the-nightingale
 the-notebook
+the-now-habit
 the-number-devil
 the-obstacle-is-the-way
 the-ocean-at-the-end-of-the-lane
@@ -1515,10 +1557,12 @@ the-psychopath-test
 the-purpose-driven-life
 the-queen-of-nothing
 the-queen-of-the-south
+the-queens-gambit
 the-quiet-american
 the-radetzky-march
 the-railway-children
 the-rainmaker
+the-rape-of-nanking
 the-rape-of-the-lock
 the-raven
 the-raven-king
@@ -1577,6 +1621,7 @@ the-sirens-of-titan
 the-six-pillars-of-self-esteem
 the-sixth-extinction
 the-slave-girl
+the-sleepwalker
 the-slippery-slope
 the-society-of-the-spectacle
 the-son-of-neptune
@@ -1611,6 +1656,7 @@ the-talented-mr-ripley
 the-tales-of-beedle-the-bard
 the-tao-of-physics
 the-tao-of-pooh
+the-tearmaker
 the-tempest
 the-testaments
 the-theory-of-everything
@@ -1649,6 +1695,7 @@ the-vanishing-half
 the-village-by-the-sea
 the-virgin-suicides
 the-viscount-who-loved-me
+the-visual-display-of-quantitative-information
 the-voyage-of-the-dawn-treader
 the-wall
 the-wanderer
@@ -1659,6 +1706,7 @@ the-watsons-go-to-birmingham-1963
 the-waves
 the-way-of-kings
 the-way-of-zen
+the-way-things-work
 the-well-of-ascension
 the-white-book
 the-white-castle
@@ -1714,6 +1762,7 @@ too-big-to-fail
 tools-of-titans
 tortilla-flat
 towards-zero
+tower-of-dawn
 trading-in-the-zone
 train-to-pakistan
 treasure
@@ -1742,6 +1791,7 @@ unmasking-autism
 unravel-me
 untamed
 unwind
+up-from-slavery
 utilitarianism
 uzumaki
 v-for-vendetta
