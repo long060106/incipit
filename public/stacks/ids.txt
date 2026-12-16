@@ -23,6 +23,7 @@ a-clockwork-orange
 a-concise-history-of-pakistan
 a-confederacy-of-dunces
 a-connecticut-yankee-in-king-arthurs-court
+a-dangerous-path
 a-darker-shade-of-magic
 a-deadly-education
 a-discovery-of-witches
@@ -227,6 +228,7 @@ caligula
 call-me-by-your-name
 cant-hurt-me
 capital
+capitalism-and-freedom
 capitalist-realism
 captain-alatriste
 captain-pantoja-and-the-special-service
@@ -319,6 +321,7 @@ darkstalker
 david-and-goliath
 dawn
 dawn-to-the-west
+dead-until-dark
 deal-breaker
 dear-ijeawele-or-a-feminist-manifesto-in-fifteen-suggestions
 death-in-the-clouds
@@ -791,6 +794,7 @@ molecular-biology-of-the-cell
 molloy
 momo
 money-master-the-game
+moneyball
 monster-blood
 monster-the-autobiography-of-an-l-a-gang-member
 mood-indigo
@@ -900,6 +904,7 @@ open-veins-of-latin-america
 organic-chemistry
 orientalism
 origin
+originals
 orlando
 orlando-furioso
 orthodoxy
@@ -1214,6 +1219,7 @@ the-boxcar-children
 the-boy-in-the-striped-pyjamas
 the-boy-the-mole-the-fox-and-the-horse
 the-boy-who-harnessed-the-wind
+the-buddha-and-his-dhamma
 the-buddha-in-the-attic
 the-burning-maze
 the-burning-plain
@@ -1254,6 +1260,7 @@ the-crush
 the-crying-of-lot-49
 the-crystal-shard
 the-cuckoos-calling
+the-culture-code
 the-curious-incident-of-the-dog-in-the-night-time
 the-cyberiad
 the-da-vinci-code
@@ -1269,6 +1276,7 @@ the-deal
 the-death-and-life-of-great-american-cities
 the-death-cure
 the-death-of-ivan-ilyich
+the-demigod-files
 the-design-of-everyday-things
 the-devil-and-miss-prym
 the-devil-in-the-white-city
@@ -1295,6 +1303,7 @@ the-emperors-new-mind
 the-enchanted-castle
 the-enchantress-returns
 the-end-of-eternity
+the-end-of-history-and-the-last-man
 the-enemy
 the-epic-of-gilgamesh
 the-essays
@@ -1354,6 +1363,7 @@ the-greatest-show-on-earth
 the-green-mile
 the-green-witch
 the-guest-list
+the-guide-of-the-perplexed
 the-gulag-archipelago
 the-guns-of-august
 the-gunslinger
@@ -1551,6 +1561,7 @@ the-princess-and-the-goblin
 the-princess-bride
 the-princess-of-cleves
 the-priory-of-the-orange-tree
+the-prisoner-of-cell-25
 the-protestant-ethic-and-the-spirit-of-capitalism
 the-psychiatrist
 the-psychopath-test
@@ -1683,6 +1694,7 @@ the-truth-about-the-harry-quebert-affair
 the-tunnel
 the-twelve-chairs
 the-two-towers
+the-tyrants-tomb
 the-ugly-truth
 the-ultimate-hitchhikers-guide-to-the-galaxy
 the-underground-railroad
@@ -1741,11 +1753,13 @@ things-we-lost-in-the-fire
 things-we-never-got-over
 think
 think-again
+think-and-grow-rich-a-black-choice
 thinking-in-bets
 thinking-in-systems
 thinner
 thirteen-reasons-why
 this-is-how-you-lose-the-time-war
+this-is-your-brain-on-music
 this-side-of-paradise
 three-sisters
 throne-of-glass
@@ -1763,6 +1777,7 @@ tools-of-titans
 tortilla-flat
 towards-zero
 tower-of-dawn
+tractatus-logico-philosophicus
 trading-in-the-zone
 train-to-pakistan
 treasure
@@ -1857,6 +1872,7 @@ wool
 words-of-radiance
 world-war-z
 wyrd-sisters
+xenocide
 yellowface
 yertle-the-turtle
 yes-please
