@@ -73,6 +73,7 @@ a-vindication-of-the-rights-of-woman
 a-walk-in-the-woods
 a-walk-to-remember
 a-wild-sheep-chase
+a-wind-in-the-door
 a-wizard-of-earthsea
 a-woman-in-berlin
 a-wrinkle-in-time
@@ -80,6 +81,7 @@ abraham-lincoln-the-prairie-years
 ada-or-ardor-a-family-chronicle
 adult-children-of-emotionally-immature-parents
 african-short-stories
+after-babel
 after-the-fact
 after-the-funeral
 against-interpretation
@@ -115,6 +117,7 @@ an-inspector-calls
 an-offer-from-a-gentleman
 anabasis
 anathem
+ancillary-justice
 and-quiet-flows-the-don
 and-the-band-played-on
 angelas-ashes
@@ -194,6 +197,7 @@ beware-of-pity
 beyond-the-story-10-year-record-of-bts
 beyond-the-wand
 big-little-lies
+big-nate-in-the-zone
 billy-summers
 biomimicry
 black-boy
@@ -230,8 +234,10 @@ bullshit-jobs
 bunnicula
 bunny
 burmese-days
+burning-chrome
 by-the-great-horn-spoon
 calculus
+calibans-war
 caligula
 call-me-by-your-name
 cant-hurt-me
@@ -257,6 +263,7 @@ cats-cradle
 cell
 central-park
 champion
+chaos
 chaos-charles-manson-the-cia-and-the-secret-history-of-the-sixties
 chapterhouse-dune
 charlie-and-the-chocolate-factory
@@ -328,6 +335,7 @@ dark-matter
 dark-places
 darkest-fear
 darkly-dreaming-dexter
+darkness-at-noon
 darkstalker
 david-and-goliath
 dawn
@@ -430,6 +438,7 @@ every-heart-a-doorway
 every-last-word
 every-summer-after
 everything-everything
+everything-i-never-told-you
 everything-is-f-cked
 everythings-eventual
 evicted
@@ -488,6 +497,7 @@ frankenstein-or-the-modern-prometheus
 freedom-at-midnight
 freedom-from-the-known
 freedom-in-exile
+freedom-is-a-constant-struggle
 friends-lovers-and-the-big-terrible-thing
 frightfuls-mountain
 from-a-buick-8
@@ -498,6 +508,7 @@ fun-home
 fundamentals-of-ecology
 galapagos
 games-people-play
+garden-of-shadows
 gardens-of-the-moon
 gathering-blue
 gender-queer
@@ -578,11 +589,13 @@ house-of-leaves
 how-democracies-die
 how-europe-underdeveloped-africa
 how-the-mind-works
+how-the-world-really-works
 how-to
 how-to-be-an-antiracist
 how-to-cook-everything
 how-to-develop-self-confidence
 how-to-do-nothing
+how-to-fail-at-almost-everything-and-still-win-big
 how-to-lie-with-statistics
 how-to-live-on-24-hours-a-day
 how-to-make-money-in-stocks
@@ -612,6 +625,7 @@ i-robot
 i-survived-the-sinking-of-the-titanic-1912
 i-too-had-a-love-story
 i-want-to-die-but-i-want-to-eat-tteokbokki
+i-who-have-never-known-men
 i-will-marry-when-i-want
 icebreaker
 if-cats-disappeared-from-the-world
@@ -649,6 +663,7 @@ india-from-curzon-to-nehru-and-after
 indian-philosophy
 inferno
 inferno-brown
+infinite-jest
 innocent-erendira-and-her-heartless-grandmother
 inside-out-back-again
 insomnia
@@ -679,6 +694,7 @@ james
 james-and-the-giant-peach
 jaws
 jingo
+john-adams
 john-donne-poetry
 johnny-tremain
 jonathan-livingston-seagull
@@ -794,6 +810,7 @@ metaphors-we-live-by
 metro-2033
 mexican-gothic
 michael-strogoff
+midnight
 midnight-in-chernobyl
 midnight-in-the-garden-of-good-and-evil
 midnight-sun
@@ -834,6 +851,8 @@ murder-on-the-links
 murder-on-the-orient-express
 murphy
 musicophilia
+mutual-aid
+my-dark-vanessa
 my-family-and-other-animals
 my-inventions
 my-lesbian-experience-with-loneliness
@@ -888,6 +907,7 @@ noughts-crosses
 nudge
 number-the-stars
 o-pioneers
+oathbringer
 object-oriented-programming-with-c
 oblomov
 ocean-sea
@@ -907,6 +927,7 @@ on-photography
 on-the-banks-of-plum-creek
 on-the-genealogy-of-morals
 on-the-road
+on-the-shortness-of-life
 on-the-social-contract
 on-the-way-to-the-wedding
 on-tyranny
@@ -992,6 +1013,7 @@ poirot-investigates
 politics
 pollyanna
 poor-charlies-almanack
+poor-economics
 poor-folk
 post-office
 postmortem
@@ -1016,6 +1038,7 @@ psychology-themes-and-variations
 punk-57
 purple-hibiscus
 pygmalion
+pyongyang-a-journey-in-north-korea
 qed
 querelle-of-brest
 quiet
@@ -1029,6 +1052,7 @@ rapture-in-death
 ready-player-one
 real-friends
 reaper-man
+reasons-to-stay-alive
 recursion
 red-dragon
 red-mars
@@ -1048,6 +1072,7 @@ renegades
 requiem-for-a-spanish-peasant
 restore-me
 resurrection
+revival
 revolting-rhymes
 revolution-2020
 rework
@@ -1130,6 +1155,7 @@ sourcery
 spare
 speaker-for-the-dead
 specials
+sphere
 split-second
 spring-snow
 spy-school-of-doom
@@ -1250,14 +1276,17 @@ the-book-of-disquiet
 the-book-of-five-rings
 the-book-of-good-love
 the-book-of-laughter-and-forgetting
+the-book-of-three
 the-botany-of-desire
 the-boxcar-children
 the-boy-in-the-striped-pyjamas
 the-boy-the-mole-the-fox-and-the-horse
 the-boy-who-harnessed-the-wind
+the-brightest-night
 the-bronze-bow
 the-buddha-and-his-dhamma
 the-buddha-in-the-attic
+the-bullet-journal-method
 the-burning-maze
 the-burning-plain
 the-butterfly-garden
@@ -1356,6 +1385,7 @@ the-family-upstairs
 the-fault-in-our-stars
 the-feast-of-the-goat
 the-federalist
+the-feminine-mystique
 the-fifth-discipline
 the-fifth-season
 the-fifth-woman
@@ -1415,7 +1445,9 @@ the-hating-game
 the-haunted-mask
 the-haunting-of-hill-house
 the-hawthorne-legacy
+the-hellbound-heart
 the-help
+the-hero-of-ages
 the-hero-with-a-thousand-faces
 the-hidden-life-of-trees
 the-hidden-oracle
@@ -1424,6 +1456,7 @@ the-highly-sensitive-person
 the-hired-girl
 the-histories
 the-history-of-alexander-the-great
+the-history-of-sexuality-volume-1-an-introduction
 the-history-of-the-decline-and-fall-of-the-roman-empire
 the-hitchhikers-guide-to-the-galaxy-the-original-radio-scripts
 the-hollow
@@ -1459,6 +1492,7 @@ the-jakarta-method
 the-japanese-lover
 the-jewel-of-seven-stars
 the-joy-luck-club
+the-kill-artist
 the-kiss-quotient
 the-kitchen-gods-wife
 the-knife-of-never-letting-go
@@ -1504,9 +1538,11 @@ the-lost-hero
 the-lost-honour-of-katharina-blum
 the-lost-symbol
 the-lost-world-crichton
+the-lottery-or-the-adventures-of-james-harris
 the-love-hypothesis
 the-lover
 the-lusiads
+the-magic-faraway-tree
 the-magic-mountain
 the-magic-of-reality
 the-magic-of-the-lost-temple
@@ -1529,8 +1565,10 @@ the-mephisto-club
 the-merchant-of-venice
 the-midnight-library
 the-millionaire-master-plan
+the-miracle-morning
 the-miracle-worker
 the-mirror-crackd-from-side-to-side
+the-mist
 the-monk-who-sold-his-ferrari
 the-moon-is-a-harsh-mistress
 the-moon-is-down
@@ -1606,6 +1644,7 @@ the-princess-bride
 the-princess-of-cleves
 the-priory-of-the-orange-tree
 the-prisoner-of-cell-25
+the-prom-queen
 the-protestant-ethic-and-the-spirit-of-capitalism
 the-psychiatrist
 the-psychopath-test
@@ -1663,6 +1702,7 @@ the-seven-husbands-of-evelyn-hugo
 the-seven-principles-for-making-marriage-work
 the-shadow-rising
 the-shining
+the-ship-of-the-dead
 the-shipping-news
 the-shock-doctrine
 the-sign-of-four
@@ -1684,6 +1724,8 @@ the-song-of-achilles
 the-song-of-the-cid
 the-sound-and-the-fury
 the-spanish-love-deception
+the-spirit-catches-you-and-you-fall-down
+the-spy-and-the-traitor
 the-spy-who-came-in-from-the-cold
 the-stand
 the-stepford-wives
@@ -1765,6 +1807,7 @@ the-waves
 the-way-of-kings
 the-way-of-zen
 the-way-things-work
+the-wealth-of-networks
 the-well-of-ascension
 the-white-book
 the-white-castle
@@ -1774,6 +1817,7 @@ the-wicked-king
 the-wild-robot
 the-will-to-change
 the-wind-up-bird-chronicle
+the-windup-girl
 the-winter-of-our-discontent
 the-wise-mans-fear
 the-witches
@@ -1807,6 +1851,7 @@ thirteen-reasons-why
 this-is-how-you-lose-the-time-war
 this-is-your-brain-on-music
 this-side-of-paradise
+three-cups-of-tea
 three-sisters
 throne-of-glass
 through-the-looking-glass
@@ -1845,6 +1890,7 @@ unbroken
 uncle-vanya
 under-the-dome
 understanding-comics
+understanding-movies
 understanding-power
 understanding-public-policy
 unfuck-your-brain
@@ -1854,15 +1900,18 @@ unravel-me
 untamed
 unwind
 up-from-slavery
+uprooted
 utilitarianism
 uzumaki
 v-for-vendetta
 vicious
 violet-bent-backwards-over-the-grass
 violets-are-blue
+vixen-03
 voices-from-chernobyl
 waiting-for-godot
 war-horse
+watchers
 watchmen
 watership-down
 ways-of-seeing
@@ -1904,6 +1953,7 @@ why-nations-fail
 why-we-sleep
 wicked
 wildfire
+winter
 wintersmith
 wishcraft
 wishtree
