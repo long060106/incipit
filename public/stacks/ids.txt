@@ -198,6 +198,7 @@ beyond-the-story-10-year-record-of-bts
 beyond-the-wand
 big-little-lies
 big-nate-in-the-zone
+billions-and-billions
 billy-summers
 biomimicry
 black-boy
@@ -212,9 +213,11 @@ blink
 blood-of-elves
 blue-ocean-strategy
 bonjour-tristesse
+book-lovers
 borderlands-la-frontera
 bouvard-and-pecuchet
 boy
+boyfriend-material
 boyhood-adolescence-and-youth
 braiding-sweetgrass
 brain-damage
@@ -290,6 +293,7 @@ clear-and-present-danger
 clockwork-angel
 closer
 cloud-atlas
+code-complete
 code-the-hidden-language-of-computer-hardware-and-software
 collapse
 colloquies
@@ -301,6 +305,7 @@ confessions-minato
 confessions-of-a-mask
 confessions-of-zeno
 confessions-rousseau
+consciousness-explained
 consider-phlebas
 contact
 contagious
@@ -423,6 +428,8 @@ emotional-intelligence
 emotional-intelligence-2-0
 empire-of-pain
 enders-game
+enders-shadow
+endurance
 enlightenment-now
 entangled-life
 equal-rites
@@ -434,6 +441,7 @@ essentialism
 eugene-onegin
 eugenie-grandet
 eva-luna
+everblaze
 every-heart-a-doorway
 every-last-word
 every-summer-after
@@ -478,6 +486,7 @@ first-term-at-malory-towers
 five-feet-apart
 five-little-pigs
 five-survive
+flash-boys
 flow
 flowers-for-algernon
 flowers-in-the-attic
@@ -545,6 +554,7 @@ guards-guards
 guts
 hackers-heroes-of-the-computer-revolution
 half-of-a-yellow-sun
+hamnet
 hannibal
 hard-boiled-wonderland-and-the-end-of-the-world
 hard-times
@@ -588,6 +598,7 @@ horton-hears-a-who
 house-of-leaves
 how-democracies-die
 how-europe-underdeveloped-africa
+how-the-grinch-stole-christmas
 how-the-mind-works
 how-the-world-really-works
 how-to
@@ -602,6 +613,7 @@ how-to-make-money-in-stocks
 how-to-read-a-book
 how-to-think-like-a-roman-emperor
 how-to-train-your-dragon
+how-to-travel-with-a-salmon
 how-to-win-friends-and-influence-people
 how-we-think
 howards-end
@@ -664,6 +676,7 @@ indian-philosophy
 inferno
 inferno-brown
 infinite-jest
+inheritance
 innocent-erendira-and-her-heartless-grandmother
 inside-out-back-again
 insomnia
@@ -735,6 +748,7 @@ less
 lessons-in-chemistry
 let-the-right-one-in
 letter-to-his-father
+letters-concerning-the-english-nation
 letters-from-a-stoic
 letters-of-a-portuguese-nun
 letters-to-a-young-poet
@@ -746,6 +760,7 @@ lies-my-teacher-told-me
 life-3-0
 life-a-users-manual
 life-as-we-knew-it
+life-of-galileo
 life-on-the-mississippi
 life-span-development
 life-the-universe-and-everything
@@ -758,6 +773,7 @@ little-house-on-the-prairie
 little-men
 lonesome-dove
 long-walk-to-freedom
+longitude
 looking-for-alaska
 lord-edgware-dies
 lord-of-chaos
@@ -777,8 +793,11 @@ macbeth
 madame-curie
 maigret-and-the-tramp
 make-your-bed
+making-money
 malgudi-days
+malibu-rising
 man-and-his-symbols
+managing-oneself
 manon-lescaut
 mans-fate
 mansfield-park
@@ -786,6 +805,7 @@ manufacturing-consent
 march-book-one
 market-wizards
 martin-eden
+master-and-commander
 mastery
 matilda
 maurice
@@ -810,6 +830,7 @@ metaphors-we-live-by
 metro-2033
 mexican-gothic
 michael-strogoff
+middlesex
 midnight
 midnight-in-chernobyl
 midnight-in-the-garden-of-good-and-evil
@@ -889,6 +910,8 @@ night
 night-at-the-crossroads
 night-flight
 night-shift
+night-watch
+nimona
 nineteen-minutes
 ninth-house
 no-country-for-old-men
@@ -934,6 +957,7 @@ on-tyranny
 on-war
 on-writing
 once-upon-a-broken-heart
+one-crazy-summer
 one-day-in-the-life-of-ivan-denisovich
 one-fish-two-fish-red-fish-blue-fish
 one-flew-over-the-cuckoos-nest
@@ -993,6 +1017,7 @@ persuader
 pet-sematary
 petals-on-the-wind
 phaedo
+phaedra
 phantastes
 phantoms
 philosophiae-naturalis-principia-mathematica
@@ -1000,6 +1025,7 @@ physical-chemistry
 physics
 pimp-the-story-of-my-life
 pippi-longstocking
+planet-of-the-apes
 play-it-as-it-lays
 player-piano
 please-look-after-mom
@@ -1029,6 +1055,7 @@ principles
 principles-for-dealing-with-the-changing-world-order
 prisoner-b-3087
 prisoners-of-geography
+prodigy
 project-hail-mary
 prometheus-bound
 propaganda
@@ -1046,6 +1073,7 @@ r-u-r-and-the-insect-play
 radical-candor
 radio-silence
 rainbow-six
+raise-the-titanic
 ramayana
 range-why-generalists-triumph-in-a-specialized-world
 rapture-in-death
@@ -1080,9 +1108,12 @@ rich-dad-poor-dad-for-teens
 richard-iii
 ring
 ringworld
+rising-strong
+rising-tides
 roadside-picnic
 robots-and-empire
 rock-paper-scissors
+rogue-protocol
 roll-of-thunder-hear-my-cry
 room
 rosemarys-baby
@@ -1105,11 +1136,13 @@ say-nothing
 scary-stories-to-tell-in-the-dark
 scattered
 scythe
+sea-of-tranquility
 second-foundation
 secrets-of-the-millionaire-mind
 security-analysis
 seeing-like-a-state
 selected-poems
+seven-brief-lessons-on-physics
 severance
 shadow-and-bone
 shall-we-tell-the-president
@@ -1178,11 +1211,13 @@ storm-of-the-century
 stormbreaker
 storytelling-with-data
 strange-pilgrims
+stranger-in-a-strange-land
 structure-and-interpretation-of-computer-programs
 suicide-med
 suite-francaise
 sula
 sunburn
+superforecasting
 superfreakonomics
 superintelligence
 surrounded-by-idiots
@@ -1300,6 +1335,7 @@ the-cat-in-the-hat
 the-caves-of-steel
 the-cay
 the-chalice-of-the-gods
+the-chamber
 the-charterhouse-of-parma
 the-cheese-and-the-worms
 the-cherry-orchard
@@ -1355,6 +1391,7 @@ the-discovery-of-india
 the-dispossessed
 the-dogs-of-riga
 the-door-in-the-wall
+the-doors-of-perception-and-heaven-and-hell
 the-dragonet-prophecy
 the-dragons-of-eden
 the-drawing-of-the-three
@@ -1405,6 +1442,7 @@ the-fugitive
 the-gallic-war-and-the-civil-war
 the-gambler
 the-game-of-life-and-how-to-play-it
+the-gay-science
 the-ghost-bride
 the-girl-in-room-105
 the-girl-on-the-train
@@ -1500,6 +1538,7 @@ the-kybalion
 the-ladies-paradise
 the-lady-of-the-camellias
 the-lady-of-the-lake
+the-language-instinct
 the-last-battle
 the-last-days-of-hitler
 the-last-days-of-socrates
@@ -1541,6 +1580,7 @@ the-lost-world-crichton
 the-lottery-or-the-adventures-of-james-harris
 the-love-hypothesis
 the-lover
+the-lucifer-effect
 the-lusiads
 the-magic-faraway-tree
 the-magic-mountain
@@ -1615,6 +1655,7 @@ the-pearl
 the-pelican-brief
 the-people-in-the-trees
 the-perfect-storm
+the-peripheral
 the-perks-of-being-a-wallflower
 the-phantom-tollbooth
 the-phoenix-project
@@ -1659,15 +1700,18 @@ the-rainmaker
 the-rape-of-nanking
 the-rape-of-the-lock
 the-raven
+the-raven-boys
 the-raven-king
 the-reader
 the-rebel
+the-recognitions
 the-red-pyramid
 the-remains-of-the-day
 the-restaurant-at-the-end-of-the-universe
 the-return-of-sherlock-holmes
 the-return-of-the-king
 the-return-of-the-native
+the-ride-of-a-lifetime
 the-righteous-mind
 the-rime-of-the-ancient-mariner
 the-rise-and-fall-of-the-third-reich
@@ -1676,6 +1720,7 @@ the-road-to-character
 the-road-to-serfdom
 the-robots-of-dawn
 the-rose-that-grew-from-concrete
+the-rosie-project
 the-ruins-of-gorlan
 the-running-man
 the-salmon-of-doubt
@@ -1746,6 +1791,7 @@ the-sun-also-rises
 the-sun-and-her-flowers
 the-sun-and-the-star
 the-sun-is-also-a-star
+the-surgeon
 the-sword-in-the-stone
 the-sword-of-summer
 the-tale-of-despereaux
@@ -1826,6 +1872,7 @@ the-witching-hour
 the-woman-in-me
 the-words
 the-world-as-i-see-it
+the-world-of-ice-fire
 the-worldly-philosophers
 the-wretched-of-the-earth
 the-year-of-magical-thinking
@@ -1839,6 +1886,7 @@ therese-raquin
 they-both-die-at-the-end
 they-called-us-enemy
 they-came-to-baghdad
+they-do-it-with-mirrors
 things-we-lost-in-the-fire
 things-we-never-got-over
 think
@@ -1902,6 +1950,7 @@ unwind
 up-from-slavery
 uprooted
 utilitarianism
+utopia-for-realists
 uzumaki
 v-for-vendetta
 vicious
@@ -1953,6 +2002,7 @@ why-nations-fail
 why-we-sleep
 wicked
 wildfire
+wind-sand-and-stars
 winter
 wintersmith
 wishcraft
