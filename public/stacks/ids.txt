@@ -31,6 +31,7 @@ a-dogs-purpose
 a-feast-for-crows
 a-fine-balance
 a-fire-upon-the-deep
+a-flicker-in-the-dark
 a-good-girls-guide-to-murder
 a-good-man-is-hard-to-find
 a-grief-observed
@@ -45,8 +46,10 @@ a-long-way-gone
 a-man-of-the-people
 a-mans-head
 a-mans-place
+a-memory-called-empire
 a-mind-for-numbers
 a-mind-that-found-itself
+a-monster-calls
 a-murder-is-announced
 a-new-earth
 a-pale-view-of-hills
@@ -210,6 +213,7 @@ blankets
 bleak-house
 blindsight
 blink
+blood-and-gold
 blood-of-elves
 blue-ocean-strategy
 bonjour-tristesse
@@ -223,6 +227,7 @@ braiding-sweetgrass
 brain-damage
 brain-on-fire
 brain-rules
+breakfast-at-tiffanys
 breakfast-of-champions
 breaking-the-habit-of-being-yourself
 breath-the-new-science-of-a-lost-art
@@ -254,6 +259,7 @@ captains-courageous
 captains-of-the-sands
 caraval
 carrie
+carry-on
 carry-on-mr-bowditch
 casino-royale
 caste
@@ -310,6 +316,7 @@ consider-phlebas
 contact
 contagious
 coraline
+count-zero
 cousin-bette
 cranford
 crazy-rich-asians
@@ -394,6 +401,7 @@ dopamine-nation
 dork-diaries
 dork-diaries-7-tales-from-a-not-so-glam-tv-star
 dorothy-and-the-wizard-in-oz
+double-act
 double-down
 down-and-out-in-paris-and-london
 dragon-ball
@@ -427,6 +435,7 @@ elon-musk
 emotional-intelligence
 emotional-intelligence-2-0
 empire-of-pain
+empire-of-the-vampire
 enders-game
 enders-shadow
 endurance
@@ -435,6 +444,7 @@ entangled-life
 equal-rites
 eragon
 eros-the-bittersweet
+escaping-peril
 esperanza-rising
 essays
 essentialism
@@ -471,6 +481,7 @@ fear-and-trembling
 fear-and-trembling-kierkegaard
 fear-no-evil
 feel-the-fear-and-do-it-anyway
+feeling-good
 feet-of-clay
 feminine-psychology
 feminism-is-for-everybody
@@ -527,6 +538,7 @@ georges-marvelous-medicine
 geralds-game
 getting-things-done
 getting-to-yes
+ghost-in-the-wires
 gideon-the-ninth
 gifted-hands-the-ben-carson-story
 giovannis-room
@@ -579,6 +591,7 @@ herland
 hex
 hidden-figures
 hidden-pictures
+high-fidelity
 hillbilly-elegy
 his-dark-materials
 his-last-bow
@@ -598,6 +611,7 @@ horton-hears-a-who
 house-of-leaves
 how-democracies-die
 how-europe-underdeveloped-africa
+how-not-to-be-wrong
 how-the-grinch-stole-christmas
 how-the-mind-works
 how-the-world-really-works
@@ -611,6 +625,7 @@ how-to-lie-with-statistics
 how-to-live-on-24-hours-a-day
 how-to-make-money-in-stocks
 how-to-read-a-book
+how-to-take-smart-notes
 how-to-think-like-a-roman-emperor
 how-to-train-your-dragon
 how-to-travel-with-a-salmon
@@ -622,6 +637,7 @@ howls-moving-castle
 human-acts
 humankind-a-hopeful-history
 hygiene-and-the-assassin
+hyperbole-and-a-half
 hyperfocus
 hyperion
 i-am-a-cat
@@ -650,6 +666,7 @@ if-this-is-a-man
 if-we-were-villains
 ignite-me
 ignited-minds
+ill-give-you-the-sun
 im-glad-my-mom-died
 im-thinking-of-ending-things
 imagined-communities
@@ -690,6 +707,7 @@ interview-with-the-vampire
 into-the-wild
 into-the-wild-krakauer
 into-thin-air
+introduction-to-electrodynamics
 invisible
 invisible-man
 invisible-planets
@@ -730,6 +748,7 @@ kim-jiyoung-born-1982
 kindred
 king-lear
 king-leopolds-ghost
+king-of-scars
 king-solomons-mines
 kiss-the-girls
 kitchen-confidential
@@ -742,6 +761,7 @@ laughter-in-the-dark
 leaf-storm
 leaves-of-grass
 legend
+legendary
 leonardo-da-vinci
 les-enfants-terribles
 less
@@ -764,6 +784,7 @@ life-of-galileo
 life-on-the-mississippi
 life-span-development
 life-the-universe-and-everything
+lightning
 limitless
 linear-algebra-and-its-applications
 liseys-story
@@ -808,8 +829,10 @@ martin-eden
 master-and-commander
 mastery
 matilda
+mating-in-captivity
 maurice
 maus
+maximum-security
 maybe-someday
 maybe-you-should-talk-to-someone
 me-before-you
@@ -864,6 +887,7 @@ mostly-harmless
 mother-courage-and-her-children
 mother-goose-tales
 mother-night
+motivation-and-personality
 mr-mercedes
 much-ado-about-nothing
 muhammad-a-biography-of-the-prophet
@@ -895,6 +919,7 @@ nausea
 needful-things
 neither-trumpets-nor-drums
 nervous-conditions
+network-effect
 neuromancer
 never-cry-wolf
 never-eat-alone
@@ -959,6 +984,7 @@ on-writing
 once-upon-a-broken-heart
 one-crazy-summer
 one-day-in-the-life-of-ivan-denisovich
+one-evil-summer
 one-fish-two-fish-red-fish-blue-fish
 one-flew-over-the-cuckoos-nest
 one-last-stop
@@ -1066,6 +1092,7 @@ punk-57
 purple-hibiscus
 pygmalion
 pyongyang-a-journey-in-north-korea
+pyramids
 qed
 querelle-of-brest
 quiet
@@ -1105,6 +1132,8 @@ revolting-rhymes
 revolution-2020
 rework
 rich-dad-poor-dad-for-teens
+rich-dads-cashflow-quadrant
+rich-dads-increase-your-financial-iq
 richard-iii
 ring
 ringworld
@@ -1148,6 +1177,7 @@ shadow-and-bone
 shall-we-tell-the-president
 sharp-objects
 shatter-me
+she
 shoe-dog
 shogun
 shuggie-bain
@@ -1186,12 +1216,14 @@ sophies-world
 soul-music
 sourcery
 spare
+sparkling-cyanide
 speaker-for-the-dead
 specials
 sphere
 split-second
 spring-snow
 spy-school-of-doom
+stalking-jack-the-ripper
 stamped-from-the-beginning
 star-wars-thrawn
 stardust
@@ -1235,6 +1267,7 @@ tender-is-the-flesh
 tender-is-the-night
 tenth-of-december
 terms-and-conditions
+the-1619-project
 the-33-strategies-of-war
 the-4-hour-workweek
 the-48-laws-of-power
@@ -1277,6 +1310,7 @@ the-back-of-the-napkin
 the-balcony
 the-ballad-of-never-after
 the-ballad-of-songbirds-and-snakes
+the-bands-of-mourning
 the-battle-of-the-labyrinth
 the-bazaar-of-bad-dreams
 the-beak-of-the-finch
@@ -1334,6 +1368,7 @@ the-castle-of-otranto
 the-cat-in-the-hat
 the-caves-of-steel
 the-cay
+the-celestine-prophecy
 the-chalice-of-the-gods
 the-chamber
 the-charterhouse-of-parma
@@ -1349,6 +1384,7 @@ the-code-book
 the-color-of-law
 the-color-of-water
 the-color-purple
+the-colorado-kid
 the-colour-of-magic
 the-comedy-of-errors
 the-complete-stories
@@ -1391,6 +1427,7 @@ the-discovery-of-india
 the-dispossessed
 the-dogs-of-riga
 the-door-in-the-wall
+the-door-into-summer
 the-doors-of-perception-and-heaven-and-hell
 the-dragonet-prophecy
 the-dragons-of-eden
@@ -1444,6 +1481,7 @@ the-gambler
 the-game-of-life-and-how-to-play-it
 the-gay-science
 the-ghost-bride
+the-gift-of-fear
 the-girl-in-room-105
 the-girl-on-the-train
 the-girl-who-drank-the-moon
@@ -1468,6 +1506,7 @@ the-great-conversation
 the-great-god-pan
 the-greatest-show-on-earth
 the-green-mile
+the-green-mile-the-two-dead-girls
 the-green-witch
 the-guest-list
 the-guide-of-the-perplexed
@@ -1607,6 +1646,7 @@ the-midnight-library
 the-millionaire-master-plan
 the-miracle-morning
 the-miracle-worker
+the-miraculous-journey-of-edward-tulane
 the-mirror-crackd-from-side-to-side
 the-mist
 the-monk-who-sold-his-ferrari
@@ -1634,6 +1674,7 @@ the-new-girl
 the-new-jim-crow
 the-night-circus
 the-nightingale
+the-nine-tailors
 the-notebook
 the-now-habit
 the-number-devil
@@ -1651,6 +1692,7 @@ the-paket
 the-palace-of-illusions
 the-passage
 the-passion
+the-path-of-daggers
 the-pearl
 the-pelican-brief
 the-people-in-the-trees
@@ -1688,6 +1730,7 @@ the-prisoner-of-cell-25
 the-prom-queen
 the-protestant-ethic-and-the-spirit-of-capitalism
 the-psychiatrist
+the-psychology-of-selling
 the-psychopath-test
 the-purpose-driven-life
 the-queen-of-nothing
@@ -1722,6 +1765,7 @@ the-robots-of-dawn
 the-rose-that-grew-from-concrete
 the-rosie-project
 the-ruins-of-gorlan
+the-runaway-jury
 the-running-man
 the-salmon-of-doubt
 the-satanic-verses
@@ -1786,6 +1830,7 @@ the-street-lawyer
 the-street-of-crocodiles
 the-subtle-knife
 the-suitcase
+the-sum-of-all-fears
 the-summer-book
 the-sun-also-rises
 the-sun-and-her-flowers
@@ -1801,6 +1846,7 @@ the-tao-of-physics
 the-tao-of-pooh
 the-tearmaker
 the-tempest
+the-testament
 the-testaments
 the-theory-of-everything
 the-things-they-carried
@@ -1887,6 +1933,7 @@ they-both-die-at-the-end
 they-called-us-enemy
 they-came-to-baghdad
 they-do-it-with-mirrors
+thief-of-time
 things-we-lost-in-the-fire
 things-we-never-got-over
 think
@@ -1954,6 +2001,7 @@ utopia-for-realists
 uzumaki
 v-for-vendetta
 vicious
+villette
 violet-bent-backwards-over-the-grass
 violets-are-blue
 vixen-03
@@ -1969,6 +2017,7 @@ we-need-to-talk-about-kevin
 we-should-all-be-feminists
 we-wish-to-inform-you-that-tomorrow-we-will-be-killed-with-our-familie
 weapons-of-math-destruction
+weep-not-child
 welcome-to-dead-house
 well-always-have-summer
 what-i-know-for-sure
@@ -1980,6 +2029,7 @@ whatever
 when-breath-becomes-air
 when-calls-the-heart
 when-i-was-puerto-rican
+when-rabbit-howls
 when-the-body-says-no
 when-the-sleeper-awakes
 when-we-cease-to-understand-the-world

@@ -1,5 +1,5 @@
 {
- "turn": 42,
+ "turn": 1,
  "pages": {
   "latin american fiction": "done",
   "korean fiction": "done",
@@ -479,6 +479,18 @@
   "/works/OL14864823W",
   "/works/OL19860807W",
   "/works/OL1886737W",
-  "/works/OL1030351W"
+  "/works/OL1030351W",
+  "/works/OL15094485W",
+  "/works/OL3275955W",
+  "/works/OL10247444W",
+  "/works/OL477706W",
+  "/works/OL530273W",
+  "/works/OL9273749W",
+  "/works/OL2642710W",
+  "/works/OL167167W",
+  "/works/OL24783640W",
+  "/works/OL28520883W",
+  "/works/OL38074645W",
+  "/works/OL42543873W"
  ]
 }
