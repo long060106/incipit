@@ -39,6 +39,7 @@ a-happy-death
 a-heart-so-white
 a-history-of-the-modern-world
 a-history-of-western-philosophy
+a-knight-of-the-seven-kingdoms
 a-little-life
 a-little-princess
 a-long-walk-to-water
@@ -81,6 +82,7 @@ a-wizard-of-earthsea
 a-woman-in-berlin
 a-wrinkle-in-time
 abraham-lincoln-the-prairie-years
+absolute-power
 ada-or-ardor-a-family-chronicle
 adult-children-of-emotionally-immature-parents
 african-short-stories
@@ -181,6 +183,7 @@ baudolino
 beach-read
 beautiful-boy
 beautiful-disaster
+because-internet
 becoming
 before-december
 before-we-were-strangers
@@ -203,9 +206,11 @@ big-little-lies
 big-nate-in-the-zone
 billions-and-billions
 billy-summers
+binti
 biomimicry
 black-boy
 black-friday
+black-holes-and-baby-universes-and-other-essays
 black-house
 black-like-me
 black-notice
@@ -279,6 +284,7 @@ charlie-and-the-chocolate-factory
 charlottes-web
 chess-story
 chicka-chicka-boom-boom
+child-of-all-nations
 childhoods-end
 children-of-blood-and-bone
 children-of-dune
@@ -309,6 +315,7 @@ common-sense
 confessions
 confessions-minato
 confessions-of-a-mask
+confessions-of-an-economic-hit-man
 confessions-of-zeno
 confessions-rousseau
 consciousness-explained
@@ -320,6 +327,8 @@ count-zero
 cousin-bette
 cranford
 crazy-rich-asians
+creating-black-americans
+creative-confidence
 creativity-inc
 credence
 cress
@@ -333,6 +342,7 @@ crucial-conversations-tools-for-talking-when-stakes-are-high
 crush
 cry-the-beloved-country
 crying-in-h-mart
+cryptonomicon
 cujo
 cutting-for-stone
 cyclops
@@ -407,6 +417,8 @@ down-and-out-in-paris-and-london
 dragon-ball
 dragon-rider
 dragonflight
+dragonfly-in-amber
+dragons-of-autumn-twilight
 dragonsong
 dream-psychology
 dreams-from-my-father
@@ -523,6 +535,7 @@ frightfuls-mountain
 from-a-buick-8
 from-here-to-eternity
 from-the-earth-to-the-moon
+from-the-mixed-up-files-of-mrs-basil-e-frankweiler
 fruits-basket-vol-1
 fun-home
 fundamentals-of-ecology
@@ -530,6 +543,7 @@ galapagos
 games-people-play
 garden-of-shadows
 gardens-of-the-moon
+gateway
 gathering-blue
 gender-queer
 gender-trouble
@@ -593,6 +607,7 @@ hidden-figures
 hidden-pictures
 high-fidelity
 hillbilly-elegy
+hiroshima
 his-dark-materials
 his-last-bow
 history-of-rome
@@ -608,9 +623,11 @@ hop-on-pop
 hopeless
 hopscotch
 horton-hears-a-who
+hour-game
 house-of-leaves
 how-democracies-die
 how-europe-underdeveloped-africa
+how-music-works
 how-not-to-be-wrong
 how-the-grinch-stole-christmas
 how-the-mind-works
@@ -622,6 +639,7 @@ how-to-develop-self-confidence
 how-to-do-nothing
 how-to-fail-at-almost-everything-and-still-win-big
 how-to-lie-with-statistics
+how-to-live-365-days-a-year
 how-to-live-on-24-hours-a-day
 how-to-make-money-in-stocks
 how-to-read-a-book
@@ -641,6 +659,7 @@ hyperbole-and-a-half
 hyperfocus
 hyperion
 i-am-a-cat
+i-am-legend
 i-am-malala
 i-am-malala-how-one-girl-stood-up-for-education-and-changed-the-world
 i-am-not-going-to-get-up-today
@@ -694,6 +713,7 @@ inferno
 inferno-brown
 infinite-jest
 inheritance
+inkheart
 innocent-erendira-and-her-heartless-grandmother
 inside-out-back-again
 insomnia
@@ -750,9 +770,11 @@ king-lear
 king-leopolds-ghost
 king-of-scars
 king-solomons-mines
+kingdom-of-the-wicked
 kiss-the-girls
 kitchen-confidential
 klara-and-the-sun
+knife-of-dreams
 know-my-name
 kokoro
 labyrinths
@@ -792,6 +814,7 @@ little-big
 little-dorrit
 little-house-on-the-prairie
 little-men
+local-woman-missing
 lonesome-dove
 long-walk-to-freedom
 longitude
@@ -897,10 +920,12 @@ murder-on-the-orient-express
 murphy
 musicophilia
 mutual-aid
+my-brother-sam-is-dead
 my-dark-vanessa
 my-family-and-other-animals
 my-inventions
 my-lesbian-experience-with-loneliness
+my-life-next-door
 my-policeman
 my-sister-the-serial-killer
 my-sisters-keeper
@@ -934,6 +959,7 @@ nicomachean-ethics
 night
 night-at-the-crossroads
 night-flight
+night-of-the-living-dummy
 night-shift
 night-watch
 nimona
@@ -973,6 +999,7 @@ on-heroes-and-tombs
 on-liberty
 on-photography
 on-the-banks-of-plum-creek
+on-the-beach
 on-the-genealogy-of-morals
 on-the-road
 on-the-shortness-of-life
@@ -1025,6 +1052,7 @@ paradise-lost
 paradiso
 parzival
 passing
+pattern-recognition
 paula
 pax
 pebble-in-the-sky
@@ -1111,6 +1139,7 @@ reasons-to-stay-alive
 recursion
 red-dragon
 red-mars
+red-notice
 red-queen
 red-rabbit
 red-rising
@@ -1139,6 +1168,7 @@ ring
 ringworld
 rising-strong
 rising-tides
+rizal-without-the-overcoat
 roadside-picnic
 robots-and-empire
 rock-paper-scissors
@@ -1235,6 +1265,7 @@ stellarlune
 steve-jobs
 still-alice
 stillness-is-the-key
+stolen-focus
 stone-butch-blues
 stoner
 stories-of-your-life-and-others
@@ -1321,6 +1352,7 @@ the-beginning-of-infinity
 the-bell-jar
 the-bellini-bride
 the-best-we-could-do
+the-betrayal-of-east-pakistan
 the-better-angels-of-our-nature
 the-bfg
 the-big-four
@@ -1422,6 +1454,7 @@ the-diamond-age
 the-diary-of-a-ceo
 the-diary-of-anne-frank
 the-dictators-handbook
+the-dictionary-of-body-language
 the-discovery-of-heaven
 the-discovery-of-india
 the-dispossessed
@@ -1435,6 +1468,7 @@ the-drawing-of-the-three
 the-dream-of-the-red-chamber
 the-duke-and-i
 the-edge-of-the-sea
+the-edible-woman
 the-effective-executive
 the-elementary-particles
 the-elite
@@ -1448,6 +1482,7 @@ the-enemy
 the-epic-of-gilgamesh
 the-essays
 the-essential-rumi
+the-everlasting-man
 the-exorcist
 the-eye
 the-eye-of-the-world
@@ -1468,6 +1503,7 @@ the-fire-next-time
 the-fires-of-heaven
 the-firework-makers-daughter
 the-firm
+the-first-20-hours
 the-five-people-you-meet-in-heaven
 the-flanders-panel
 the-flowers-of-evil
@@ -1494,6 +1530,7 @@ the-giving-tree
 the-glass-bead-game
 the-glass-castle
 the-glass-menagerie
+the-goblin-emperor
 the-god-delusion
 the-gods-themselves
 the-golden-ass
@@ -1504,6 +1541,7 @@ the-grapes-of-wrath
 the-graveyard-book
 the-great-conversation
 the-great-god-pan
+the-great-transformation
 the-greatest-show-on-earth
 the-green-mile
 the-green-mile-the-two-dead-girls
@@ -1538,6 +1576,7 @@ the-history-of-the-decline-and-fall-of-the-roman-empire
 the-hitchhikers-guide-to-the-galaxy-the-original-radio-scripts
 the-hollow
 the-horse-and-his-boy
+the-host
 the-hostile-hospital
 the-hours
 the-house-in-the-cerulean-sea
@@ -1560,6 +1599,7 @@ the-innocent-man
 the-innovators
 the-innovators-dilemma
 the-institute
+the-intelligence-trap
 the-interpreters
 the-invention-of-hugo-cabret
 the-invisible-life-of-addie-larue
@@ -1603,6 +1643,7 @@ the-lion-and-the-jewel
 the-lion-the-witch-and-the-wardrobe
 the-little-mermaid
 the-long-dark-tea-time-of-the-soul
+the-long-goodbye
 the-long-haul
 the-long-ships
 the-long-walk
@@ -1719,7 +1760,9 @@ the-power-of-birthdays-stars-numbers
 the-power-of-habit
 the-power-of-now
 the-power-of-positive-thinking
+the-power-of-productivity
 the-power-of-your-subconscious-mind
+the-presentation-of-self-in-everyday-life
 the-price-of-salt
 the-prime-of-miss-jean-brodie
 the-princess-and-the-goblin
@@ -1727,6 +1770,7 @@ the-princess-bride
 the-princess-of-cleves
 the-priory-of-the-orange-tree
 the-prisoner-of-cell-25
+the-prize
 the-prom-queen
 the-protestant-ethic-and-the-spirit-of-capitalism
 the-psychiatrist
@@ -1852,6 +1896,7 @@ the-theory-of-everything
 the-things-they-carried
 the-things-we-leave-unfinished
 the-things-you-can-see-only-when-you-slow-down
+the-thirteen-problems
 the-throne-of-fire
 the-thursday-murder-club
 the-time-of-the-hero
@@ -1876,6 +1921,7 @@ the-tyrants-tomb
 the-ugly-truth
 the-ultimate-hitchhikers-guide-to-the-galaxy
 the-underground-railroad
+the-undoing-project
 the-uninhabitable-earth
 the-vagina-monologues
 the-valley-of-fear
@@ -1916,6 +1962,7 @@ the-witches
 the-witches-of-eastwick
 the-witching-hour
 the-woman-in-me
+the-wonderful-story-of-henry-sugar-and-six-more
 the-words
 the-world-as-i-see-it
 the-world-of-ice-fire
@@ -1968,6 +2015,7 @@ trading-in-the-zone
 train-to-pakistan
 treasure
 tripwire
+trust-me-im-lying
 tuck-everlasting
 tuesdays-with-morrie
 tunnel-in-the-sky
@@ -2000,6 +2048,7 @@ utilitarianism
 utopia-for-realists
 uzumaki
 v-for-vendetta
+vampire-breath
 vicious
 villette
 violet-bent-backwards-over-the-grass
@@ -2054,6 +2103,7 @@ wicked
 wildfire
 wind-sand-and-stars
 winter
+winters-heart
 wintersmith
 wishcraft
 wishtree
