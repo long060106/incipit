@@ -14,6 +14,7 @@
 4-50-from-paddington
 400-days
 61-hours
+a-briefer-history-of-time
 a-canticle-for-leibowitz
 a-caribbean-mystery
 a-certain-hunger
@@ -91,6 +92,7 @@ after-the-fact
 after-the-funeral
 against-interpretation
 against-nature
+agamemnon
 agnes-grey
 airframe
 alan-turing-the-enigma
@@ -146,6 +148,7 @@ are-prisons-obsolete
 arrow-of-god
 artemis
 artemis-fowl
+artemis-fowl-and-the-arctic-incident
 artemis-fowl-and-the-eternity-code
 artificial-intelligence-a-modern-approach
 arturos-island
@@ -215,6 +218,7 @@ black-house
 black-like-me
 black-notice
 blankets
+blaze
 bleak-house
 blindsight
 blink
@@ -444,9 +448,11 @@ eleanor-oliphant-is-completely-fine
 eleanor-park
 eleven-minutes
 elon-musk
+emotional-blackmail
 emotional-intelligence
 emotional-intelligence-2-0
 empire-of-pain
+empire-of-the-summer-moon
 empire-of-the-vampire
 enders-game
 enders-shadow
@@ -485,6 +491,7 @@ fables
 faceless-killers
 fairy-tales-and-stories
 family-sayings
+fangirl
 far-away-and-long-ago
 farewell-to-manzanar
 fast-food-nation
@@ -503,9 +510,11 @@ finders-keepers
 finding-me
 finite-and-infinite-games
 finnegans-wake
+fire-and-ice
 fire-blood
 firestarter
 first-term-at-malory-towers
+five-children-and-it
 five-feet-apart
 five-little-pigs
 five-survive
@@ -548,6 +557,7 @@ gathering-blue
 gender-queer
 gender-trouble
 genghis-khan-and-the-making-of-the-modern-world
+george-washingtons-socks
 georges-marvelous-medicine
 geralds-game
 getting-things-done
@@ -614,6 +624,7 @@ history-of-rome
 history-of-the-filipino-people
 history-of-the-peloponnesian-war
 hogfather
+hold-me-tight
 holding-up-the-universe
 homage-to-catalonia
 homo-deus-a-brief-history-of-tomorrow
@@ -669,6 +680,7 @@ i-have-no-mouth-and-i-must-scream
 i-have-to-tell-you-something
 i-know-why-the-caged-bird-sings
 i-robot
+i-survived-the-attacks-of-september-11-2001
 i-survived-the-sinking-of-the-titanic-1912
 i-too-had-a-love-story
 i-want-to-die-but-i-want-to-eat-tteokbokki
@@ -705,6 +717,7 @@ in-the-miso-soup
 in-the-skin-of-a-lion
 in-the-time-of-the-butterflies
 in-the-woods
+inca-gold
 incidents-in-the-life-of-a-slave-girl
 india-after-gandhi
 india-from-curzon-to-nehru-and-after
@@ -855,6 +868,7 @@ matilda
 mating-in-captivity
 maurice
 maus
+maximum-ride-the-manga-vol-1
 maximum-security
 maybe-someday
 maybe-you-should-talk-to-someone
@@ -892,6 +906,7 @@ misery
 miss-peregrines-home-for-peculiar-children
 mist
 mistakes-were-made-but-not-by-me
+mistborn
 mockingjay
 models-attract-women-through-honesty
 molecular-biology-of-the-cell
@@ -951,6 +966,7 @@ never-eat-alone
 never-finished
 never-go-back
 never-split-the-difference
+neverseen
 neverwhere
 new-moon
 nick-and-charlie
@@ -986,6 +1002,7 @@ object-oriented-programming-with-c
 oblomov
 ocean-sea
 odd-thomas
+odes
 of-human-bondage
 of-love-and-other-demons
 of-love-and-shadows
@@ -1023,6 +1040,7 @@ one-punch-man-vol-1
 one-shot
 one-true-loves
 open-veins-of-latin-america
+orbiting-jupiter
 organic-chemistry
 orientalism
 origin
@@ -1178,10 +1196,12 @@ room
 rosemarys-baby
 rosencrantz-and-guildenstern-are-dead
 roughing-it
+rubicon
 running-with-scissors
 sabriel
 sacred-games
 sadako-and-the-thousand-paper-cranes
+sahara
 sailor-moon-vol-1
 saint-manuel-bueno-martyr
 salems-lot
@@ -1201,6 +1221,7 @@ secrets-of-the-millionaire-mind
 security-analysis
 seeing-like-a-state
 selected-poems
+self-made-man
 seven-brief-lessons-on-physics
 severance
 shadow-and-bone
@@ -1212,13 +1233,16 @@ shoe-dog
 shogun
 shuggie-bain
 shutter-island
+siege-and-storm
 silent-vows
 simon-vs-the-homo-sapiens-agenda
 sister-outsider
 sisters
 six-of-crows
 skeleton-crew
+ski-weekend
 skinny-legs-and-all
+skulduggery-pleasant
 skyward
 slammed
 slaughterhouse-five
@@ -1251,6 +1275,7 @@ speaker-for-the-dead
 specials
 sphere
 split-second
+spqr
 spring-snow
 spy-school-of-doom
 stalking-jack-the-ripper
@@ -1276,6 +1301,7 @@ storytelling-with-data
 strange-pilgrims
 stranger-in-a-strange-land
 structure-and-interpretation-of-computer-programs
+stuart-little
 suicide-med
 suite-francaise
 sula
@@ -1284,6 +1310,7 @@ superforecasting
 superfreakonomics
 superintelligence
 surrounded-by-idiots
+swan-song
 symposium
 tales-from-moominvalley
 talk-like-ted
@@ -1314,6 +1341,7 @@ the-alchemist-jonson
 the-aleph
 the-aleph-and-other-stories
 the-alhambra
+the-alloy-of-law
 the-amber-spyglass
 the-amulet-of-samarkand
 the-anatomy-of-motive
@@ -1383,6 +1411,7 @@ the-boxcar-children
 the-boy-in-the-striped-pyjamas
 the-boy-the-mole-the-fox-and-the-horse
 the-boy-who-harnessed-the-wind
+the-boys-in-the-boat
 the-brightest-night
 the-bronze-bow
 the-buddha-and-his-dhamma
@@ -1413,6 +1442,7 @@ the-clash-of-civilizations-and-the-remaking-of-world-order
 the-client
 the-club-dumas
 the-code-book
+the-collector
 the-color-of-law
 the-color-of-water
 the-color-purple
@@ -1480,6 +1510,7 @@ the-end-of-eternity
 the-end-of-history-and-the-last-man
 the-enemy
 the-epic-of-gilgamesh
+the-epic-of-gilgamesh-anonymous
 the-essays
 the-essential-rumi
 the-everlasting-man
@@ -1491,6 +1522,7 @@ the-eyes-of-the-dragon
 the-faerie-queene
 the-fall
 the-family-upstairs
+the-farthest-shore
 the-fault-in-our-stars
 the-feast-of-the-goat
 the-federalist
@@ -1530,6 +1562,7 @@ the-giving-tree
 the-glass-bead-game
 the-glass-castle
 the-glass-menagerie
+the-goal
 the-goblin-emperor
 the-god-delusion
 the-gods-themselves
@@ -1541,6 +1574,7 @@ the-grapes-of-wrath
 the-graveyard-book
 the-great-conversation
 the-great-god-pan
+the-great-influenza
 the-great-transformation
 the-greatest-show-on-earth
 the-green-mile
@@ -1564,6 +1598,7 @@ the-hellbound-heart
 the-help
 the-hero-of-ages
 the-hero-with-a-thousand-faces
+the-hidden-kingdom
 the-hidden-life-of-trees
 the-hidden-oracle
 the-hiding-place
@@ -1595,11 +1630,13 @@ the-hunt-for-the-blue-beetle
 the-illustrated-man
 the-immortals-of-meluha
 the-inheritance-games
+the-inner-game-of-tennis
 the-innocent-man
 the-innovators
 the-innovators-dilemma
 the-institute
 the-intelligence-trap
+the-interesting-narrative-of-the-life-of-olaudah-equiano-or-gustavus-v
 the-interpreters
 the-invention-of-hugo-cabret
 the-invisible-life-of-addie-larue
@@ -1610,8 +1647,10 @@ the-japanese-lover
 the-jewel-of-seven-stars
 the-joy-luck-club
 the-kill-artist
+the-kingdom-of-fantasy
 the-kiss-quotient
 the-kitchen-gods-wife
+the-knife
 the-knife-of-never-letting-go
 the-kybalion
 the-ladies-paradise
@@ -1663,6 +1702,7 @@ the-lover
 the-lucifer-effect
 the-lusiads
 the-magic-faraway-tree
+the-magic-finger
 the-magic-mountain
 the-magic-of-reality
 the-magic-of-the-lost-temple
@@ -1690,6 +1730,7 @@ the-miracle-worker
 the-miraculous-journey-of-edward-tulane
 the-mirror-crackd-from-side-to-side
 the-mist
+the-mists-of-avalon
 the-monk-who-sold-his-ferrari
 the-moon-is-a-harsh-mistress
 the-moon-is-down
@@ -1731,6 +1772,7 @@ the-outsiders
 the-overstory
 the-paket
 the-palace-of-illusions
+the-paradox-of-choice
 the-passage
 the-passion
 the-path-of-daggers
@@ -1870,6 +1912,7 @@ the-story-of-my-life
 the-story-of-philosophy
 the-story-of-the-amulet
 the-story-of-the-lost-child
+the-stranger-beside-me
 the-street-lawyer
 the-street-of-crocodiles
 the-subtle-knife
@@ -1890,6 +1933,7 @@ the-tao-of-physics
 the-tao-of-pooh
 the-tearmaker
 the-tempest
+the-terror
 the-testament
 the-testaments
 the-theory-of-everything
@@ -1913,6 +1957,7 @@ the-tragic-sense-of-life
 the-travels-of-marco-polo
 the-tree-of-knowledge
 the-troop
+the-truce
 the-truth-about-the-harry-quebert-affair
 the-tunnel
 the-twelve-chairs
@@ -1925,6 +1970,7 @@ the-undoing-project
 the-uninhabitable-earth
 the-vagina-monologues
 the-valley-of-fear
+the-vampire-diaries
 the-vampire-lestat
 the-vampyre
 the-vanishing-half
@@ -1953,9 +1999,11 @@ the-white-lioness
 the-white-mountains
 the-wicked-king
 the-wild-robot
+the-wild-robot-escapes
 the-will-to-change
 the-wind-up-bird-chronicle
 the-windup-girl
+the-winner-effect
 the-winter-of-our-discontent
 the-wise-mans-fear
 the-witches
@@ -1998,6 +2046,7 @@ three-sisters
 throne-of-glass
 through-the-looking-glass
 thunderhead
+time-of-contempt
 tipping-the-velvet
 to-all-the-boys-ive-loved-before
 to-selena-with-love
@@ -2053,6 +2102,7 @@ vicious
 villette
 violet-bent-backwards-over-the-grass
 violets-are-blue
+vita-nuova
 vixen-03
 voices-from-chernobyl
 waiting-for-godot
