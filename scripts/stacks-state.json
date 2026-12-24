@@ -1,5 +1,5 @@
 {
- "turn": 42,
+ "turn": 40,
  "pages": {
   "latin american fiction": "done",
   "korean fiction": "done",
@@ -37,12 +37,12 @@
   "philosophy": "done",
   "psychology": 5,
   "american literature": 3,
-  "nonfiction": 4,
+  "nonfiction": 5,
   "romance": 4,
   "german literature": "done",
   "literary fiction": "done",
   "satire": "done",
-  "politics": 4,
+  "politics": "done",
   "italian fiction": "done",
   "french fiction": "done",
   "spanish fiction": "done",
@@ -53,7 +53,7 @@
   "crime fiction": "done",
   "economics": "done",
   "nature": "done",
-  "thriller": 3,
+  "thriller": 4,
   "memoir": "done",
   "horror": 3
  },
@@ -530,6 +530,26 @@
   "/works/OL17576378W",
   "/works/OL6656468W",
   "/works/OL16585191W",
-  "/works/OL17410022W"
+  "/works/OL17410022W",
+  "/works/OL72359W",
+  "/works/OL14957436W",
+  "/works/OL20652083W",
+  "/works/OL14982396W",
+  "/works/OL4782340W",
+  "/works/OL34780775W",
+  "/works/OL34949505W",
+  "/works/OL25326547W",
+  "/works/OL2024373W",
+  "/works/OL5847456W",
+  "/works/OL1935799W",
+  "/works/OL79329W",
+  "/works/OL28852929W",
+  "/works/OL2959315W",
+  "/works/OL43472917W",
+  "/works/OL5855300W",
+  "/works/OL17862728W",
+  "/works/OL11661689W",
+  "/works/OL8119615W",
+  "/works/OL1087724W"
  ]
 }

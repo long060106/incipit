@@ -5,6 +5,7 @@
 101-essays-that-will-change-the-way-you-think
 11-22-63
 1491-new-revelations-of-the-americas-before-columbus
+1776
 1q84
 2001-a-space-odyssey
 21-lessons-for-the-21st-century
@@ -55,11 +56,13 @@ a-mind-that-found-itself
 a-monster-calls
 a-murder-is-announced
 a-new-earth
+a-painted-house
 a-pale-view-of-hills
 a-passage-to-india
 a-pattern-language
 a-peoples-history-of-the-united-states
 a-poetry-handbook
+a-primer-of-freudian-psychology
 a-princess-of-mars
 a-promised-land
 a-raisin-in-the-sun
@@ -99,6 +102,7 @@ airframe
 alan-turing-the-enigma
 alexander-hamilton
 alias-grace
+alive-the-story-of-the-andes-survivors
 all-about-love
 all-boys-arent-blue
 all-fires-the-fire
@@ -120,6 +124,7 @@ amusing-ourselves-to-death
 an-abundance-of-katherines
 an-american-tragedy
 an-autobiography-the-story-of-my-experiments-with-truth
+an-essay-concerning-human-understanding
 an-indigenous-peoples-history-of-the-united-states
 an-inspector-calls
 an-offer-from-a-gentleman
@@ -159,6 +164,7 @@ artificial-intelligence-a-modern-approach
 arturos-island
 as-a-man-thinketh
 as-good-as-dead
+as-i-lay-dying
 as-long-as-the-lemon-trees-grow
 as-you-like-it
 assassins-apprentice
@@ -265,6 +271,7 @@ calculus
 calibans-war
 caligula
 call-me-by-your-name
+can-love-happen-twice
 can-you-keep-a-secret
 cant-hurt-me
 capital
@@ -357,6 +364,7 @@ cry-the-beloved-country
 crying-in-h-mart
 cryptonomicon
 cujo
+curtain
 cutting-for-stone
 cyclops
 daddy-long-legs
@@ -366,6 +374,7 @@ dandelion-wine
 danse-macabre
 dare-to-lead
 daring-greatly
+dark-justice
 dark-matter
 dark-places
 darkest-fear
@@ -379,6 +388,7 @@ dawn-to-the-west
 dead-until-dark
 deal-breaker
 dear-ijeawele-or-a-feminist-manifesto-in-fifteen-suggestions
+death-in-the-andes
 death-in-the-clouds
 death-in-venice
 death-of-a-salesman
@@ -406,6 +416,7 @@ die-trying
 different-seasons
 digital-fortress
 digital-minimalism
+dinotopia
 dirk-gentlys-holistic-detective-agency
 dirty-snow
 discipline-and-punish
@@ -441,10 +452,12 @@ drive-the-surprising-truth-about-what-motivates-us
 duma-key
 dune-messiah
 dungeon-crawler-carl
+eagle-strike
 earth-air-fire-water
 east-of-eden
 eat-that-frog
 eaters-of-the-dead
+eating-animals
 echo-burning
 economic-development
 egalias-daughters
@@ -501,6 +514,7 @@ eye-of-the-needle
 fables
 faceless-killers
 fairy-tales-and-stories
+family-of-liars
 family-sayings
 fangirl
 far-away-and-long-ago
@@ -559,6 +573,7 @@ from-the-mixed-up-files-of-mrs-basil-e-frankweiler
 fruits-basket-vol-1
 fun-home
 fundamentals-of-ecology
+funny-story
 galapagos
 games-people-play
 garden-of-shadows
@@ -577,6 +592,7 @@ ghost-in-the-wires
 gideon-the-ninth
 gifted-hands-the-ben-carson-story
 giovannis-room
+girl-woman-other
 glass-sword
 glucose-revolution
 go-tell-it-on-the-mountain
@@ -599,8 +615,10 @@ grendel
 grit
 guards-guards
 guts
+gyo
 hackers-heroes-of-the-computer-revolution
 half-of-a-yellow-sun
+halloween-party
 hamnet
 hannibal
 hard-boiled-wonderland-and-the-end-of-the-world
@@ -626,6 +644,7 @@ herland
 hex
 hidden-figures
 hidden-pictures
+hidden-riches
 high-fidelity
 hillbilly-elegy
 hiroshima
@@ -695,6 +714,7 @@ i-robot
 i-survived-hurricane-katrina-2005
 i-survived-the-attacks-of-september-11-2001
 i-survived-the-sinking-of-the-titanic-1912
+i-tituba-black-witch-of-salem
 i-too-had-a-love-story
 i-want-to-die-but-i-want-to-eat-tteokbokki
 i-who-have-never-known-men
@@ -813,8 +833,10 @@ laughable-loves
 laughter-in-the-dark
 leaf-storm
 leaves-of-grass
+legacy-of-ashes
 legend
 legendary
+legendborn
 leonardo-da-vinci
 les-enfants-terribles
 less
@@ -952,6 +974,7 @@ much-ado-about-nothing
 muhammad-a-biography-of-the-prophet
 murder-in-mesopotamia
 murder-in-three-acts
+murder-is-easy
 murder-on-the-links
 murder-on-the-orient-express
 murphy
@@ -1140,6 +1163,7 @@ poor-charlies-almanack
 poor-economics
 poor-folk
 poor-things
+possession
 post-office
 postmortem
 practising-the-power-of-now
@@ -1210,6 +1234,7 @@ rework
 rich-dad-poor-dad-for-teens
 rich-dads-cashflow-quadrant
 rich-dads-increase-your-financial-iq
+rich-dads-retire-young-retire-rich
 richard-iii
 ring
 ringworld
@@ -1217,6 +1242,7 @@ rising-strong
 rising-tides
 rizal-without-the-overcoat
 roadside-picnic
+roadwork
 robots-and-empire
 rock-paper-scissors
 rogue-protocol
@@ -1244,8 +1270,10 @@ say-cheese-and-die
 say-nothing
 scary-stories-to-tell-in-the-dark
 scattered
+scorpia
 scythe
 sea-of-tranquility
+second-class-citizen
 second-foundation
 secrets-of-the-millionaire-mind
 security-analysis
@@ -1367,6 +1395,7 @@ the-48-laws-of-power
 the-5-am-club
 the-50th-law
 the-5th-wave
+the-7-habits-of-highly-effective-people
 the-a-b-c-murders
 the-adolescent
 the-adventures-of-captain-underpants
@@ -1388,6 +1417,7 @@ the-anthropocene-reviewed
 the-antichrist
 the-anxious-generation
 the-art-of-deception
+the-art-of-learning
 the-art-of-loving
 the-art-of-money-getting
 the-art-of-seduction
@@ -1411,6 +1441,7 @@ the-battle-of-the-labyrinth
 the-bazaar-of-bad-dreams
 the-beak-of-the-finch
 the-bear-and-the-dragon
+the-bear-and-the-nightingale
 the-beautiful-and-damned
 the-beauty-myth
 the-beginning-of-infinity
@@ -1443,6 +1474,7 @@ the-book-of-five-rings
 the-book-of-good-love
 the-book-of-laughter-and-forgetting
 the-book-of-three
+the-book-you-wish-your-parents-had-read
 the-botany-of-desire
 the-boxcar-children
 the-boy-in-the-striped-pyjamas
@@ -1515,6 +1547,7 @@ the-deal
 the-death-and-life-of-great-american-cities
 the-death-cure
 the-death-of-ivan-ilyich
+the-defense
 the-demigod-files
 the-design-of-everyday-things
 the-devil-and-miss-prym
@@ -1550,6 +1583,7 @@ the-enchantress-returns
 the-end-of-eternity
 the-end-of-history-and-the-last-man
 the-enemy
+the-english-patient
 the-epic-of-gilgamesh
 the-epic-of-gilgamesh-anonymous
 the-essays
@@ -1618,6 +1652,7 @@ the-great-conversation
 the-great-god-pan
 the-great-influenza
 the-great-transformation
+the-greatest-salesman-in-the-world
 the-greatest-show-on-earth
 the-green-mile
 the-green-mile-the-two-dead-girls
@@ -1630,9 +1665,11 @@ the-gunslinger
 the-halloween-tree
 the-hammer-of-thor
 the-happiest-man-on-earth
+the-happiness-advantage
 the-happy-prince-and-other-tales
 the-hard-way
 the-hating-game
+the-haunted-bookshop
 the-haunted-mask
 the-haunting-of-hill-house
 the-hawthorne-legacy
@@ -1716,6 +1753,7 @@ the-lathe-of-heaven
 the-laws-of-human-nature
 the-left-hand-of-darkness
 the-lessons-of-history
+the-library-at-mount-char
 the-lies-of-locke-lamora
 the-life-changing-magic-of-tidying-up
 the-light-fantastic
@@ -1866,6 +1904,7 @@ the-purpose-driven-life
 the-queen-of-nothing
 the-queen-of-the-south
 the-queens-gambit
+the-quest-for-christa-t
 the-quiet-american
 the-radetzky-march
 the-railway-children
@@ -1875,6 +1914,7 @@ the-rape-of-the-lock
 the-raven
 the-raven-boys
 the-raven-king
+the-razors-edge
 the-reader
 the-rebel
 the-recognitions
@@ -1895,6 +1935,7 @@ the-robots-of-dawn
 the-rogues-trial
 the-rose-that-grew-from-concrete
 the-rosie-project
+the-ruby-in-the-smoke
 the-ruins-of-gorlan
 the-runaway-jury
 the-running-man
@@ -1948,6 +1989,7 @@ the-spirit-catches-you-and-you-fall-down
 the-spy-and-the-traitor
 the-spy-who-came-in-from-the-cold
 the-stand
+the-starless-sea
 the-stars-like-dust
 the-stepford-wives
 the-stonekeeper
@@ -2017,6 +2059,7 @@ the-undoing-project
 the-uninhabitable-earth
 the-vagina-monologues
 the-valley-of-fear
+the-vampire-armand
 the-vampire-diaries
 the-vampire-lestat
 the-vampyre
@@ -2042,6 +2085,7 @@ the-wealth-of-networks
 the-well-of-ascension
 the-white-book
 the-white-castle
+the-white-dragon
 the-white-lioness
 the-white-mountains
 the-wicked-king
@@ -2082,6 +2126,7 @@ things-we-never-got-over
 think
 think-again
 think-and-grow-rich-a-black-choice
+think-like-a-freak
 thinking-in-bets
 thinking-in-systems
 thinner
@@ -2129,11 +2174,13 @@ ugly-love
 ultralearning
 unbroken
 uncle-vanya
+under-the-banner-of-heaven
 under-the-dome
 understanding-comics
 understanding-movies
 understanding-power
 understanding-public-policy
+understanding-the-human-being
 unfuck-your-brain
 unite-me
 unmasking-autism
@@ -2159,6 +2206,7 @@ waiting-for-godot
 war-horse
 watchers
 watchmen
+water-for-elephants
 watership-down
 ways-of-seeing
 we-have-always-lived-in-the-castle
@@ -2166,6 +2214,7 @@ we-need-to-talk-about-kevin
 we-should-all-be-feminists
 we-wish-to-inform-you-that-tomorrow-we-will-be-killed-with-our-familie
 weapons-of-math-destruction
+weekend
 weep-not-child
 welcome-to-dead-house
 well-always-have-summer
@@ -2183,6 +2232,7 @@ when-the-body-says-no
 when-the-sleeper-awakes
 when-we-cease-to-understand-the-world
 when-we-were-very-young
+where-are-the-children
 where-the-red-fern-grows
 where-the-sidewalk-ends
 white-fragility
