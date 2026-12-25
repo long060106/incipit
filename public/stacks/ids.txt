@@ -174,6 +174,7 @@ astrophysics-for-people-in-a-hurry
 at-bertrams-hotel
 at-home
 at-the-mountains-of-madness
+atlas-of-the-heart
 atomic-habits
 atonement
 attached
@@ -187,12 +188,14 @@ back-to-eden
 bad-blood
 bad-feminist
 bad-luck-and-trouble
+bad-science
 bag-of-bones
 bambi
 band-of-brothers
 bartleby-the-scrivener
 basic-economics
 batman-year-one
+battle-royale
 baudolino
 beach-read
 beautiful-boy
@@ -236,12 +239,15 @@ blindsight
 blink
 blood-and-gold
 blood-of-elves
+bloodline
 blue-ocean-strategy
 bone
 bonjour-tristesse
 book-lovers
+book-of-hours
 borderlands-la-frontera
 born-to-run
+bossypants
 bouvard-and-pecuchet
 boy
 boyfriend-material
@@ -283,6 +289,7 @@ captain-underpants-and-the-attack-of-the-talking-toilets
 captains-courageous
 captains-of-the-sands
 caraval
+cards-on-the-table
 carrie
 carry-on
 carry-on-mr-bowditch
@@ -330,6 +337,7 @@ code-the-hidden-language-of-computer-hardware-and-software
 collapse
 colloquies
 colorless-tsukuru-tazaki-and-his-years-of-pilgrimage
+come-closer
 comet-in-moominland
 common-sense
 confessions
@@ -381,6 +389,7 @@ darkest-fear
 darkly-dreaming-dexter
 darkness-at-noon
 darkstalker
+daughter-of-the-pirate-king
 david-and-goliath
 dawn
 dawn-butler
@@ -398,6 +407,7 @@ debt-the-first-5-000-years
 deception
 deep-rivers
 deep-work
+deja-dead
 delilah-green-doesnt-care
 delirium
 demian
@@ -410,6 +420,7 @@ design-with-nature
 despair
 desperation
 destroy-me
+devils-cub
 diary-of-a-country-priest
 diary-of-a-wimpy-kid
 die-trying
@@ -471,6 +482,7 @@ eleanor-oliphant-is-completely-fine
 eleanor-park
 electra
 eleven-minutes
+ella-minnow-pea
 elon-musk
 emotional-blackmail
 emotional-intelligence
@@ -507,6 +519,7 @@ executive-orders
 exemplary-novels
 exile-and-the-kingdom
 exit-west
+exodus
 experience-and-education
 extreme-ownership
 extremely-loud-and-incredibly-close
@@ -533,11 +546,13 @@ fever-1793
 fight-club
 finders-keepers
 finding-me
+fingerprints-of-the-gods
 finite-and-infinite-games
 finnegans-wake
 fire-and-ice
 fire-blood
 firestarter
+first-date
 first-term-at-malory-towers
 five-children-and-it
 five-feet-apart
@@ -551,6 +566,7 @@ fooled-by-randomness
 for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf
 for-whom-the-bell-tolls
 forever
+forever-odd
 forward-the-foundation
 foucaults-pendulum
 foundation
@@ -589,6 +605,7 @@ geralds-game
 getting-things-done
 getting-to-yes
 ghost-in-the-wires
+ghost-story
 gideon-the-ninth
 gifted-hands-the-ben-carson-story
 giovannis-room
@@ -624,6 +641,7 @@ hannibal
 hard-boiled-wonderland-and-the-end-of-the-world
 hard-times
 hard-to-be-a-god
+harold-and-the-purple-crayon
 harry-potter-and-the-chamber-of-secrets
 harry-potter-and-the-deathly-hallows
 harry-potter-and-the-goblet-of-fire
@@ -713,6 +731,7 @@ i-know-why-the-caged-bird-sings
 i-robot
 i-survived-hurricane-katrina-2005
 i-survived-the-attacks-of-september-11-2001
+i-survived-the-shark-attacks-of-1916
 i-survived-the-sinking-of-the-titanic-1912
 i-tituba-black-witch-of-salem
 i-too-had-a-love-story
@@ -885,6 +904,7 @@ love-in-the-time-of-cholera
 love-is-a-dog-from-hell
 love-on-the-brain
 love-theoretically
+lucifers-hammer
 lysistrata
 macbeth
 madame-curie
@@ -902,6 +922,7 @@ manufacturing-consent
 march-book-one
 market-wizards
 martin-eden
+mary-stuart
 maskerade
 master-and-commander
 mastery
@@ -983,6 +1004,7 @@ mutual-aid
 my-brother-sam-is-dead
 my-dark-vanessa
 my-family-and-other-animals
+my-friend-dahmer
 my-inventions
 my-lesbian-experience-with-loneliness
 my-life-next-door
@@ -994,6 +1016,7 @@ my-year-of-rest-and-relaxation
 mythologies
 nada
 naked-forex
+naked-in-death
 naked-lunch
 nana
 narcissus-and-goldmund
@@ -1015,6 +1038,7 @@ never-split-the-difference
 neverseen
 neverwhere
 new-moon
+new-spring
 nick-and-charlie
 nickel-and-dimed
 nicomachean-ethics
@@ -1027,6 +1051,7 @@ night-watch
 nightfall
 nimona
 nine-princes-in-amber
+nine-stories
 nineteen-minutes
 ninth-house
 no-country-for-old-men
@@ -1121,6 +1146,7 @@ parzival
 passing
 pattern-recognition
 paula
+pawn-of-prophecy
 pax
 pebble-in-the-sky
 pedagogy-of-the-oppressed
@@ -1220,10 +1246,12 @@ red-white-royal-blue
 redeeming-love
 redshirts
 redwall
+relentless
 remember-me
 reminders-of-him
 rendezvous-with-rama
 renegades
+replay
 requiem-for-a-spanish-peasant
 restore-me
 resurrection
@@ -1279,6 +1307,7 @@ secrets-of-the-millionaire-mind
 security-analysis
 seeing-like-a-state
 selected-poems
+self-efficacy-the-exercise-of-control
 self-made-man
 seven-brief-lessons-on-physics
 severance
@@ -1300,12 +1329,14 @@ six-of-crows
 skeleton-crew
 skeleton-key
 ski-weekend
+skin-in-the-game
 skinny-legs-and-all
 skulduggery-pleasant
 skyward
 slammed
 slaughterhouse-five
 sleeping-murder
+slumber-party
 small-country
 small-gods
 small-is-beautiful
@@ -1525,6 +1556,7 @@ the-conformist
 the-conquest-of-bread
 the-cossacks
 the-courage-to-be-disliked
+the-creature-from-jekyll-island
 the-cruel-prince
 the-crush
 the-crying-of-lot-49
@@ -1537,6 +1569,7 @@ the-da-vinci-code
 the-daily-laws
 the-dark-half
 the-dark-prophecy
+the-dark-secret
 the-dawn-of-everything
 the-day-of-the-jackal
 the-day-of-the-triffids
@@ -1717,6 +1750,7 @@ the-institute
 the-intelligence-trap
 the-interesting-narrative-of-the-life-of-olaudah-equiano-or-gustavus-v
 the-interpreters
+the-invasion
 the-invention-of-hugo-cabret
 the-invisible-life-of-addie-larue
 the-iron-heel
@@ -1731,6 +1765,7 @@ the-kiss-quotient
 the-kitchen-gods-wife
 the-knife
 the-knife-of-never-letting-go
+the-kreutzer-sonata
 the-kybalion
 the-ladies-paradise
 the-lady-of-the-camellias
@@ -1739,6 +1774,7 @@ the-language-instinct
 the-last-battle
 the-last-days-of-hitler
 the-last-days-of-socrates
+the-last-ever-after
 the-last-kingdom
 the-last-lecture
 the-last-man
@@ -1803,12 +1839,14 @@ the-master-key-system
 the-maze-runner
 the-mephisto-club
 the-merchant-of-venice
+the-midnight-club
 the-midnight-library
 the-millionaire-master-plan
 the-miracle-morning
 the-miracle-worker
 the-miraculous-journey-of-edward-tulane
 the-mirror-crackd-from-side-to-side
+the-misanthrope
 the-mist
 the-mists-of-avalon
 the-monk-who-sold-his-ferrari
@@ -1831,6 +1869,7 @@ the-name-it-and-claim-it-game
 the-name-of-the-wind
 the-napoleon-of-notting-hill
 the-narrative-of-arthur-gordon-pym
+the-naturals
 the-neverending-story
 the-new-girl
 the-new-jim-crow
@@ -1842,6 +1881,7 @@ the-now-habit
 the-number-devil
 the-obstacle-is-the-way
 the-ocean-at-the-end-of-the-lane
+the-oedipus-plays-of-sophocles
 the-old-curiosity-shop
 the-omnivores-dilemma
 the-once-and-future-king
@@ -1865,6 +1905,7 @@ the-peripheral
 the-perks-of-being-a-wallflower
 the-phantom-tollbooth
 the-phoenix-project
+the-pianist
 the-pig-that-wants-to-be-eaten
 the-pilgrims-progress
 the-pillars-of-the-earth
@@ -1983,9 +2024,11 @@ the-society-of-the-spectacle
 the-son-of-neptune
 the-song-of-achilles
 the-song-of-the-cid
+the-soul-of-a-new-machine
 the-sound-and-the-fury
 the-spanish-love-deception
 the-spirit-catches-you-and-you-fall-down
+the-spooks-apprentice
 the-spy-and-the-traitor
 the-spy-who-came-in-from-the-cold
 the-stand
@@ -2030,6 +2073,7 @@ the-things-they-carried
 the-things-we-leave-unfinished
 the-things-you-can-see-only-when-you-slow-down
 the-thirteen-problems
+the-thorn-birds
 the-throne-of-fire
 the-thursday-murder-club
 the-time-of-the-hero
@@ -2142,14 +2186,17 @@ thunderhead
 time-of-contempt
 tipping-the-velvet
 to-all-the-boys-ive-loved-before
+to-kill-a-kingdom
 to-selena-with-love
 to-sir-phillip-with-love
+to-sleep-in-a-sea-of-stars
 to-the-lighthouse
 tokyo-ghoul-vol-1
 tomie
 too-big-to-fail
 tools-of-titans
 tortilla-flat
+total-recall
 towards-zero
 tower-of-dawn
 tractatus-logico-philosophicus
@@ -2176,6 +2223,7 @@ unbroken
 uncle-vanya
 under-the-banner-of-heaven
 under-the-dome
+under-the-whispering-door
 understanding-comics
 understanding-movies
 understanding-power
@@ -2189,6 +2237,7 @@ untamed
 unwind
 up-from-slavery
 uprooted
+use-of-weapons
 utilitarianism
 utopia-for-realists
 uzumaki
@@ -2203,6 +2252,7 @@ vixen-03
 voice-in-the-wind
 voices-from-chernobyl
 waiting-for-godot
+walk-two-moons
 war-horse
 watchers
 watchmen
