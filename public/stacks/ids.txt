@@ -69,6 +69,7 @@ a-raisin-in-the-sun
 a-room-of-ones-own
 a-sand-county-almanac
 a-scanner-darkly
+a-short-stay-in-hell
 a-storm-of-swords
 a-study-in-scarlet
 a-suitable-boy
@@ -94,6 +95,7 @@ african-short-stories
 after-babel
 after-the-fact
 after-the-funeral
+after-you
 against-interpretation
 against-nature
 agamemnon
@@ -110,6 +112,7 @@ all-men-are-mortal
 all-systems-red
 all-the-bright-places
 all-the-light-we-cannot-see
+all-the-pretty-horses
 alls-well-that-ends-well
 almond
 along-came-a-spider
@@ -124,11 +127,13 @@ amusing-ourselves-to-death
 an-abundance-of-katherines
 an-american-tragedy
 an-autobiography-the-story-of-my-experiments-with-truth
+an-ember-in-the-ashes
 an-essay-concerning-human-understanding
 an-indigenous-peoples-history-of-the-united-states
 an-inspector-calls
 an-offer-from-a-gentleman
 anabasis
+anansi-boys
 anathem
 ancillary-justice
 and-quiet-flows-the-don
@@ -184,6 +189,7 @@ aura
 autobiography-of-a-yogi
 babbitt
 babel
+babylons-ashes
 back-to-eden
 bad-blood
 bad-feminist
@@ -198,11 +204,13 @@ batman-year-one
 battle-royale
 baudolino
 beach-read
+bear
 beautiful-boy
 beautiful-disaster
 because-internet
 becoming
 before-december
+before-i-let-go
 before-they-are-hanged
 before-we-were-strangers
 behave
@@ -216,6 +224,7 @@ believe-it-to-achieve-it
 ben-hur-a-tale-of-the-christ
 benjamin-franklin-an-american-life
 better-than-the-movies
+between-shades-of-gray
 between-the-world-and-me
 beware-of-pity
 beyond-the-story-10-year-record-of-bts
@@ -315,6 +324,7 @@ child-of-all-nations
 childhoods-end
 children-of-blood-and-bone
 children-of-dune
+children-of-the-mind
 children-of-time
 chinese-cinderella
 christiane-f-wir-kinder-vom-bahnhof-zoo
@@ -337,6 +347,7 @@ code-the-hidden-language-of-computer-hardware-and-software
 collapse
 colloquies
 colorless-tsukuru-tazaki-and-his-years-of-pilgrimage
+columbine
 come-closer
 comet-in-moominland
 common-sense
@@ -435,6 +446,7 @@ disclosure
 disgrace
 divergent
 do-androids-dream-of-electric-sheep
+do-not-disturb
 doctor-faustus
 doctor-faustus-marlowe
 doctor-sleep
@@ -524,6 +536,7 @@ experience-and-education
 extreme-ownership
 extremely-loud-and-incredibly-close
 eye-of-the-needle
+fablehaven
 fables
 faceless-killers
 fairy-tales-and-stories
@@ -580,6 +593,7 @@ freedom-at-midnight
 freedom-from-the-known
 freedom-in-exile
 freedom-is-a-constant-struggle
+fried-green-tomatoes-at-the-whistle-stop-cafe
 friends-lovers-and-the-big-terrible-thing
 frightfuls-mountain
 from-a-buick-8
@@ -652,6 +666,7 @@ heart-of-a-dog
 hearts-in-atlantis
 heated-rivalry
 heir-of-fire
+hell-house
 hells-angels-a-strange-and-terrible-saga
 henry-iv-part-1
 henry-v
@@ -800,6 +815,7 @@ invisible-man
 invisible-planets
 invisible-women
 invitation-to-the-game
+iron-gold
 ishmael
 island-of-the-blue-dolphins
 it
@@ -827,6 +843,7 @@ junie-b-jones-and-a-little-monkey-business
 just-after-sunset
 just-kids
 justice
+kaffir-boy
 kafka-on-the-shore
 kane-and-abel
 keeper-of-the-lost-cities
@@ -856,6 +873,7 @@ legacy-of-ashes
 legend
 legendary
 legendborn
+legends-lattes
 leonardo-da-vinci
 les-enfants-terribles
 less
@@ -955,11 +973,13 @@ mexican-gothic
 michael-strogoff
 middlesex
 midnight
+midnight-bayou
 midnight-in-chernobyl
 midnight-in-the-garden-of-good-and-evil
 midnight-sun
 midnights-children
 milk-and-honey
+mind-reader
 mindhunter
 mindset-the-new-psychology-of-success
 minecraft-the-island
@@ -1066,6 +1086,7 @@ northern-lights
 not-a-penny-more-not-a-penny-less
 not-without-my-daughter
 notes-from-a-small-island
+nothing-holds-back-the-night
 noughts-crosses
 nudge
 number-the-stars
@@ -1111,6 +1132,7 @@ one-of-us-is-lying
 one-of-us-is-next
 one-piece-vol-1-romance-dawn
 one-punch-man-vol-1
+one-second-after
 one-shot
 one-true-loves
 open-veins-of-latin-america
@@ -1196,6 +1218,7 @@ practising-the-power-of-now
 predictably-irrational
 prelude-to-foundation
 preludes-nocturnes
+presumed-innocent
 pretties
 pretty-girls
 pretty-little-liars
@@ -1246,6 +1269,7 @@ red-white-royal-blue
 redeeming-love
 redshirts
 redwall
+reinventing-your-life
 relentless
 remember-me
 reminders-of-him
@@ -1271,6 +1295,7 @@ rising-tides
 rizal-without-the-overcoat
 roadside-picnic
 roadwork
+robot-dreams
 robots-and-empire
 rock-paper-scissors
 rogue-protocol
@@ -1341,6 +1366,7 @@ small-country
 small-gods
 small-is-beautiful
 small-island
+small-sacrifices
 smile
 smillas-sense-of-snow
 snow
@@ -1369,6 +1395,7 @@ split-second
 spqr
 spring-snow
 spy-school-of-doom
+stalingrad
 stalking-jack-the-ripper
 stamped-from-the-beginning
 star-wars-ahsoka
@@ -1441,6 +1468,7 @@ the-amazing-maurice-and-his-educated-rodents
 the-amber-spyglass
 the-amulet-of-samarkand
 the-anatomy-of-motive
+the-andromeda-strain
 the-angel-experiment
 the-angels-game
 the-antecedents-of-self-esteem
@@ -1570,6 +1598,7 @@ the-daily-laws
 the-dark-half
 the-dark-prophecy
 the-dark-secret
+the-darkest-hour
 the-dawn-of-everything
 the-day-of-the-jackal
 the-day-of-the-triffids
@@ -1604,6 +1633,7 @@ the-dragons-of-eden
 the-drawing-of-the-three
 the-dream-of-the-red-chamber
 the-duke-and-i
+the-dutch-house
 the-edge-of-the-sea
 the-edible-woman
 the-effective-executive
@@ -1627,8 +1657,10 @@ the-eye
 the-eye-of-the-world
 the-eyes-of-darkness
 the-eyes-of-the-dragon
+the-fabric-of-the-cosmos
 the-faerie-queene
 the-fall
+the-false-prince
 the-family-upstairs
 the-farthest-shore
 the-fault-in-our-stars
@@ -1644,6 +1676,7 @@ the-fires-of-heaven
 the-firework-makers-daughter
 the-firm
 the-first-20-hours
+the-first-scream
 the-five-people-you-meet-in-heaven
 the-flanders-panel
 the-flowers-of-evil
@@ -1659,6 +1692,7 @@ the-gay-science
 the-ghost-bride
 the-gift-of-fear
 the-girl-in-room-105
+the-girl-next-door
 the-girl-on-the-train
 the-girl-who-drank-the-moon
 the-girl-who-kicked-the-hornets-nest
@@ -1855,6 +1889,7 @@ the-moon-is-down
 the-moors-last-sigh
 the-mote-in-gods-eye
 the-mountain-is-you
+the-moving-finger
 the-muqaddimah
 the-murder-at-the-vicarage
 the-murders-in-the-rue-morgue
@@ -1869,6 +1904,7 @@ the-name-it-and-claim-it-game
 the-name-of-the-wind
 the-napoleon-of-notting-hill
 the-narrative-of-arthur-gordon-pym
+the-narrow-road-to-the-deep-north
 the-naturals
 the-neverending-story
 the-new-girl
@@ -1889,6 +1925,7 @@ the-ones-who-walk-away-from-omelas
 the-only-good-indians
 the-order-of-time
 the-origins-of-totalitarianism
+the-outsider
 the-outsiders
 the-overstory
 the-paket
@@ -1900,6 +1937,7 @@ the-path-of-daggers
 the-pearl
 the-pelican-brief
 the-people-in-the-trees
+the-perfect-son
 the-perfect-storm
 the-peripheral
 the-perks-of-being-a-wallflower
@@ -1969,6 +2007,7 @@ the-ride-of-a-lifetime
 the-righteous-mind
 the-rime-of-the-ancient-mariner
 the-rise-and-fall-of-the-third-reich
+the-river-between
 the-road-less-traveled
 the-road-to-character
 the-road-to-serfdom
@@ -1988,6 +2027,7 @@ the-scorch-trials
 the-screaming-staircase
 the-screwtape-letters
 the-sea-of-monsters
+the-seagull
 the-second-sex
 the-second-world-war
 the-secret-adversary
@@ -2011,6 +2051,7 @@ the-sign-of-four
 the-signal-and-the-noise
 the-silence-of-the-lambs
 the-silent-patient
+the-silk-roads
 the-silmarillion
 the-silver-chair
 the-silver-sword
@@ -2089,6 +2130,7 @@ the-tower-of-the-swallow
 the-tragic-sense-of-life
 the-travels-of-marco-polo
 the-tree-of-knowledge
+the-trojan-women
 the-troop
 the-truce
 the-truth-about-the-harry-quebert-affair
@@ -2159,6 +2201,7 @@ their-eyes-were-watching-god
 then-she-was-gone
 theories-of-human-communication
 therapy
+theres-a-boy-in-the-girls-bathroom
 therese-raquin
 they-both-die-at-the-end
 they-called-us-enemy
@@ -2185,6 +2228,7 @@ through-the-looking-glass
 thunderhead
 time-of-contempt
 tipping-the-velvet
+tithe
 to-all-the-boys-ive-loved-before
 to-kill-a-kingdom
 to-selena-with-love
@@ -2252,6 +2296,7 @@ vixen-03
 voice-in-the-wind
 voices-from-chernobyl
 waiting-for-godot
+waking-up
 walk-two-moons
 war-horse
 watchers
@@ -2267,6 +2312,7 @@ weapons-of-math-destruction
 weekend
 weep-not-child
 welcome-to-dead-house
+welcome-to-the-monkey-house
 well-always-have-summer
 what-i-know-for-sure
 what-i-talk-about-when-i-talk-about-running
@@ -2276,6 +2322,7 @@ what-my-bones-know
 whatever
 when-breath-becomes-air
 when-calls-the-heart
+when-god-was-a-woman
 when-i-was-puerto-rican
 when-rabbit-howls
 when-the-body-says-no
@@ -2283,12 +2330,14 @@ when-the-sleeper-awakes
 when-we-cease-to-understand-the-world
 when-we-were-very-young
 where-are-the-children
+where-the-mountain-meets-the-moon
 where-the-red-fern-grows
 where-the-sidewalk-ends
 white-fragility
 white-king
 white-nights
 white-noise
+white-oleander
 white-teeth
 who-fears-death
 who-moved-my-cheese
@@ -2303,6 +2352,7 @@ wicked
 wildfire
 wind-sand-and-stars
 winter
+winter-turning
 winters-heart
 wintersmith
 wishcraft
