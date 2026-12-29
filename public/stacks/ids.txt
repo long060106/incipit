@@ -63,7 +63,9 @@ a-pale-view-of-hills
 a-passage-to-india
 a-pattern-language
 a-peoples-history-of-the-united-states
+a-place-so-foreign-and-eight-more
 a-poetry-handbook
+a-prayer-for-owen-meany
 a-primer-of-freudian-psychology
 a-princess-of-mars
 a-promised-land
@@ -117,6 +119,7 @@ all-systems-red
 all-the-bright-places
 all-the-light-we-cannot-see
 all-the-pretty-horses
+all-tomorrows
 alls-well-that-ends-well
 almond
 along-came-a-spider
@@ -167,6 +170,8 @@ appointment-with-death
 arch-of-triumph
 archers-voice
 are-prisons-obsolete
+ark-angel
+arkitekturang-filipino
 arrow-of-god
 artemis
 artemis-fowl
@@ -244,6 +249,7 @@ billions-and-billions
 billy-summers
 binti
 biomimicry
+bittersweet-passion
 black-boy
 black-friday
 black-holes-and-baby-universes-and-other-essays
@@ -278,6 +284,7 @@ brain-rules
 breakfast-at-tiffanys
 breakfast-of-champions
 breaking-the-habit-of-being-yourself
+breasts-and-eggs
 breath-the-new-science-of-a-lost-art
 brideshead-revisited
 bridge-to-terabithia
@@ -336,6 +343,7 @@ charlottes-web
 chess-story
 chicka-chicka-boom-boom
 child-of-all-nations
+child-of-god
 childhood-and-society
 childhoods-end
 children-of-blood-and-bone
@@ -359,6 +367,7 @@ clear-and-present-danger
 clockwork-angel
 closer
 cloud-atlas
+cloud-cuckoo-land
 code-complete
 code-the-hidden-language-of-computer-hardware-and-software
 collapse
@@ -456,8 +465,10 @@ diary-of-a-country-priest
 diary-of-a-wimpy-kid
 die-trying
 different-seasons
+difficult-conversations
 digital-fortress
 digital-minimalism
+dinosaurs-before-dark
 dinotopia
 dirk-gentlys-holistic-detective-agency
 dirty-snow
@@ -565,7 +576,10 @@ fablehaven
 fables
 faceless-killers
 fairy-tales-and-stories
+faithless
+fall-into-darkness
 fall-of-giants
+fallen-hearts
 family-of-liars
 family-sayings
 fangirl
@@ -606,6 +620,7 @@ flowers-in-the-attic
 fooled-by-randomness
 for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf
 for-whom-the-bell-tolls
+forest-of-secrets
 forever
 forever-odd
 forward-the-foundation
@@ -669,6 +684,7 @@ gone-with-the-wind
 good-girl-bad-blood
 good-wives
 goodbye-things
+graceling
 gravitys-rainbow
 green-eggs-and-ham
 greenlights
@@ -706,6 +722,7 @@ hercule-poirots-christmas
 heretics-of-dune
 herland
 hex
+hey-kiddo
 hidden-figures
 hidden-pictures
 hidden-riches
@@ -756,6 +773,7 @@ how-to-think-like-a-roman-emperor
 how-to-train-your-dragon
 how-to-travel-with-a-salmon
 how-to-win-friends-and-influence-people
+how-to-write-a-movie-in-21-days
 how-we-think
 howards-end
 howl-and-other-poems
@@ -867,6 +885,7 @@ jaws
 jerusalem-delivered
 jingo
 john-adams
+john-dies-at-the-end
 john-donne-poetry
 johnny-got-his-gun
 johnny-tremain
@@ -897,6 +916,7 @@ king-of-scars
 king-solomons-mines
 kingdom-of-ash
 kingdom-of-the-wicked
+kira-kira
 kiss-the-girls
 kitchen-confidential
 klara-and-the-sun
@@ -926,6 +946,7 @@ letters-of-a-portuguese-nun
 letters-to-a-young-poet
 letters-to-milena
 leviathan
+leviathan-falls
 leviathan-wakes
 liars-poker
 lies-my-teacher-told-me
@@ -936,6 +957,7 @@ life-of-galileo
 life-on-the-mississippi
 life-span-development
 life-the-universe-and-everything
+lifespan
 lightning
 limitless
 lincoln-in-the-bardo
@@ -960,6 +982,7 @@ losing-hope
 lost-connections
 love-and-freindship
 love-from-a-to-z
+love-in-the-dark
 love-in-the-time-of-cholera
 love-is-a-dog-from-hell
 love-on-the-brain
@@ -1026,6 +1049,7 @@ midnight-sun
 midnights-children
 mieko-and-the-fifth-treasure
 milk-and-honey
+milkweed
 mind-reader
 mindhunter
 mindset-the-new-psychology-of-success
@@ -1189,6 +1213,7 @@ oranges-are-not-the-only-fruit
 orbiting-jupiter
 ordinary-men
 organic-chemistry
+organic-chemistry-fessenden
 orientalism
 origin
 originals
@@ -1209,6 +1234,7 @@ p-s-i-still-love-you
 pale-fire
 palomar
 pan
+pandoras-star
 paper-towns
 parable-of-the-sower
 parable-of-the-talents
@@ -1359,6 +1385,7 @@ rosemarys-baby
 rosencrantz-and-guildenstern-are-dead
 roughing-it
 rubicon
+ruby-the-red-fairy
 running-with-scissors
 sabriel
 sacred-games
@@ -1462,6 +1489,7 @@ stalking-jack-the-ripper
 stamped-from-the-beginning
 stand-on-zanzibar
 star-wars-ahsoka
+star-wars-from-the-adventures-of-luke-skywalker
 star-wars-thrawn
 stardust
 stargirl
@@ -1483,6 +1511,7 @@ stormbreaker
 storytelling-with-data
 strange-pilgrims
 stranger-in-a-strange-land
+strangers-on-a-train
 structure-and-interpretation-of-computer-programs
 stuart-little
 stumbling-on-happiness
@@ -1530,6 +1559,7 @@ the-alchemist-jonson
 the-aleph
 the-aleph-and-other-stories
 the-alhambra
+the-alienist
 the-alloy-of-law
 the-amazing-maurice-and-his-educated-rodents
 the-amber-spyglass
@@ -1618,6 +1648,7 @@ the-buddha-in-the-attic
 the-bullet-journal-method
 the-burning-maze
 the-burning-plain
+the-burnout-society
 the-butterfly-garden
 the-butterflys-burden
 the-care-keeping-of-you
@@ -1626,6 +1657,7 @@ the-case-of-the-missing-marquess
 the-castle
 the-castle-of-otranto
 the-cat-in-the-hat
+the-cat-in-the-hat-comes-back
 the-caves-of-steel
 the-cay
 the-celestine-prophecy
@@ -1753,6 +1785,7 @@ the-first-four-years
 the-first-scream
 the-fisherman
 the-five-people-you-meet-in-heaven
+the-flame-and-the-flower
 the-flanders-panel
 the-flowers-of-evil
 the-food-of-the-gods-and-how-it-came-to-earth
@@ -1904,6 +1937,7 @@ the-late-mattia-pascal
 the-lathe-of-heaven
 the-laws-of-human-nature
 the-left-hand-of-darkness
+the-leopard
 the-lessons-of-history
 the-library-at-mount-char
 the-lies-of-locke-lamora
@@ -1913,6 +1947,7 @@ the-lightning-thief
 the-lincoln-highway
 the-lion-and-the-jewel
 the-lion-the-witch-and-the-wardrobe
+the-little-friend
 the-little-mermaid
 the-long-dark-tea-time-of-the-soul
 the-long-goodbye
@@ -1927,6 +1962,7 @@ the-lost-boy
 the-lost-city-of-z
 the-lost-hero
 the-lost-honour-of-katharina-blum
+the-lost-metal
 the-lost-symbol
 the-lost-world-crichton
 the-lottery-or-the-adventures-of-james-harris
@@ -1955,6 +1991,7 @@ the-martian-chronicles
 the-master-key-system
 the-maze-runner
 the-mediterranean-caper
+the-memory-police
 the-mephisto-club
 the-merchant-of-venice
 the-midnight-club
@@ -1992,9 +2029,11 @@ the-narrative-of-arthur-gordon-pym
 the-narrow-road-to-the-deep-north
 the-naturals
 the-neverending-story
+the-new-boy
 the-new-girl
 the-new-jim-crow
 the-night-circus
+the-night-diary
 the-nightingale
 the-nine-tailors
 the-notebook
@@ -2056,6 +2095,7 @@ the-price-of-salt
 the-prime-of-miss-jean-brodie
 the-princess-and-the-goblin
 the-princess-bride
+the-princess-diaries
 the-princess-of-cleves
 the-priory-of-the-orange-tree
 the-prisoner-of-cell-25
@@ -2065,7 +2105,9 @@ the-protestant-ethic-and-the-spirit-of-capitalism
 the-psychiatrist
 the-psychology-of-selling
 the-psychopath-test
+the-pumpkin-spice-cafe
 the-purpose-driven-life
+the-push
 the-queen-of-nothing
 the-queen-of-the-south
 the-queens-gambit
@@ -2101,6 +2143,7 @@ the-robots-of-dawn
 the-rogues-trial
 the-rose-that-grew-from-concrete
 the-rosie-project
+the-rowan
 the-ruby-in-the-smoke
 the-ruins-of-gorlan
 the-runaway-jury
@@ -2156,6 +2199,7 @@ the-song-of-the-cid
 the-sorcerer-of-the-north
 the-soul-of-a-new-machine
 the-sound-and-the-fury
+the-space-merchants
 the-spanish-love-deception
 the-sparrow
 the-spirit-catches-you-and-you-fall-down
@@ -2226,6 +2270,7 @@ the-tree-of-knowledge
 the-trojan-women
 the-troop
 the-truce
+the-trumpet-of-the-swan
 the-truth-about-the-harry-quebert-affair
 the-tunnel
 the-twelve-chairs
@@ -2282,6 +2327,7 @@ the-witches
 the-witches-of-eastwick
 the-witching-hour
 the-woman-in-me
+the-woman-warrior
 the-wonderful-story-of-henry-sugar-and-six-more
 the-word-for-world-is-forest
 the-words
@@ -2289,6 +2335,7 @@ the-world-as-i-see-it
 the-world-atlas-of-coffee
 the-world-of-ice-fire
 the-worldly-philosophers
+the-wrath-the-dawn
 the-wretched-of-the-earth
 the-year-of-magical-thinking
 the-year-of-the-flood
@@ -2314,8 +2361,10 @@ think-like-a-freak
 thinking-in-bets
 thinking-in-systems
 thinner
+third-girl
 thirteen-reasons-why
 this-is-how-you-lose-the-time-war
+this-is-not-my-hat
 this-is-your-brain-on-music
 this-side-of-paradise
 three-cups-of-tea
@@ -2411,6 +2460,7 @@ weep-not-child
 welcome-to-dead-house
 welcome-to-the-monkey-house
 well-always-have-summer
+what-do-you-care-what-other-people-think
 what-i-know-for-sure
 what-i-talk-about-when-i-talk-about-running
 what-if
