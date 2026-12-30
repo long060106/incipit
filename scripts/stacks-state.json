@@ -1,5 +1,5 @@
 {
- "turn": 40,
+ "turn": 42,
  "pages": {
   "latin american fiction": "done",
   "korean fiction": "done",
@@ -35,7 +35,7 @@
   "translations into english": "done",
   "french literature": "done",
   "philosophy": "done",
-  "psychology": 6,
+  "psychology": 7,
   "american literature": 4,
   "nonfiction": 5,
   "romance": 5,
@@ -49,7 +49,7 @@
   "poetry": "done",
   "essays": "done",
   "dystopias": "done",
-  "fantasy": 5,
+  "fantasy": 6,
   "crime fiction": "done",
   "economics": "done",
   "nature": "done",
@@ -637,6 +637,16 @@
   "/works/OL167163W",
   "/works/OL111532W",
   "/works/OL42776199W",
-  "/works/OL67192W"
+  "/works/OL67192W",
+  "/works/OL20083482W",
+  "/works/OL6564579W",
+  "/works/OL5337363W",
+  "/works/OL5721970W",
+  "/works/OL16940989W",
+  "/works/OL2793678W",
+  "/works/OL24217656W",
+  "/works/OL36042699W",
+  "/works/OL7990767W",
+  "/works/OL59382W"
  ]
 }

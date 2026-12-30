@@ -75,6 +75,7 @@ a-room-of-ones-own
 a-sand-county-almanac
 a-scanner-darkly
 a-short-stay-in-hell
+a-spell-for-chameleon
 a-storm-of-swords
 a-study-in-scarlet
 a-suitable-boy
@@ -93,6 +94,7 @@ a-wind-in-the-door
 a-wizard-of-earthsea
 a-woman-in-berlin
 a-wrinkle-in-time
+abaddons-gate
 abraham-lincoln-the-prairie-years
 absolute-power
 ada-or-ardor-a-family-chronicle
@@ -167,6 +169,7 @@ antigone
 anxious-people
 apology
 appointment-with-death
+arabella
 arch-of-triumph
 archers-voice
 are-prisons-obsolete
@@ -200,6 +203,7 @@ attitude-is-everything
 aunt-julia-and-the-scriptwriter
 aura
 autobiography-of-a-yogi
+awaken-the-giant-within
 babbitt
 babel
 babylons-ashes
@@ -236,6 +240,7 @@ bel-ami
 believe-it-to-achieve-it
 ben-hur-a-tale-of-the-christ
 benjamin-franklin-an-american-life
+berserk-vol-1
 better-than-the-movies
 between-shades-of-gray
 between-the-world-and-me
@@ -260,6 +265,7 @@ black-skin-white-masks
 blankets
 blaze
 bleak-house
+bless-me-ultima
 blindsight
 blink
 blood-and-gold
@@ -313,6 +319,7 @@ captain-alatriste
 captain-pantoja-and-the-special-service
 captain-underpants-and-the-attack-of-the-talking-toilets
 captain-underpants-and-the-invasion-of-the-incredibly-naughty-cafeteri
+captain-underpants-and-the-perilous-plot-of-professor-poopypants
 captains-courageous
 captains-of-the-sands
 caraval
@@ -331,6 +338,7 @@ catching-fire
 cato
 cats-cradle
 cell
+cemetery-boys
 central-park
 ceremony
 champion
@@ -340,6 +348,7 @@ chaos-charles-manson-the-cia-and-the-secret-history-of-the-sixties
 chapterhouse-dune
 charlie-and-the-chocolate-factory
 charlottes-web
+check-mate
 chess-story
 chicka-chicka-boom-boom
 child-of-all-nations
@@ -437,6 +446,7 @@ dead-end
 dead-until-dark
 deal-breaker
 dear-ijeawele-or-a-feminist-manifesto-in-fifteen-suggestions
+death-comes-for-the-archbishop
 death-in-the-andes
 death-in-the-clouds
 death-in-venice
@@ -445,6 +455,7 @@ death-on-credit
 death-on-the-nile
 debt-the-first-5-000-years
 deception
+deep-learning
 deep-rivers
 deep-work
 deja-dead
@@ -530,9 +541,11 @@ elevation
 eleven-minutes
 ella-minnow-pea
 elon-musk
+eloquent-javascript
 emotional-blackmail
 emotional-intelligence
 emotional-intelligence-2-0
+emotions-revealed
 empire-of-pain
 empire-of-the-summer-moon
 empire-of-the-vampire
@@ -632,6 +645,7 @@ foundations-edge
 four-thousand-weeks
 fox-in-socks
 frankenstein-or-the-modern-prometheus
+free-will
 freedom-at-midnight
 freedom-from-the-known
 freedom-in-exile
@@ -644,10 +658,12 @@ from-here-to-eternity
 from-the-earth-to-the-moon
 from-the-mixed-up-files-of-mrs-basil-e-frankweiler
 fruits-basket-vol-1
+fugitive-telemetry
 fun-home
 fundamentals-of-ecology
 funny-story
 galapagos
+game-changer
 games-people-play
 garden-of-shadows
 gardens-of-the-moon
@@ -709,6 +725,7 @@ harry-potter-and-the-goblet-of-fire
 harry-potter-and-the-half-blood-prince
 harry-potter-and-the-order-of-the-phoenix
 haunted
+have-space-suit-will-travel
 heart-of-a-dog
 hearts-in-atlantis
 heated-rivalry
@@ -924,11 +941,13 @@ knife-of-dreams
 know-my-name
 kokoro
 labyrinths
+last-exit-to-brooklyn
 last-night-at-the-telegraph-club
 laughable-loves
 laughter-in-the-dark
 leaf-storm
 leaves-of-grass
+leaving-time
 legacy-of-ashes
 legend
 legendary
@@ -991,6 +1010,7 @@ lucifers-hammer
 lysistrata
 macbeth
 madame-curie
+magician
 maigret-and-the-tramp
 make-your-bed
 making-money
@@ -1039,6 +1059,7 @@ metaphors-we-live-by
 metro-2033
 mexican-gothic
 michael-strogoff
+middle-school-get-me-out-of-here
 middlesex
 midnight
 midnight-bayou
@@ -1072,6 +1093,7 @@ moneyball
 monster-blood
 monster-the-autobiography-of-an-l-a-gang-member
 mood-indigo
+moon-called
 moonwalk
 moonwalking-with-einstein
 moralia
@@ -1147,6 +1169,7 @@ nine-stories
 nineteen-minutes
 ninth-house
 no-country-for-old-men
+no-exit
 no-logo
 no-longer-at-ease
 no-longer-human
@@ -1223,6 +1246,7 @@ orthodoxy
 oryx-and-crake
 othello
 our-husband-has-gone-mad-again
+our-share-of-night
 our-wives-under-the-sea
 out
 out-of-the-silent-planet
@@ -1257,6 +1281,7 @@ perdido-street-station
 perfume
 peril-at-end-house
 permanent-record
+permutation-city
 persepolis-rising
 persian-letters
 persuader
@@ -1269,6 +1294,7 @@ phantoms
 philosophiae-naturalis-principia-mathematica
 physical-chemistry
 physics
+physics-of-the-impossible
 pimp-the-story-of-my-life
 pippi-longstocking
 planet-of-the-apes
@@ -1333,6 +1359,7 @@ rapture-in-death
 reading-lolita-in-tehran
 ready-player-one
 real-friends
+reamde
 reaper-man
 reasons-to-stay-alive
 recursion
@@ -1367,6 +1394,7 @@ rich-dads-cashflow-quadrant
 rich-dads-increase-your-financial-iq
 rich-dads-retire-young-retire-rich
 richard-iii
+rilla-of-ingleside
 ring
 ringworld
 rising-strong
@@ -1410,6 +1438,7 @@ scythe
 sea-of-tranquility
 second-class-citizen
 second-foundation
+secret-admirer
 secrets-of-the-millionaire-mind
 security-analysis
 seeing-like-a-state
@@ -1417,6 +1446,7 @@ selected-poems
 self-efficacy-the-exercise-of-control
 self-made-man
 seven-brief-lessons-on-physics
+seven-pillars-of-wisdom
 severance
 shadow-and-bone
 shadow-of-night
@@ -1447,6 +1477,7 @@ skyward
 slammed
 slaughterhouse-five
 sleeping-murder
+slewfoot
 slumber-party
 small-country
 small-gods
@@ -1463,6 +1494,7 @@ snow-treasure
 so-long-a-letter
 so-long-and-thanks-for-all-the-fish
 so-you-want-to-talk-about-race
+social-learning-theory
 sodom-and-gomorrah
 sold
 solitaire
@@ -1633,6 +1665,7 @@ the-book-of-laughter-and-forgetting
 the-book-of-life
 the-book-of-three
 the-book-you-wish-your-parents-had-read
+the-borrowers
 the-botany-of-desire
 the-boxcar-children
 the-boy-in-the-striped-pyjamas
@@ -1713,6 +1746,7 @@ the-death-and-life-of-great-american-cities
 the-death-cure
 the-death-of-ivan-ilyich
 the-defense
+the-demigod-diaries
 the-demigod-files
 the-design-of-everyday-things
 the-devil-and-miss-prym
@@ -1782,6 +1816,7 @@ the-firework-makers-daughter
 the-firm
 the-first-20-hours
 the-first-four-years
+the-first-heretic
 the-first-scream
 the-fisherman
 the-five-people-you-meet-in-heaven
@@ -1796,6 +1831,7 @@ the-fugitive
 the-gallic-war-and-the-civil-war
 the-gambler
 the-game-of-life-and-how-to-play-it
+the-gathering-storm
 the-gay-science
 the-ghost-bride
 the-gift-of-fear
@@ -1822,6 +1858,7 @@ the-golden-bough
 the-goldfinch
 the-good-earth
 the-good-person-of-szechwan
+the-grand-sophy
 the-grapes-of-wrath
 the-graveyard-book
 the-great-conversation
@@ -1922,6 +1959,7 @@ the-last-battle
 the-last-days-of-hitler
 the-last-days-of-socrates
 the-last-ever-after
+the-last-house-on-needless-street
 the-last-kingdom
 the-last-lecture
 the-last-man
@@ -1950,6 +1988,7 @@ the-lion-the-witch-and-the-wardrobe
 the-little-friend
 the-little-mermaid
 the-long-dark-tea-time-of-the-soul
+the-long-earth
 the-long-goodbye
 the-long-haul
 the-long-ships
@@ -2209,7 +2248,9 @@ the-spy-who-came-in-from-the-cold
 the-stand
 the-starless-sea
 the-stars-like-dust
+the-stars-my-destination
 the-stepford-wives
+the-stolen-heir
 the-stonekeeper
 the-storied-life-of-a-j-fikry
 the-stories-of-anton-chekhov
@@ -2232,6 +2273,7 @@ the-sun-and-the-star
 the-sun-is-also-a-star
 the-surgeon
 the-sword-in-the-stone
+the-sword-of-shannara
 the-sword-of-summer
 the-tale-of-despereaux
 the-tale-of-the-body-thief
@@ -2306,6 +2348,7 @@ the-way-of-kings
 the-way-of-zen
 the-way-things-work
 the-wealth-of-networks
+the-wee-free-men
 the-well-of-ascension
 the-whispering-skull
 the-white-book
@@ -2328,6 +2371,7 @@ the-witches-of-eastwick
 the-witching-hour
 the-woman-in-me
 the-woman-warrior
+the-women
 the-wonderful-story-of-henry-sugar-and-six-more
 the-word-for-world-is-forest
 the-words
@@ -2367,12 +2411,14 @@ this-is-how-you-lose-the-time-war
 this-is-not-my-hat
 this-is-your-brain-on-music
 this-side-of-paradise
+thrawn-alliances
 three-cups-of-tea
 three-sisters
 throne-of-glass
 through-the-looking-glass
 thunderhead
 time-of-contempt
+tiny-habits
 tipping-the-velvet
 tithe
 to-all-the-boys-ive-loved-before
@@ -2419,6 +2465,7 @@ understanding-movies
 understanding-power
 understanding-public-policy
 understanding-the-human-being
+unfinished-tales-of-numenor-and-middle-earth
 unfuck-your-brain
 unite-me
 unmasking-autism
@@ -2445,6 +2492,7 @@ waiting-for-godot
 waking-up
 walk-two-moons
 war-horse
+wasted-a-memoir-of-anorexia-and-bulimia
 watchers
 watchmen
 water-for-elephants
@@ -2492,11 +2540,13 @@ who-moved-my-cheese
 who-will-cry-when-you-die
 whos-afraid-of-virginia-woolf
 whose-body
+why-am-i-afraid-to-tell-you-who-i-am
 why-does-he-do-that
 why-im-no-longer-talking-to-white-people-about-race
 why-nations-fail
 why-we-sleep
 wicked
+wild-magic
 wild-seed
 wildfire
 wind-sand-and-stars
