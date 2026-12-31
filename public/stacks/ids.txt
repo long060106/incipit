@@ -13,6 +13,7 @@
 22-cells-in-nuremberg
 2666
 2nd-chance
+3001-the-final-odyssey
 4-50-from-paddington
 400-days
 4th-of-july
@@ -41,6 +42,7 @@ a-good-man-is-hard-to-find
 a-grief-observed
 a-happy-death
 a-heart-so-white
+a-high-price-to-pay
 a-history-of-the-modern-world
 a-history-of-western-philosophy
 a-knight-of-the-seven-kingdoms
@@ -58,6 +60,7 @@ a-mind-that-found-itself
 a-monster-calls
 a-murder-is-announced
 a-new-earth
+a-night-in-the-lonesome-october
 a-painted-house
 a-pale-view-of-hills
 a-passage-to-india
@@ -270,6 +273,7 @@ blindsight
 blink
 blood-and-gold
 blood-of-elves
+bloodlands-europe-between-hitler-and-stalin
 bloodline
 blue-ocean-strategy
 bone
@@ -320,6 +324,7 @@ captain-pantoja-and-the-special-service
 captain-underpants-and-the-attack-of-the-talking-toilets
 captain-underpants-and-the-invasion-of-the-incredibly-naughty-cafeteri
 captain-underpants-and-the-perilous-plot-of-professor-poopypants
+captain-underpants-and-the-preposterous-plight-of-the-purple-potty-peo
 captains-courageous
 captains-of-the-sands
 caraval
@@ -419,6 +424,7 @@ cry-the-beloved-country
 crying-in-h-mart
 cryptonomicon
 cujo
+cultish
 curtain
 cutting-for-stone
 cyclops
@@ -437,6 +443,7 @@ darkest-fear
 darkly-dreaming-dexter
 darkness-at-noon
 darkstalker
+daughter-of-fortune
 daughter-of-the-pirate-king
 david-and-goliath
 dawn
@@ -470,6 +477,7 @@ desert-flower
 design-with-nature
 despair
 desperation
+destination-unknown
 destroy-me
 devils-cub
 diary-of-a-country-priest
@@ -515,6 +523,7 @@ dreams-from-my-father
 dress-your-family-in-corduroy-and-denim
 drive-the-surprising-truth-about-what-motivates-us
 duma-key
+dumb-witness
 dune-messiah
 dungeon-crawler-carl
 eagle-strike
@@ -646,6 +655,7 @@ four-thousand-weeks
 fox-in-socks
 frankenstein-or-the-modern-prometheus
 free-will
+freedom
 freedom-at-midnight
 freedom-from-the-known
 freedom-in-exile
@@ -730,6 +740,7 @@ heart-of-a-dog
 hearts-in-atlantis
 heated-rivalry
 heir-of-fire
+hell-bent
 hell-house
 hells-angels-a-strange-and-terrible-saga
 henry-iv-part-1
@@ -779,6 +790,7 @@ how-to-cook-everything
 how-to-develop-self-confidence
 how-to-do-nothing
 how-to-fail-at-almost-everything-and-still-win-big
+how-to-keep-house-while-drowning
 how-to-lie-with-statistics
 how-to-live-365-days-a-year
 how-to-live-on-24-hours-a-day
@@ -813,6 +825,7 @@ i-have-no-mouth-and-i-must-scream
 i-have-to-tell-you-something
 i-know-why-the-caged-bird-sings
 i-robot
+i-shall-wear-midnight
 i-survived-hurricane-katrina-2005
 i-survived-the-attacks-of-september-11-2001
 i-survived-the-shark-attacks-of-1916
@@ -840,6 +853,7 @@ ill-give-you-the-sun
 im-glad-my-mom-died
 im-thinking-of-ending-things
 imagined-communities
+imajica
 immortality
 immune
 imperialism-the-highest-stage-of-capitalism
@@ -889,6 +903,7 @@ invisible-women
 invitation-to-the-game
 iron-gold
 ishmael
+island
 island-of-the-blue-dolphins
 it
 it-cant-happen-here
@@ -930,6 +945,7 @@ kindred
 king-lear
 king-leopolds-ghost
 king-of-scars
+king-rat
 king-solomons-mines
 kingdom-of-ash
 kingdom-of-the-wicked
@@ -940,6 +956,7 @@ klara-and-the-sun
 knife-of-dreams
 know-my-name
 kokoro
+lab-girl
 labyrinths
 last-exit-to-brooklyn
 last-night-at-the-telegraph-club
@@ -1020,6 +1037,7 @@ man-and-his-symbols
 managing-oneself
 manon-lescaut
 mans-fate
+mans-search-for-himself
 mansfield-park
 manufacturing-consent
 many-waters
@@ -1231,6 +1249,7 @@ one-second-after
 one-shot
 one-true-loves
 one-two-buckle-my-shoe
+open
 open-veins-of-latin-america
 oranges-are-not-the-only-fruit
 orbiting-jupiter
@@ -1347,6 +1366,7 @@ pyongyang-a-journey-in-north-korea
 pyramids
 qed
 querelle-of-brest
+quicksilver
 quiet
 r-u-r-and-the-insect-play
 radical-candor
@@ -1414,10 +1434,12 @@ rosencrantz-and-guildenstern-are-dead
 roughing-it
 rubicon
 ruby-the-red-fairy
+rules-of-prey
 running-with-scissors
 sabriel
 sacred-games
 sadako-and-the-thousand-paper-cranes
+saga-volume-1
 sahara
 sailor-moon-vol-1
 saint-manuel-bueno-martyr
@@ -1428,6 +1450,7 @@ salvage-the-bones
 sarahs-key
 satyricon
 save-the-cat
+saving-the-world-and-other-extreme-sports
 say-cheese-and-die
 say-nothing
 scary-stories-3-more-tales-to-chill-your-bones
@@ -1440,6 +1463,7 @@ second-class-citizen
 second-foundation
 secret-admirer
 secrets-of-the-millionaire-mind
+secrets-of-the-morning
 security-analysis
 seeing-like-a-state
 selected-poems
@@ -1535,6 +1559,7 @@ still-alice
 stillness-is-the-key
 stolen-focus
 stone-butch-blues
+stone-soup
 stoner
 stories-of-your-life-and-others
 storm-front
@@ -1679,6 +1704,8 @@ the-bronze-bow
 the-buddha-and-his-dhamma
 the-buddha-in-the-attic
 the-bullet-journal-method
+the-burning-bridge
+the-burning-god
 the-burning-maze
 the-burning-plain
 the-burnout-society
@@ -1728,6 +1755,7 @@ the-crystal-shard
 the-cuckoos-calling
 the-culture-code
 the-curious-incident-of-the-dog-in-the-night-time
+the-currents-of-space
 the-cyberiad
 the-da-vinci-code
 the-daily-laws
@@ -1764,7 +1792,9 @@ the-dogs-of-riga
 the-door-in-the-wall
 the-door-into-summer
 the-doors-of-perception-and-heaven-and-hell
+the-dragon-reborn
 the-dragon-republic
+the-dragonbone-chair
 the-dragonet-prophecy
 the-dragons-of-eden
 the-drama-of-the-gifted-child
@@ -1772,6 +1802,7 @@ the-drawing-of-the-three
 the-dream-of-the-red-chamber
 the-duke-and-i
 the-dutch-house
+the-eagle-has-landed
 the-edge-of-the-sea
 the-edible-woman
 the-effective-executive
@@ -1825,6 +1856,7 @@ the-flanders-panel
 the-flowers-of-evil
 the-food-of-the-gods-and-how-it-came-to-earth
 the-forever-war
+the-fountains-of-paradise
 the-four-agreements
 the-freedom-writers-diary
 the-fugitive
@@ -1849,7 +1881,9 @@ the-giving-tree
 the-glass-bead-game
 the-glass-castle
 the-glass-menagerie
+the-gnostic-gospels
 the-goal
+the-goal-kennedy
 the-goblin-emperor
 the-god-delusion
 the-gods-themselves
@@ -1887,6 +1921,7 @@ the-haunted-bookshop
 the-haunted-mask
 the-haunting-of-hill-house
 the-hawthorne-legacy
+the-heart-is-a-lonely-hunter
 the-hellbound-heart
 the-help
 the-hero-of-ages
@@ -2184,6 +2219,7 @@ the-rose-that-grew-from-concrete
 the-rosie-project
 the-rowan
 the-ruby-in-the-smoke
+the-ruins
 the-ruins-of-gorlan
 the-runaway-jury
 the-running-man
@@ -2201,6 +2237,7 @@ the-second-world-war
 the-secret-adversary
 the-secret-agent
 the-secret-diary-of-adrian-mole-aged-13-3-4
+the-secret-diary-of-laura-palmer
 the-secret-in-old-edinburgh
 the-secret-language-of-relationships
 the-secret-of-chimneys
@@ -2256,6 +2293,7 @@ the-storied-life-of-a-j-fikry
 the-stories-of-anton-chekhov
 the-story-of-a-new-name
 the-story-of-art
+the-story-of-ferdinand
 the-story-of-my-life
 the-story-of-philosophy
 the-story-of-the-amulet
@@ -2289,6 +2327,7 @@ the-testament
 the-testaments
 the-theory-of-everything
 the-thief-of-always
+the-thing-around-your-neck
 the-things-they-carried
 the-things-we-leave-unfinished
 the-things-you-can-see-only-when-you-slow-down
@@ -2343,6 +2382,7 @@ the-warmth-of-other-suns
 the-waste-land
 the-waste-lands
 the-watsons-go-to-birmingham-1963
+the-wave
 the-waves
 the-way-of-kings
 the-way-of-zen
@@ -2360,6 +2400,7 @@ the-wicked-king
 the-wild-robot
 the-wild-robot-escapes
 the-will-to-change
+the-willpower-instinct
 the-wind-through-the-keyhole
 the-wind-up-bird-chronicle
 the-windup-girl
@@ -2369,6 +2410,7 @@ the-wise-mans-fear
 the-witches
 the-witches-of-eastwick
 the-witching-hour
+the-woman-in-cabin-10
 the-woman-in-me
 the-woman-warrior
 the-women
@@ -2390,6 +2432,7 @@ theories-of-human-communication
 therapy
 theres-a-boy-in-the-girls-bathroom
 therese-raquin
+these-happy-golden-years
 these-old-shades
 they-both-die-at-the-end
 they-called-us-enemy
@@ -2418,6 +2461,7 @@ throne-of-glass
 through-the-looking-glass
 thunderhead
 time-of-contempt
+tinker-tailor-soldier-spy
 tiny-habits
 tipping-the-velvet
 tithe
@@ -2442,6 +2486,7 @@ treasure
 tripwire
 true-betrayals
 trust-me-im-lying
+truth-or-dare
 tuck-everlasting
 tuesdays-with-morrie
 tunnel-in-the-sky
@@ -2484,6 +2529,7 @@ vicious
 villette
 violet-bent-backwards-over-the-grass
 violets-are-blue
+virgin-river
 vita-nuova
 vixen-03
 voice-in-the-wind
@@ -2509,6 +2555,7 @@ welcome-to-dead-house
 welcome-to-the-monkey-house
 well-always-have-summer
 what-do-you-care-what-other-people-think
+what-happens-in-london
 what-i-know-for-sure
 what-i-talk-about-when-i-talk-about-running
 what-if
@@ -2556,10 +2603,13 @@ winters-heart
 wintersmith
 wishcraft
 wishtree
+witches-abroad
 without-fail
 without-remorse
+without-trust
 wizard-and-glass
 wolf-hall
+wolfsong
 wolves-of-the-calla
 woman-at-point-zero
 women-in-love
