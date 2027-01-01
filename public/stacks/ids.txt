@@ -9,6 +9,7 @@
 1q84
 2001-a-space-odyssey
 2010-odyssey-two
+2061-odyssey-three
 21-lessons-for-the-21st-century
 22-cells-in-nuremberg
 2666
@@ -41,6 +42,7 @@ a-good-girls-guide-to-murder
 a-good-man-is-hard-to-find
 a-grief-observed
 a-happy-death
+a-head-full-of-ghosts
 a-heart-so-white
 a-high-price-to-pay
 a-history-of-the-modern-world
@@ -82,6 +84,7 @@ a-spell-for-chameleon
 a-storm-of-swords
 a-study-in-scarlet
 a-suitable-boy
+a-swiftly-tilting-planet
 a-tale-of-love-and-darkness
 a-theory-of-justice
 a-thousand-boy-kisses
@@ -89,6 +92,7 @@ a-thousand-splendid-suns
 a-time-to-kill
 a-tree-grows-in-brooklyn
 a-universal-history-of-infamy
+a-view-from-the-bridge
 a-vindication-of-the-rights-of-woman
 a-walk-in-the-woods
 a-walk-to-remember
@@ -126,6 +130,7 @@ all-the-light-we-cannot-see
 all-the-pretty-horses
 all-tomorrows
 alls-well-that-ends-well
+almendra
 almond
 along-came-a-spider
 altered-carbon
@@ -139,6 +144,7 @@ among-the-hidden
 amusing-ourselves-to-death
 an-abundance-of-katherines
 an-american-tragedy
+an-astronauts-guide-to-life-on-earth
 an-autobiography-the-story-of-my-experiments-with-truth
 an-echo-in-the-darkness
 an-ember-in-the-ashes
@@ -192,12 +198,14 @@ as-i-lay-dying
 as-long-as-the-lemon-trees-grow
 as-you-like-it
 assassins-apprentice
+assassins-quest
 assata-an-autobiography
 asterix-the-gaul
 astrophysics-for-people-in-a-hurry
 at-bertrams-hotel
 at-home
 at-the-mountains-of-madness
+atlantis-found
 atlas-of-the-heart
 atomic-habits
 atonement
@@ -218,6 +226,7 @@ bad-science
 bag-of-bones
 bambi
 band-of-brothers
+baptism-of-fire
 bartleby-the-scrivener
 basic-economics
 batman-year-one
@@ -260,6 +269,7 @@ biomimicry
 bittersweet-passion
 black-boy
 black-friday
+black-hole
 black-holes-and-baby-universes-and-other-essays
 black-house
 black-like-me
@@ -308,6 +318,7 @@ bunnicula
 bunny
 burmese-days
 burning-chrome
+burnout
 by-the-great-horn-spoon
 calculus
 calibans-war
@@ -336,6 +347,7 @@ carry-on-mr-bowditch
 casino-royale
 caste
 castle-in-the-air
+cat-among-the-pigeons
 cat-and-mouse-in-a-haunted-house
 cat-on-a-hot-tin-roof
 catch-22
@@ -443,6 +455,7 @@ darkest-fear
 darkly-dreaming-dexter
 darkness-at-noon
 darkstalker
+darth-bane-path-of-destruction
 daughter-of-fortune
 daughter-of-the-pirate-king
 david-and-goliath
@@ -511,6 +524,7 @@ dorothy-and-the-wizard-in-oz
 double-act
 double-down
 down-and-out-in-paris-and-london
+down-under
 dragon-ball
 dragon-rider
 dragonflight
@@ -548,6 +562,7 @@ electra
 elephants-can-remember
 elevation
 eleven-minutes
+ella-enchanted
 ella-minnow-pea
 elon-musk
 eloquent-javascript
@@ -560,6 +575,7 @@ empire-of-the-summer-moon
 empire-of-the-vampire
 enders-game
 enders-shadow
+endless-nights
 endurance
 enlightenment-now
 entangled-life
@@ -637,10 +653,12 @@ five-little-pigs
 five-survive
 flash-boys
 flow
+flow-my-tears-the-policeman-said
 flowers-for-algernon
 flowers-in-the-attic
 fooled-by-randomness
 for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf
+for-one-more-day
 for-whom-the-bell-tolls
 forest-of-secrets
 forever
@@ -660,6 +678,7 @@ freedom-at-midnight
 freedom-from-the-known
 freedom-in-exile
 freedom-is-a-constant-struggle
+friday
 fried-green-tomatoes-at-the-whistle-stop-cafe
 friends-lovers-and-the-big-terrible-thing
 frightfuls-mountain
@@ -874,6 +893,7 @@ in-the-time-of-the-butterflies
 in-the-woods
 inca-gold
 incidents-in-the-life-of-a-slave-girl
+incognito-the-secret-lives-of-the-brain
 india-after-gandhi
 india-from-curzon-to-nehru-and-after
 indian-philosophy
@@ -926,6 +946,7 @@ jonathan-strange-and-mr-norrell
 jos-boys
 journey-to-the-end-of-the-night
 journey-to-the-west
+jude-the-obscure
 julius-caesar
 jungs-map-of-the-soul
 junie-b-jones-and-a-little-monkey-business
@@ -950,6 +971,7 @@ king-solomons-mines
 kingdom-of-ash
 kingdom-of-the-wicked
 kira-kira
+kiss-kiss
 kiss-the-girls
 kitchen-confidential
 klara-and-the-sun
@@ -1017,6 +1039,7 @@ lords-of-easy-money
 losing-hope
 lost-connections
 love-and-freindship
+love-comes-softly
 love-from-a-to-z
 love-in-the-dark
 love-in-the-time-of-cholera
@@ -1110,6 +1133,7 @@ money-master-the-game
 moneyball
 monster-blood
 monster-the-autobiography-of-an-l-a-gang-member
+montana-sky
 mood-indigo
 moon-called
 moonwalk
@@ -1192,6 +1216,7 @@ no-logo
 no-longer-at-ease
 no-longer-human
 no-one-writes-to-the-colonel
+no-orchids-for-miss-blandish
 no-rules-rules
 nobodys-boy
 norse-mythology
@@ -1337,6 +1362,7 @@ pop-goes-the-weasel
 possession
 post-office
 postmortem
+poverty-by-america
 practising-the-power-of-now
 predictably-irrational
 prelude-to-foundation
@@ -1356,6 +1382,7 @@ projekt-1065
 prometheus-bound
 propaganda
 prozac-nation
+psychic-self-defence
 psycho
 psycho-cybernetics
 psychology-themes-and-variations
@@ -1366,9 +1393,11 @@ pyongyang-a-journey-in-north-korea
 pyramids
 qed
 querelle-of-brest
+quests-for-glory
 quicksilver
 quiet
 r-u-r-and-the-insect-play
+rabbit-run
 radical-candor
 radio-silence
 rainbow-six
@@ -1405,6 +1434,7 @@ replay
 requiem-for-a-spanish-peasant
 restore-me
 resurrection
+revenge-of-the-living-dummy
 revival
 revolting-rhymes
 revolution-2020
@@ -1432,8 +1462,10 @@ room
 rosemarys-baby
 rosencrantz-and-guildenstern-are-dead
 roughing-it
+royal-assassin
 rubicon
 ruby-the-red-fairy
+ruin-and-rising
 rules-of-prey
 running-with-scissors
 sabriel
@@ -1465,12 +1497,14 @@ secret-admirer
 secrets-of-the-millionaire-mind
 secrets-of-the-morning
 security-analysis
+see-you-at-the-top
 seeing-like-a-state
 selected-poems
 self-efficacy-the-exercise-of-control
 self-made-man
 seven-brief-lessons-on-physics
 seven-pillars-of-wisdom
+seveneves
 severance
 shadow-and-bone
 shadow-of-night
@@ -1479,6 +1513,7 @@ shanna
 sharp-objects
 shatter-me
 she
+she-who-became-the-sun
 shoe-dog
 shogun
 shuggie-bain
@@ -1508,6 +1543,7 @@ small-gods
 small-is-beautiful
 small-island
 small-sacrifices
+smarter-faster-better
 smile
 smillas-sense-of-snow
 snakehead
@@ -1525,6 +1561,7 @@ solitaire
 something-i-never-told-you
 something-wicked-this-way-comes
 sometimes-i-lie
+son
 song-of-susannah
 sonnets
 sophies-choice
@@ -1661,6 +1698,7 @@ the-beauty-myth
 the-beginning-of-infinity
 the-bell-jar
 the-bellini-bride
+the-best-friend
 the-best-we-could-do
 the-betrayal-of-east-pakistan
 the-better-angels-of-our-nature
@@ -1716,6 +1754,7 @@ the-case-book-of-sherlock-holmes
 the-case-of-the-missing-marquess
 the-castle
 the-castle-of-otranto
+the-casual-vacancy
 the-cat-in-the-hat
 the-cat-in-the-hat-comes-back
 the-caves-of-steel
@@ -1734,6 +1773,7 @@ the-clash-of-civilizations-and-the-remaking-of-world-order
 the-client
 the-club-dumas
 the-code-book
+the-collapsing-empire
 the-collector
 the-color-of-law
 the-color-of-water
@@ -1745,6 +1785,7 @@ the-complete-stories
 the-concubine
 the-conformist
 the-conquest-of-bread
+the-corrections
 the-cossacks
 the-courage-to-be-disliked
 the-creature-from-jekyll-island
@@ -2050,7 +2091,9 @@ the-magic-mountain
 the-magic-of-reality
 the-magic-of-the-lost-temple
 the-magic-of-thinking-big
+the-magic-school-bus
 the-magicians-nephew
+the-magus
 the-making-of-the-atomic-bomb
 the-man-in-the-brown-suit
 the-man-in-the-high-castle
@@ -2115,6 +2158,7 @@ the-now-habit
 the-number-devil
 the-obstacle-is-the-way
 the-ocean-at-the-end-of-the-lane
+the-october-country
 the-oedipus-plays-of-sophocles
 the-old-curiosity-shop
 the-omnivores-dilemma
@@ -2122,6 +2166,7 @@ the-once-and-future-king
 the-ones-who-walk-away-from-omelas
 the-only-good-indians
 the-order-of-time
+the-organized-mind
 the-origins-of-totalitarianism
 the-outsider
 the-outsiders
@@ -2192,6 +2237,7 @@ the-railway-children
 the-rainmaker
 the-rape-of-nanking
 the-rape-of-the-lock
+the-rational-optimist
 the-raven
 the-raven-boys
 the-raven-king
@@ -2199,6 +2245,7 @@ the-razors-edge
 the-reader
 the-rebel
 the-recognitions
+the-red-fox-clan
 the-red-pyramid
 the-remains-of-the-day
 the-restaurant-at-the-end-of-the-universe
@@ -2375,6 +2422,7 @@ the-virgin-suicides
 the-viscount-who-loved-me
 the-visual-display-of-quantitative-information
 the-voyage-of-the-dawn-treader
+the-wager
 the-wall
 the-wanderer
 the-war-that-saved-my-life
@@ -2391,6 +2439,7 @@ the-wealth-of-networks
 the-wee-free-men
 the-well-of-ascension
 the-whispering-skull
+the-whistler
 the-white-book
 the-white-castle
 the-white-dragon
@@ -2588,6 +2637,7 @@ who-will-cry-when-you-die
 whos-afraid-of-virginia-woolf
 whose-body
 why-am-i-afraid-to-tell-you-who-i-am
+why-didnt-they-ask-evans
 why-does-he-do-that
 why-im-no-longer-talking-to-white-people-about-race
 why-nations-fail
